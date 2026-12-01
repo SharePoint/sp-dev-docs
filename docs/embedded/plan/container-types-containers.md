@@ -1,7 +1,7 @@
 ---
 title: Understand container types and containers
 description: Learn how SharePoint Embedded container types define app access and how containers store files in consuming tenants.
-ms.date: 07/10/2026
+ms.date: 12/01/2026
 ms.reviewer: shsaravanan
 ms.author: mawin
 ms.localizationpriority: high
@@ -177,7 +177,7 @@ Use the Microsoft Graph [Update fileStorageContainerType](/graph/api/filestorage
 
 To create and interact with containers in a consuming tenant, the container type must be registered in that tenant.
 
-A consuming tenant can have up to 100 container types registered at a time.
+A consuming tenant can have up to 100 container types registered at a time. For all limits, see [Understand limits and calling patterns](limits-calling-patterns.md#size-limits).
 
 The owning application invokes the registration API to define application permissions for the container type.
 

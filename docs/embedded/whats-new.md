@@ -1,7 +1,7 @@
 ---
 title: What's new in SharePoint Embedded?
 description: Updates about Microsoft SharePoint Embedded.
-ms.date: 06/04/2025
+ms.date: 12/01/2026
 ms.reviewer: dilucesr
 ms.localizationpriority: high
 ai-usage: ai-assisted
@@ -18,9 +18,9 @@ outcome: Review recent SharePoint Embedded feature and documentation updates.
 next: overview.md
 -->
 
-## October 2026
+## December 2026
 
-- The limit for container types that a tenant can create is now 100, up from 25. For more information, see [Understand limits and calling patterns](./plan/limits-calling-patterns.md#size-limits).
+- New container type limits are now in effect. An owning tenant can create up to 100 container types (up from 25), and a consuming tenant can register up to 100 container types. Each container type registration supports up to 10 applications with permission grants, container type names can be up to 255 characters, and `urlTemplate` values can be up to 400 characters. For more information, see [Understand limits and calling patterns](./plan/limits-calling-patterns.md#size-limits).
 
 ## July 2026
 

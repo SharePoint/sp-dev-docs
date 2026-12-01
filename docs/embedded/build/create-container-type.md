@@ -1,7 +1,7 @@
 ---
 title: Create and configure a container type
 description: Create a trial or production SharePoint Embedded container type and configure its owning app and billing model.
-ms.date: 07/13/2026
+ms.date: 12/01/2026
 ms.reviewer: stpuceli
 ms.author: mawin
 ms.localizationpriority: high
@@ -97,7 +97,7 @@ The following restrictions apply to trial container types:
 
 Use standard billing when the developer tenant pays for consumption.
 
-Each tenant can create up to 100 container types in total. One of these can be a free trial container type; the rest are standard (billed) container types.
+Each tenant can create up to 100 container types in total. One of these can be a free trial container type; the rest are standard (billed) container types. For all limits, see [Understand limits and calling patterns](../plan/limits-calling-patterns.md#size-limits).
 
 1. Create or identify the owning Microsoft Entra ID application.
 1. Create the container type with the `standard` billing classification.
