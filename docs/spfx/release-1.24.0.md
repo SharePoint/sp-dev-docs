@@ -9,7 +9,7 @@ ms.localizationpriority: high
 SharePoint Framework (SPFx) 1.24.0 is generally available on **October 28, 2026**. This release makes **Copilot UX components** generally available, updates the React runtime to **React 18.3.1**, and adds support for **Node.js 24 and 26**, alongside Node.js 22.
 
 > [!NOTE]
-> [SPFx 1.24.2](release-1.24.2.md), released on **November 20, 2026**, is the latest maintenance update. It fixes React 18 dependency compatibility issues that could block package installation or cause TypeScript build failures with pnpm. Use the 1.24.2 generator for new projects. Updating the generator doesn't update existing projects; follow the [1.24.2 upgrade guidance](release-1.24.2.md#upgrading-projects-from-v1241-to-v1242).
+> [SPFx 1.24+](release-1.24.0.md) includes maintenance updates that remain compatible with the SPFx 1.24 platform requirements. Use `@latest` for the generator for new projects. Updating the generator doesn't update existing projects; follow the upgrade guidance for the maintenance release you select.
 
 [!INCLUDE [spfx-release-notes-common](../../includes/snippets/spfx-release-notes-common.md)]
 
