@@ -1,7 +1,7 @@
 ---
 title: Understand container types and containers
 description: Learn how SharePoint Embedded container types define app access and how containers store files in consuming tenants.
-ms.date: 12/01/2026
+ms.date: 07/10/2026
 ms.reviewer: shsaravanan
 ms.author: mawin
 ms.localizationpriority: high
