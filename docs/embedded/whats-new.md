@@ -18,6 +18,10 @@ outcome: Review recent SharePoint Embedded feature and documentation updates.
 next: overview.md
 -->
 
+## December 2026
+
+- New container type limits are now in effect. An owning tenant can create up to 100 container types (up from 25), and a consuming tenant can register up to 100 container types. Each container type registration supports up to 10 applications with permission grants, container type names can be up to 255 characters, and `urlTemplate` values can be up to 400 characters. For more information, see [Understand limits and calling patterns](./plan/limits-calling-patterns.md#size-limits).
+
 ## July 2026
 
 - The [Copilot Retrieval API](/microsoft-365/copilot/extensibility/api/ai-services/retrieval/copilotroot-retrieval) is generally available and now offers a `sharePointEmbedded` data source in preview, with pay-as-you-go billing on the Copilot Studio message meter. Users who query the API no longer each need a Microsoft 365 Copilot license, but one licensed user still initializes the semantic index. For more information, see [Use the Retrieval API](./build/agent-experiences.md#use-the-retrieval-api).
