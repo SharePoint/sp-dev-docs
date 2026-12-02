@@ -11,7 +11,7 @@ The **SharePoint Online SPFx Yeoman Generator** helps you quickly create a Share
 > [!IMPORTANT]
 > This page assumes you've already installed all the necessary prerequisites for developing SharePoint Framework solutions. Verify the updated instructions outlined in the page [Set up your SharePoint Framework development environment](set-up-your-development-environment.md).
 
-For SPFx 1.24, use Node.js 26 LTS and the 1.24.1 generator. Generated projects use Heft, TypeScript 5.8, and, for React templates, React 18.3.1. See the [compatibility reference](compatibility.md) for supported alternatives and requirements for older releases.
+For SPFx 1.24, use Node.js 26 LTS and the 1.24.2 generator. Generated projects use Heft, TypeScript 5.8, and, for React templates, React 18.3.1. See the [compatibility reference](compatibility.md) for supported alternatives and requirements for older releases.
 
 The SharePoint Online SPFx Yeoman Generator (*the "SPFx generator"*), uses the responses to the questions the developer is prompted with to create a new SharePoint Framework (SPFx) project. Depending on some prompt responses, other questions are presented.
 
@@ -89,10 +89,10 @@ If you use `--skip-install`, run `npm install` before running the project. For w
 
 ## Install the SharePoint Online SPFx Yeoman Generator
 
-The SPFx generator is available as an [npm package](https://www.npmjs.com/package/@microsoft/generator-sharepoint). Install the SPFx 1.24.1 generator:
+The SPFx generator is available as an [npm package](https://www.npmjs.com/package/@microsoft/generator-sharepoint). Install the SPFx 1.24.2 generator:
 
 ```console
-npm install @microsoft/generator-sharepoint@1.24.1 --global
+npm install @microsoft/generator-sharepoint@1.24.2 --global
 ```
 
 To use another release, specify its version after `@` and select its supported Node.js environment first. For example, the following command is for a legacy SPFx 1.10 project, not a new SharePoint Online project:

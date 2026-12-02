@@ -47,10 +47,11 @@ The following table lists the SPFx and compatible versions of common tools and l
 
 For a new **SPFx 1.24** development environment, use **Node.js 26 LTS**. SPFx 1.24 also supports Node.js 22 (22.14.0 or later within the 22.x release line) and Node.js 24. The Node.js column lists supported versions, not their lifecycle status. For earlier SPFx releases, use the versions in their own rows rather than the 1.24 recommendation.
 
-Use [SPFx 1.24.1](release-1.24.1.md) for new projects. This maintenance update corrects the default project scaffolding's release-candidate package references without changing the SPFx 1.24 platform requirements.
+Use [SPFx 1.24.2](release-1.24.2.md) for new projects. This maintenance update corrects the default project scaffolding's release-candidate package references without changing the SPFx 1.24 platform requirements.
 
 |              SPFx               | Node.js       |   TypeScript   |    React    |
 | ------------------------------- | ------------- | -------------- | ----------- |
+| [1.24.2](release-1.24.2.md)     | v22, v24, v26 | v2.9 - v5.8    | v18.3.1     |
 | [1.24.1](release-1.24.1.md)     | v22, v24, v26 | v2.9 - v5.8    | v18.3.1     |
 | [1.24.0](release-1.24.0.md)     | v22, v24, v26 | v2.9 - v5.8    | v18.3.1     |
 | [1.23.2](release-1.23.2.md)     | v22           | v2.9 - v5.8    | v17.0.1     |

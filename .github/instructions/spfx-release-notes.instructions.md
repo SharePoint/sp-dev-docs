@@ -4,7 +4,7 @@ applyTo: "docs/spfx/release-*"
 
 # SharePoint Framework release notes
 
-Follow the [release notes template](../../docs/spfx/release-0.0.0.md.template) and the established upgrade pattern in the [1.24.0](../../docs/spfx/release-1.24.0.md) and [1.24.1](../../docs/spfx/release-1.24.1.md) release notes.
+Follow the [release notes template](../../docs/spfx/release-0.0.0.md.template) and the established upgrade pattern in the [1.24.0](../../docs/spfx/release-1.24.0.md), [1.24.1](../../docs/spfx/release-1.24.1.md) release notes and [1.24.2](../../docs/spfx/release-1.24.2.md) release notes.
 
 ## Release versions
 
