@@ -87,7 +87,7 @@ For trial container types:
 - Each developer can have only one trial container type in their tenant at a time.
 - The trial is valid for up to 30 days.
 - Up to five containers of the container type can be created, including active containers and containers in the recycle bin.
-- Each container has up to 1 GB of storage.
+- Each container has up to 200 MiB. 5 containers would have a max of 1 GB of storage.
 - The container type is restricted to the developer tenant.
 
 A trial container type can't be converted to production.
