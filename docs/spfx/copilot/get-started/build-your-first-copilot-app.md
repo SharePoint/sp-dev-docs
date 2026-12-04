@@ -24,7 +24,7 @@ You can follow these steps by watching the video on the Microsoft Community Lear
 Before you start, make sure you have the following in place:
 
 - A Microsoft 365 tenant with the SharePoint app catalog provisioned. For more information, see [Set up your SharePoint Framework development environment](../../set-up-your-development-environment.md).
-- The SharePoint Framework **1.24.1** development toolchain installed, including a supported [Node.js](https://nodejs.org) version and a code editor such as [Visual Studio Code](https://code.visualstudio.com). See the [compatibility reference](../../compatibility.md).
+- The SharePoint Framework **1.24.2** development toolchain installed, including a supported [Node.js](https://nodejs.org) version and a code editor such as [Visual Studio Code](https://code.visualstudio.com). See the [compatibility reference](../../compatibility.md) and [SPFx 1.24.0 release notes](../../release-1.24.0.md).
 - Permission to upload and deploy solution packages to your tenant app catalog.
 - A Microsoft 365 Copilot add-on USL (user-specific license) on top of your normal E3, E5, or E7 license for development, testing in Copilot Workbench, and use of the component in Copilot.
 - A supported browser or desktop client. iOS and Android, including Teams mobile, aren't supported at GA.
