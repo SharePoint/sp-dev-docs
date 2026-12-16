@@ -1,7 +1,7 @@
 ---
 title: Build a contract-file management starter with a coding agent
 description: Use SharePoint Embedded and a coding agent to organize two contract matters in a React starter, upload a sample file, and download it in your development tenant.
-ms.date: 12/08/2026
+ms.date: 12/16/2026
 ms.topic: how-to
 ai-usage: ai-assisted
 ---
@@ -19,9 +19,11 @@ next: share-files-manage-permissions.md
 
 Build a React starter that a legal team can use to organize contract files. A *matter* is a collection of documents for one contract, such as a master services agreement or a nondisclosure agreement (NDA). In this walkthrough, you'll create two matters, upload a note to one of them with a coding agent, and download that same note through the app. The starter doesn't implement legal review, approvals, electronic signatures, or renewal tracking.
 
-## Move from a sandbox to your development tenant
+## What runs in your development tenant
 
-If you explored a simulated contract workspace, the difference here is where the files live. A simulation uses sample data without signing you in. This starter uses your account to access real SharePoint Embedded resources. No sandbox data, IDs, or configuration carry over. Use the IDs returned by provisioning, not IDs from a demo.
+The React starter runs on your computer. SharePoint Embedded stores the files in your Microsoft 365 development tenant. The *owning app* is the Microsoft Entra application registered to manage this starter's storage. Its [*container type*](../plan/container-types-containers.md) groups the containers that belong to the app and defines settings they share, such as which applications can access them.
+
+Unlike a simulation, this walkthrough creates real containers, one for each matter and a default container. Use the resource IDs returned by provisioning. Data and IDs from a demo don't carry over.
 
 > [!CAUTION]
 > Use a development tenant and fictional files. The prompts create resources and can grant another user access. Check the tenant and review each proposed change before approving it.
@@ -54,6 +56,8 @@ Install the preview MCP server in your client. Record the client and installed s
 SharePoint Embedded stores the files and enforces access. If your app needs a due date or a contract stage, you can [define columns on a container and set field values on its files](container-metadata.md). Your app still implements the workflow that acts on those values.
 
 ## Build the app
+
+The React starter is a single-page application (SPA). It uses the Microsoft Authentication Library (MSAL) to sign you in and request access to Microsoft Graph on your behalf.
 
 Open an empty local folder in Visual Studio Code. For a new build, don't point the agent at an existing app. If you use more than one tenant, first [isolate this server's state](#check-the-servers-tenant).
 
@@ -180,7 +184,7 @@ Set separate absolute `SPE_DATA_DIR` and `AZURE_CONFIG_DIR` paths for each tenan
 
 ### Check the browser callback
 
-For `AADSTS9002326` or `AADSTS50011`, compare the exact URI requested by Microsoft Authentication Library (MSAL) with the app registration. Microsoft Entra ID [ignores localhost port numbers when matching redirects](/entra/identity-platform/reply-url#localhost-exceptions). Use distinct paths: for example, `http://localhost` for the MCP **Mobile and desktop applications** redirect and `http://localhost:5173/auth/callback.html` for the **Single-page application** redirect. Use the app's actual port. Configure the app to serve that callback page and use it in MSAL; changing the registration alone isn't enough.
+For `AADSTS9002326` or `AADSTS50011`, compare the exact URI requested by MSAL with the app registration. Microsoft Entra ID [ignores localhost port numbers when matching redirects](/entra/identity-platform/reply-url#localhost-exceptions). Use distinct paths: for example, `http://localhost` for the MCP **Mobile and desktop applications** redirect and `http://localhost:5173/auth/callback.html` for the **Single-page application** redirect. Use the app's actual port. Configure the app to serve that callback page and use it in MSAL; changing the registration alone isn't enough.
 
 ### Check trial capacity and content access
 
