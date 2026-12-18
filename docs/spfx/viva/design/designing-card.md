@@ -1,10 +1,10 @@
 ---
 title: Dashboard cards design guidance
-description: Design guidance for the Viva Connections custom cards
-ms.date: 08/28/2024
+description: Design custom cards for the SharePoint dashboard on desktop and mobile.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
-# Designing Viva Connections custom cards for your dashboard
+# Design custom cards for the SharePoint dashboard
 
 ## Principles
 
@@ -12,7 +12,7 @@ Cards are used to link resources, surface information, and power direct interact
 
 **Integrate rather than duplicate:** Take advantage of the experiences already available on your intranet, such as task assignments and completion, shift schedules, company policies, and more.
 
-**Stay in context:** Design cards to avoid making users jump around to different experiences. For example, it's ideal if you can keep interactions within the Viva Connections app using the [Quick View](design-intro.md#quick-view). The next best is to keep user interactions within the dashboard.
+**Stay in context:** Let users complete tasks without leaving the SharePoint dashboard. Use a [Quick View](design-intro.md#quick-view) when a task needs more space than the Card View provides.
 
 **Bring cards to life with relevant and dynamically refreshable data:** Company stock price, due dates for training or projects, task assignment updates, and remaining vacation days are some examples.
 
@@ -20,7 +20,7 @@ Cards are used to link resources, surface information, and power direct interact
 
 ## Anatomy of cards
 
-The Connections dashboard is made up of cards that each serve a specific purpose. Each card is a container and is composed of the following sections and elements:
+Each card on the SharePoint dashboard serves a specific purpose. A card contains the following sections and elements:
 
 **Medium card Layout:**
 
@@ -147,7 +147,7 @@ Here are the best practices for designing card interactions:
 - The secondary button can used either on its own or with the primary button if two actions are needed (only available in large-size card layouts). If it's used with the primary button, make sure it's linked to the second most important action on the card. In that case, the card itself will become the least important action.
 - For button labels, use concise and clear text that accurately reflects button behavior. For example 'View tasks' can be better than only 'View'.
 - Make sure each interaction on the card is unique.
-- Design cards to avoid making users jump around to different experiences. For example, it's ideal if you can keep interactions within the Viva Connections app using the Quick View. The next best is to keep user interactions within the dashboard.
+- Use a Quick View to keep users in the SharePoint app in Teams while they complete a task.
 
 > [!NOTE]
 > Due to lack of space:

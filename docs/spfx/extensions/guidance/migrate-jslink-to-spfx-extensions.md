@@ -1,7 +1,7 @@
 ---
 title: Migrating JSLink customizations to SharePoint Framework Field Customizers
 description: Describes how migrating JSLink customizations to SharePoint Framework field customizers and outlines benefits of migrating existing JSLink customizations.
-ms.date: 02/27/2026
+ms.date: 12/18/2026
 ms.localizationpriority: medium
 ---
 
@@ -58,9 +58,7 @@ An additional benefit that the SharePoint Framework offers you is isolation of y
 
 ### Run as the current user
 
-In customizations built by using JSLink, whenever you needed to communicate with SharePoint, all you had to do was to call its API. The client-side solution was running in the browser in the context of the current user, and by automatically sending the authentication cookie along with the request, your solution could directly connect to SharePoint. No additional authentication, such as when using SharePoint Add-ins, was necessary to communicate with SharePoint.
-
-The same mechanism applies to customizations built on the SharePoint Framework that also run under the context of the currently authenticated user and don't require any additional authentication steps to communicate with SharePoint. The security context is that of the currently connected user, which implies that from a security perspective, you need to be careful when installing any SharePoint Framework Extension in any target site collection.
+SPFx extensions run as the signed-in user. Use [SPHttpClient](../../connect-to-sharepoint.md) for SharePoint REST requests. Review the extension's code and dependencies before deployment, and test with accounts that have different permissions.
 
 ### Use only client-side code
 

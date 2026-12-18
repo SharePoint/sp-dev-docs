@@ -19,7 +19,7 @@ The `officeFabricIconFontName` manifest's property allows developers to use the 
 
 There are two limitations to this property:
 
-1. Viva Connections for Mobile doesn't support arbitrary Fluent UI icons. Therefore, the icon could be missing in the card bar on mobile.
+1. The SharePoint app in Teams on mobile doesn't support all Fluent UI icons. An unsupported icon might be missing from the card bar.
 ![Card bar on mobile](../../../images/viva-extensibility/icons-limitations-card-bar-mobile.png)
 1. The toolbox doesn't support the "Card Designer" icons. Therefore, the icon could be missing in the toolbox.
 ![Missing icon in the Toolbox](../../../images/viva-extensibility/icons-limitations-toolbox.png)

@@ -1,7 +1,7 @@
 ---
 title: Grouping support with ListView Command Set extension
 description: Use the group element in a ListView Command Set manifest to build a two-level hierarchy of commands in the SPFx list and library toolbar.
-ms.date: 03/19/2026
+ms.date: 12/18/2026
 author: VesaJuvonen
 ms.author: vesaj
 ms.topic: concept-article
@@ -85,5 +85,5 @@ Here's an example extension manifest that uses `group` element and type to defin
 ## See also
 
 - [Build your first ListView Command Set extension](../get-started/building-simple-cmdset-with-dialog-api.md)
-- [Migrate from UI extensions to ListView Command Sets](../../../sp-add-ins-modernize/from-ui-extensions-to-listview-command-sets.md)
+- [Migrate user custom actions to SPFx extensions](migrate-user-customactions-to-spfx-extensions.md)
 - [Overview of SharePoint Framework Extensions](../overview-extensions.md)

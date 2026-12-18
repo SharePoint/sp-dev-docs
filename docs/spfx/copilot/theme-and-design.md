@@ -1,7 +1,7 @@
 ---
 title: Theme and design for the Copilot canvas
 description: Learn how to style Copilot UX components to match the Microsoft 365 Copilot canvas in both inline and fullscreen display modes.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -23,7 +23,7 @@ The host sends its state in `this.hostContext`. Every field is optional.
 | `deviceCapabilities` | `{ touch?, hover? }` | Whether the device supports touch and hover. |
 
 > [!NOTE]
-> Mobile-related host context fields don't establish client support. Copilot UX components aren't supported on iOS or Android at GA, including Teams mobile. See [Availability](overview-copilot-apps.md#availability).
+> Mobile-related host context fields don't establish client support. Verify availability in your tenant during the phased mobile rollout. See [Availability](overview-copilot-apps.md#availability).
 
 The framework calls `render()` again when a value changes. Read `this.hostContext` on every render, and don't keep a copy:
 

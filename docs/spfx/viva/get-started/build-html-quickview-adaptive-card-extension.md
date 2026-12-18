@@ -1,12 +1,12 @@
 ---
 title: Build an HTML Quick View SharePoint Framework Adaptive Card Extension
-description: Adaptive Card Extensions (ACEs) are a SharePoint Framework component type, which enable developers to build rich, native extensions to Viva Connections' Dashboards and SharePoint Pages. In this tutorial, you'll learn how to use HTML to implement a QuickView.
-ms.date: 02/18/2026
+description: Learn how to build an HTML Quick View for a SharePoint Framework Adaptive Card Extension (ACE) on the SharePoint dashboard and SharePoint pages.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
 # Build an HTML Quick View SharePoint Framework Adaptive Card Extension
 
-The SharePoint Framework (SPFx) v1.20 release introduced a new option to use HTML to render the Viva Connection Adaptive Card Extension (ACE) Quick Views. This enables more advanced user experiences. You can even use whatever suitable JavaScript web framework you prefer (ie: React etc.) in your Quick View experiences.
+Starting with SharePoint Framework (SPFx) v1.20, you can use HTML to render a Quick View for an Adaptive Card Extension (ACE) on the [SharePoint dashboard](../overview-viva-connections.md). You can also use a JavaScript framework such as React.
 
 Use [BaseWebQuickView](/javascript/api/sp-adaptive-card-extension-base/basewebquickview) as the base class for an HTML Quick View.
 
@@ -179,9 +179,9 @@ The last step is to update the Quick View component to import the style sheet an
             <p>
             Starting with SPFx 1.20, you can use any HTML in the ACE Quick Views to build engaging employee experiences!
             </p>
-            <h4>Learn more about Viva Connections extensibility development:</h4>
+            <h4>Learn more about extending the SharePoint dashboard:</h4>
               <ul class="${styles.links}">
-                <li><a href="https://aka.ms/spfx" target="_blank">Viva Connections Extensibility Overview</a></li>
+                <li><a href="https://learn.microsoft.com/sharepoint/dev/spfx/viva/overview-viva-connections" target="_blank">SharePoint dashboard extensibility overview</a></li>
                 <li><a href="https://aka.ms/spfx" target="_blank">SharePoint Framework Overview</a></li>
 
                 <li><a href="https://aka.ms/m365pnp" target="_blank">Microsoft 365 Developer Community</a></li>

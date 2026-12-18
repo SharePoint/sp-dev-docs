@@ -353,7 +353,7 @@ The numeric text in the center displays the sum of all the **y** values in the s
 
 ## See Also
 
-- Video: **[Introducing new Viva Connections chart card layout option](https://www.youtube.com/watch?v=JOIb4KhiWAI)**
+- Video: **[Introducing the chart card layout for the SharePoint dashboard](https://www.youtube.com/watch?v=JOIb4KhiWAI)**
 - Sample: **[Chart Card - Page Creation](https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ChartCard-PageCreation)**
 - Sample: **[Chart Card - Three Series](https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ChartCard-ThreeSeries)**
 - Sample: **[Chart Card - Data Visualization Options](https://github.com/pnp/sp-dev-fx-aces/tree/main/samples/ChartCard-DataVisualizationOptions)**

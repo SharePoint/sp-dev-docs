@@ -153,7 +153,7 @@
       href: spfx/set-up-your-developer-tenant.md
     - name: Set up development environment
       href: spfx/set-up-your-development-environment.md
-    - name: Set up development environment (Gulp)
+    - name: Set up development environment (legacy Gulp toolchain)
       href: spfx/set-up-your-development-environment-gulp-toolchain.md
   - name: Web parts
     items:
@@ -193,7 +193,7 @@
         href: spfx/web-parts/basics/configure-web-part-icon.md
       - name: Hide from the toolbox
         href: spfx/web-parts/basics/hide-web-part-from-toolbox.md
-      - name: Use Office UI Fabric React components
+      - name: Use Office UI Fabric React components (legacy)
         href: spfx/web-parts/get-started/use-fabric-react-components.md
       - name: Use full-width column
         href: spfx/web-parts/basics/use-web-parts-full-width-column.md
@@ -253,6 +253,70 @@
         href: spfx/extensions/basics/tenant-wide-deployment-extensions.md
       - name: Pre-allocated placeholders
         href: spfx/extensions/basics/preallocated-space-placeholders.md
+  - name: Adaptive Card Extensions
+    items:
+    - name: SharePoint dashboard overview
+      href: spfx/viva/overview-viva-connections.md
+    - name: Build your first SharePoint Adaptive Card Extension
+      href: spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension.md
+    - name: Design guidance
+      items:
+      - name: Introduction
+        href: spfx/viva/design/design-intro.md
+      - name: Card View design
+        href: spfx/viva/design/designing-card.md
+      - name: Quick View design
+        href: spfx/viva/design/designing-quick-view.md
+      - name: Quick View samples
+        href: spfx/viva/design/quick-view-samples.md
+      - name: Fluent UI icon limitations
+        href: spfx/viva/get-started/fluent-icons-limitations.md
+    - name: Features
+      items:
+      - name: Media upload
+        href: spfx/viva/get-started/actions/media-upload/MediaUploadDocumentation.md
+      - name: Focus feature
+        href: spfx/viva/features/focus-feature/FocusFeatureDocumentation.md
+      - name: Advanced API features in Card Designer
+        href: spfx/viva/features/card-designer/card-designer-api-support.md
+    - name: Tutorials
+      items:
+      - name: Advanced Card View functionality
+        href: spfx/viva/get-started/advanced-card-view-functionality.md
+      - name: Advanced Quick View functionality
+        href: spfx/viva/get-started/advanced-quick-view-functionality.md
+      - name: Build an HTML Quick View
+        href: spfx/viva/get-started/build-html-quickview-adaptive-card-extension.md
+      - name: Make a Quick View compatible with dark mode
+        href: spfx/viva/get-started/making-quickview-compatable-darkmode-mobile.md
+      - name: Adaptive Card Extensions and Teams apps
+        href: spfx/viva/get-started/adaptive-card-extensions-and-teams.md
+      - name: Create an Adaptive Card Extension with the select media action
+        href: spfx/viva/get-started/actions/media-upload/MediaUploadTutorial.md
+      - name: Configure media upload in the property pane
+        href: spfx/viva/get-started/actions/media-upload/MediaUploadPropertyPane.md
+      - name: Use the focus feature
+        href: spfx/viva/features/focus-feature/FocusFeatureTutorial.md
+      - name: Create a People Search Adaptive Card Extension
+        href: spfx/viva/get-started/build-people-search-adaptive-card-extension.md
+      - name: Create a Data Visualization Adaptive Card Extension
+        href: spfx/viva/get-started/build-data-visualization-adaptive-card-extension.md
+    - name: Migrate existing ACEs to SharePoint Framework v1.18.0
+      href: spfx/viva/get-started/migrate-to-spfx-1-18.md
+    - name: Known issues
+      href: spfx/viva/known-issues-adaptive-cards.md
+    - name: Extend the SharePoint dashboard (learning path)
+      href: /training/paths/m365-extend-viva-connections
+    - name: Create Adaptive Card Extensions (learning module)
+      href: /training/modules/sharepoint-spfx-adaptive-card-extension-card-types
+    - name: Retired geolocation actions
+      items:
+      - name: Geolocation action reference
+        href: spfx/viva/get-started/actions/geolocation/GeolocationDocumentation.md
+      - name: Identify geolocation actions in an ACE
+        href: spfx/viva/get-started/actions/geolocation/GeolocationTutorial.md
+      - name: Geolocation settings in Card Designer
+        href: spfx/viva/get-started/actions/geolocation/GeolocationPropertyPane.md
   - name: Copilot UX components
     items:
     - name: Overview
@@ -522,7 +586,7 @@
       href: /sharepoint/dev/spfx/build-for-teams-overview
     - name: Extend Outlook and Office
       href: /sharepoint/dev/spfx/office/overview
-    - name: Microsoft Viva Connections
+    - name: SharePoint app in Teams
       href: /sharepoint/dev/spfx/viva/overview-viva-connections
     - name: SharePoint 2019 & SE support
       href: spfx/sharepoint-2019-and-subscription-edition-support.md
@@ -768,68 +832,6 @@
       href: spfx/web-parts/get-started/using-web-part-as-ms-teams-tab.md
     - name: Build meeting apps for Microsoft Teams with SPFx
       href: spfx/build-for-teams-meeting-app.md
-- name: Microsoft Viva Connections
-  items:
-  - name: Overview
-    href: spfx/viva/overview-viva-connections.md
-  - name: Adaptive Card Extension Features
-    items:
-    - name: Location capabilities in Adaptive Card Extension
-      href: spfx/viva/get-started/actions/geolocation/GeolocationDocumentation.md
-    - name: Media upload in Adaptive Card Extension
-      href: spfx/viva/get-started/actions/media-upload/MediaUploadDocumentation.md
-    - name: Focus feature in Adaptive Card Extension
-      href: spfx/viva/features/focus-feature/FocusFeatureDocumentation.md
-    - name: Card Designer advance API features
-      href: spfx/viva/features/card-designer/card-designer-api-support.md
-  - name: Adaptive Card Extension Design Guidance
-    items:
-    - name: Introduction
-      href: spfx/viva/design/design-intro.md
-    - name: Card View Design
-      href: spfx/viva/design/designing-card.md
-    - name: Quick View Design
-      href: spfx/viva/design/designing-quick-view.md
-    - name: Quick View Samples
-      href: spfx/viva/design/quick-view-samples.md
-    - name: Adaptive Card Extensions Iconography Limitations
-      href: spfx/viva/get-started/fluent-icons-limitations.md
-  - name: Tutorials
-    items:
-    - name: Build your first SharePoint Adaptive Card Extension
-      href: spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension.md
-    - name: Advanced Card View Functionality
-      href: spfx/viva/get-started/advanced-card-view-functionality.md
-    - name: Advanced Quick View Functionality
-      href: spfx/viva/get-started/advanced-quick-view-functionality.md
-    - name: Adaptive Card Extensions and Teams Apps
-      href: spfx/viva/get-started/adaptive-card-extensions-and-teams.md
-    - name: Create an Adaptive Card Extension with geolocation action
-      href: spfx/viva/get-started/actions/geolocation/GeolocationTutorial.md
-    - name: Geolocation capabilities with the property pane of an ACE
-      href: spfx/viva/get-started/actions/geolocation/GeolocationPropertyPane.md
-    - name: Create an Adpative Card Extension with the select media action
-      href: spfx/viva/get-started/actions/media-upload/MediaUploadTutorial.md
-    - name: Media Upload capability via property pane of an ACE
-      href: spfx/viva/get-started/actions/media-upload/MediaUploadPropertyPane.md
-    - name: Create a People Search Adaptive Card Extension
-      href: spfx/viva/get-started/build-people-search-adaptive-card-extension.md
-    - name: Create a Data Visualization Adaptive Card Extension
-      href: spfx/viva/get-started/build-data-visualization-adaptive-card-extension.md
-    - name: Build an HTML Quick View SharePoint Framework Adaptive Card Extension
-      href: spfx/viva/get-started/build-html-quickview-adaptive-card-extension.md
-    - name: Using focus feature in an ACE
-      href: spfx/viva/features/focus-feature/FocusFeatureTutorial.md
-    - name: Making Quick View compatible with dark mode
-      href: spfx/viva/get-started/making-quickview-compatable-darkmode-mobile.md
-    - name: Migrate existing ACEs to SharePoint Framework v1.18.0
-      href: spfx/viva/get-started/migrate-to-spfx-1-18.md
-  - name: Known issues
-    href: spfx/viva/known-issues-adaptive-cards.md
-  - name: Extend Viva Connections Learning Path
-    href: /training/paths/m365-extend-viva-connections
-  - name: Create ACE's for Viva Connections Learning Module
-    href: /training/modules/sharepoint-spfx-adaptive-card-extension-card-types
 - name: Business Apps & Process Automation
   items:
   - name: Overview
@@ -955,8 +957,6 @@
     href: general-development/sharepoint-2019-development-platform.md
   - name: Programming models
     items:
-    - name: Overview
-      href: general-development/programming-models-in-sharepoint.md
     - name: Build farm solutions
       href: general-development/build-farm-solutions-in-sharepoint.md
       items:
@@ -968,11 +968,8 @@
         href: general-development/virtual-directories-in-sharepoint-solutions.md
     - name: Access SharePoint from mobile and native device apps
       href: general-development/access-sharepoint-from-mobile-and-native-device-apps.md
-    - name: Build Windows Phone apps that access SharePoint
-      href: general-development/build-windows-phone-apps-that-access-sharepoint.md
+    - name: Windows Phone apps
       items:
-      - name: Set up an environment for developing mobile apps
-        href: general-development/how-to-set-up-an-environment-for-developing-mobile-apps-for-sharepoint.md
       - name: Application templates in Visual Studio
         href: general-development/overview-of-windows-phone-sharepoint-application-templates-in-visual-studio.md
       - name: List Application template
@@ -995,8 +992,6 @@
         href: general-development/how-to-configure-and-use-push-notifications-in-sharepoint-apps-for-windows.md
       - name: Create a mobile app that contains data from an external data source
         href: general-development/how-to-create-a-mobile-app-in-sharepoint-that-contains-data-from-an-externa.md
-      - name: Integrate maps with Windows Phone apps and lists
-        href: general-development/how-to-integrate-maps-with-windows-phone-apps-and-sharepoint-lists.md
       - name: Build search-driven mobile apps with the Navigation and Event Logging REST interfaces
         href: general-development/how-to-build-search-driven-mobile-apps-with-the-navigation-and-event-logging-res.md
       - name: SharePoint mobile object model
@@ -1196,8 +1191,7 @@
       items:
       - name: What's new for developers
         href: general-development/what-s-new-for-developers-in-social-and-collaboration-features-in-sharepoint-201.md
-      - name: Get started developing with social features
-        href: general-development/get-started-developing-with-social-features-in-sharepoint.md
+      - name: Develop with social features
         items:
         - name: Read and write to the social feed by using the .NET client object model
           href: general-development/how-to-learn-to-read-and-write-to-the-social-feed-by-using-the-net-client-object.md
@@ -1583,18 +1577,10 @@
       href: general-development/upgrade-web-templates-for-sharepoint.md
     - name: Use Feature upgrade to apply new master pages
       href: general-development/use-feature-upgrade-to-apply-new-sharepoint-master-pages-when-upgrading-fro.md
-  - name: Set up a development environment for SharePoint
-    href: general-development/set-up-a-general-development-environment-for-sharepoint.md
-  - name: How-tos for SharePoint
-    href: general-development/how-tos-for-sharepoint.md
   - name: Code samples for SharePoint
     href: general-development/code-samples-for-sharepoint.md
-  - name: Choose the right API set
-    href: general-development/choose-the-right-api-set-in-sharepoint.md
   - name: SharePoint Workflow Manager
     href: general-development/set-up-and-configure-sharepoint-workflow-manager.md
-  - name: SharePoint Application Lifecycle Management
-    href: general-development/sharepoint-server-application-lifecycle-management.md
   - name: Accessibility
     href: general-development/accessibility-in-sharepoint.md
   - name: Detect the installed SKU
@@ -1718,8 +1704,6 @@
       href: solution-guidance/multigeo-sites.md
     - name: Provision classic team sites
       href: solution-guidance/multigeo-sites-provisioning.md
-    - name: Manage SharePoint Framework solutions
-      href: solution-guidance/multigeo-apps.md
     - name: Work with user profiles
       href: solution-guidance/multigeo-userprofileexperience.md
     - name: Search in a tenant
@@ -1750,8 +1734,6 @@
     items:
     - name: 'Support % and # in files and folders with ResourcePath API'
       href: solution-guidance/supporting-and-in-file-and-folder-with-the-resourcepath-api.md
-    - name: SharePoint change log
-      href: solution-guidance/query-sharepoint-change-log-with-changequery-and-changeToken.md
   - name: Security and performance
     items:
     - name: Avoid getting throttled or blocked in SharePoint Online
@@ -1765,8 +1747,6 @@
       href: solution-guidance/security-webapppolicies.md
     - name: Migrate from permissive to strict tenant setting
       href: solution-guidance/security-permissivesetting.md
-    - name: Set external sharing in Office 365
-      href: solution-guidance/Set-external-sharing-on-site-collections-in-Office-365.md
   - name: PnP remote provisioning
     items:
     - name: Overview
@@ -1801,44 +1781,10 @@
     href: https://pnp.github.io/powershell
 - name: SharePoint APIs
   items:
-  - name: Overview
-    href: sp-add-ins/sharepoint-net-server-csom-jsom-and-rest-api-index.md
-  - name: Admin APIs authentication and authorization
-    href: sp-add-ins/sharepoint-admin-apis-authentication-and-authorization.md
   - name: SharePoint CSOM API
     items:
-    - name: Complete basic operations
-      href: sp-add-ins/complete-basic-operations-using-sharepoint-client-library-code.md
-    - name: Using CSOM for .NET Standard
-      href: sp-add-ins/using-csom-for-dotnet-standard.md
     - name: MediaServiceMetadata discontinued
       href: apis/csom/mediaServiceMetadata-field-value-is-no-longer-available.md
-  - name: "Complete basic operations: JSOM"
-    href: sp-add-ins/complete-basic-operations-using-javascript-library-code-in-sharepoint.md
-  - name: SharePoint REST API v1
-    items:
-    - name: Overview
-      href: sp-add-ins/get-to-know-the-sharepoint-rest-service.md
-    - name: Complete basic operations
-      href: sp-add-ins/complete-basic-operations-using-sharepoint-rest-endpoints.md
-    - name: Work with lists and list items
-      href: sp-add-ins/working-with-lists-and-list-items-with-rest.md
-    - name: Work with folders and files
-      href: sp-add-ins/working-with-folders-and-files-with-rest.md
-    - name: Retrieve the URL of the tenant app catalog
-      href: sp-add-ins/retrieve-tenant-app-catalog-url-rest.md
-    - name: Determine endpoint URIs
-      href: sp-add-ins/determine-sharepoint-rest-service-endpoint-uris.md
-    - name: Use OData query operations
-      href: sp-add-ins/use-odata-query-operations-in-sharepoint-rest-requests.md
-    - name: Navigate data structure
-      href: sp-add-ins/navigate-the-sharepoint-data-structure-represented-in-the-rest-service.md
-    - name: Synchronize items
-      href: sp-add-ins/synchronize-sharepoint-items-using-the-rest-service.md
-    - name: Upload a file
-      href: sp-add-ins/upload-a-file-by-using-the-rest-api-and-jquery.md
-    - name: Make batch requests
-      href: sp-add-ins/make-batch-requests-with-the-rest-apis.md
   - name: SharePoint REST API v2
     href: apis/sharepoint-rest-graph.md
   - name: Application Lifecycle Management (ALM) APIs

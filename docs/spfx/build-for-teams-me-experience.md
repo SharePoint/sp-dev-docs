@@ -73,7 +73,7 @@ This approach is ideal for organizations that want to offer their users a Me-exp
 ## Build a multi-tab personal Teams app
 
 > [!IMPORTANT]
-> When you are planning to embed SharePoint sites in Microsoft Teams, please use the [Viva Connections model](/sharepoint/guide-to-setting-up-viva-connections) for the supported experience.
+> To make your organization's SharePoint home site available in Microsoft Teams, use the [SharePoint app in Teams](/sharepoint/homesites/sharepoint-app-in-teams-overview).
 
 Another approach to offer your users a Me-experience in Microsoft Teams using SharePoint Framework is by building a multi-tab [personal Teams app](/microsoftteams/platform/concepts/design/personal-apps?WT.mc_id=m365-9762-wmastyka).
 

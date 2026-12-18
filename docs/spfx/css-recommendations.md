@@ -1,7 +1,7 @@
 ---
 title: Recommendations for working with CSS in SharePoint Framework solutions
 description: Use CSS to define how your SharePoint Framework customization should look and behave.
-ms.date: 08/28/2017
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 # Recommendations for working with CSS in SharePoint Framework solutions
@@ -10,9 +10,7 @@ When building SharePoint Framework solutions, you can use CSS to define how your
 
 ## SharePoint Framework customizations are part of the page
 
-When building SharePoint customizations using the add-in model, the solution is isolated from other elements on the page. Your code can be executed in an `iframe` as an add-in part, or as an immersive application that takes control of the whole page. In both cases, your code isn't affected by other elements and styles defined on the page.
-
-SharePoint Framework solutions are a part of the page and integrate fully with the page's DOM. While this removes many restrictions that come with the add-in model, it exposes your solution to risk. Because it's a part of the page, unless explicitly isolated, all CSS styles present on the page apply to it, potentially resulting in an experience different from what you intended. To avoid such risks, you should define your CSS styles in such a way so that they won't affect anything else on the page other than your customization.
+SharePoint Framework web parts render in the SharePoint page's DOM. Page styles can affect your web part, and global selectors in your web part can affect other components. Scope styles to your component's container and avoid relying on SharePoint's internal CSS classes or page structure.
 
 ## Organize CSS files in your solution
 

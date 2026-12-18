@@ -124,7 +124,7 @@ In this case, we'll modify the code to use Microsoft Graph to get access on the 
                   <div>
                     <h3>Welcome to SharePoint Framework!</h3>
                     <p>
-                      The SharePoint Framework (SPFx) is a extensibility model for Microsoft Viva, Microsoft Teams and SharePoint. It's the easiest way to extend Microsoft 365 with automatic Single Sign On, automatic hosting and industry standard tooling.
+                      Use the SharePoint Framework (SPFx) to extend SharePoint pages, the SharePoint dashboard, and Microsoft Teams. It's the easiest way to extend Microsoft 365 with automatic Single Sign On, automatic hosting and industry standard tooling.
                     </p>
                   </div>
                   <div id="spListContainer" />

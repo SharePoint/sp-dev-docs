@@ -6,12 +6,7 @@ ms.localizationpriority: high
 ---
 # Extend Outlook and Office with the SharePoint Framework
 
-The SharePoint Framework (SPFx) v1.16 release added support for the [Microsoft Teams JavaScript client SDK v2](/javascript/api/overview/msteams-client). The Microsoft Teams JavaScript client SDK v2 introduced the ability to enable [Teams apps to run in Outlook at Office, in addition to Microsoft Teams](/microsoftteams/platform/m365-apps/overview).
-
-With this improvement in SPFx v1.16 forward, developers can now use the SPFx to create apps for Outlook and Office using the [existing support for creating apps for Microsoft Teams](/sharepoint/dev/spfx/build-for-teams-overview).
-
-> [!NOTE]
-> Creating traditional [Office add-in solutions](https://learn.microsoft.com/en-us/office/dev/add-ins/) with SPFx is not supported. This pattern focuses on the model where Teams apps can run also in Outlook or within other Microsoft 365 products.
+Starting with SharePoint Framework (SPFx) v1.16, you can [build a Teams app with SPFx](../build-for-teams-overview.md) and [make it available in Outlook and other supported Microsoft 365 apps](/microsoftteams/platform/m365-apps/overview). This approach uses the [Microsoft Teams JavaScript client SDK v2](/javascript/api/overview/msteams-client) and the Teams app manifest.
 
 This web-part/Teams app hosting model is separate from **Copilot UX components**. You can share UI/business logic, but each host needs the appropriate adapter and package configuration. Copilot UX component GA doesn't make a component manifest directly runnable in Outlook or Office. See [Copilot client availability](../copilot/overview-copilot-apps.md#availability) and the [combined Copilot/Teams packaging limitation](../copilot/development-and-deployment.md#combined-copilot-and-teams-solutions).
 

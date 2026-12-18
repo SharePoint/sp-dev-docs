@@ -1,7 +1,7 @@
 ---
 title: Connect to SharePoint using the JavaScript Object Model (JSOM)
 description: How to use SharePoint JSOM when building solutions on the SharePoint Framework.
-ms.date: 01/29/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -13,7 +13,7 @@ ms.localizationpriority: high
 > [!IMPORTANT]
 > JSOM is considered a legacy option to operate the data in SharePoint Online. You should be looking into using the SharePoint REST API or Microsoft Graph APIs either directly or through the [Microsoft Graph SDKs](/graph/sdks/sdk-installation) or with the [PnPjs JavaScript Library](https://github.com/pnp/pnpjs).
 
-When building SharePoint customizations, you might have used the SharePoint [JavaScript Object Model (JSOM)](../../../sp-add-ins/complete-basic-operations-using-javascript-library-code-in-sharepoint.md) to communicate with SharePoint. This is no longer the recommended path (see [Considerations](#considerations) later in this article). However, there are still valid use cases for using the JSOM API such as code migration.
+Use the SharePoint JavaScript Object Model (JSOM) when maintaining or migrating existing code. For new development, see [Connect to SharePoint APIs](../../connect-to-sharepoint.md).
 
 To use SharePoint JSOM in your SharePoint Framework component, you must include it in your project. This wasn't previously required because it was already available on SharePoint pages for you to use. In the SharePoint Framework, you must explicitly load it into your component.
 

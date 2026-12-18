@@ -1,7 +1,7 @@
 ---
 title: Team-based development on the SharePoint Framework
 description: Prepare your dev environment, work with internal packages, ensure code consistency and quality, and upgrade projects.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 # Team-based development on the SharePoint Framework
@@ -119,16 +119,11 @@ One location developers should particularly pay attention not to include in the 
 
 ### Get the project from source control
 
-The first time you'll get the project from source control, you'll get the project's source code but none of the SharePoint Framework libraries required to build the project. Similarly to when working with .NET projects and using NuGet packages, you have to restore the dependencies first. In SharePoint Framework projects, similarly to all other projects built on top of Node.js, you do that by executing **npm install** in the command line. npm will use the information from the **package.json** file combined with the information from the **package-lock.json** file and install all packages.
-
-> [!NOTE]
-> Typically restoring dependencies using the **npm install** command requires internet connectivity as packages are downloaded from **https://registry.npmjs.org**.
->
-> If you experience network connectivity issues or the npmJS registry is unavailable your build will fail. There are a number of ways to mitigate this limitation. One of them is using [shrinkpack](https://github.com/JamieMason/shrinkpack) to download tarballs of all dependencies and have them stored in the source control. Shrinkpack automatically updates the **npm-shrinkwrap.json** file to use the local tarballs allowing for offline installation of the project's dependencies.
+For an npm project with a committed **package-lock.json**, run `npm ci` to restore the locked dependency versions. Configure access to the required package registries in both development and CI.
 
 Some of the packages are compiled into binaries during the installation process. This compilation process is specific to the architecture and operating system. If you restore dependencies in a Docker container running Linux and would then try to build the project on your Windows host you would get an error reporting the mismatch in the environment type used to build and run the binaries.
 
-As your team develops the solution, new or updated dependencies might be added to the project. If the **package.json** file has changed since you last got the project from the source control, you'll have to run **npm install** in the command line to install the missing dependencies. If you're unsure if the **package.json** file has changed, you can run **npm install** in the command line just to be sure that you have the latest dependencies, without any harm to the project.
+Run `npm ci` again after pulling dependency changes. If **package.json** and the lockfile disagree, resolve the discrepancy before building.
 
 ### Add packages to your project
 
@@ -137,9 +132,7 @@ Using existing packages to accomplish specific tasks allows you to be more produ
 > [!IMPORTANT]
 > Since there's no formal verification process before a package is published to `https://www.npmjs.com`, you should carefully examine if you can use the particular package both from the contents and license point of view.
 
-To add a package to your SharePoint Framework project execute the **npm install {package} --save** or **npm install {package} --save-dev** command in the command line, for example: **npm install angular --save**. Using the **--save** or **--save-dev** argument ensures that the package is added to the **package.json** file and other developers on your team will get it as well when restoring dependencies. Without it building the project on a machine other than your own will fail. When adding packages that are required by your solution on runtime, such as Angular or jQuery, you should use the **--save** argument. Packages that are required in the build process, such as additional Gulp tasks, should be installed with the **--save-dev** argument.
-
-When installing a package, if you don't specify a version, npm will install the latest version available in the package registry (`https://www.npmjs.com` by default), which usually is the version that you'll want to use. One specific case when you have to specify the version of the package is when you're using **npm-shrinkwrap.json** and want to upgrade an existing package to a newer version. By default npm will install the version listed in the **npm-shrinkwrap.json** file. Specifying the version number in the **npm install** command, like **npm install angular@1.5.9 --save**, will install that package and update the version number in the **npm-shrinkwrap.json** file.
+Use `npm install <package>@<version>` for runtime dependencies and add `--save-dev` for development tools. Check the [SPFx compatibility reference](compatibility.md) before choosing a version. Use `--save-exact` for packages that require an exact version, such as React. Review and commit both **package.json** and **package-lock.json**.
 
 ## Working with internal packages
 
@@ -247,14 +240,14 @@ SharePoint Framework package is structured like a Node.js package. Its dependenc
 
 #### Increase solution package version in package-solution.json
 
-SharePoint Framework solutions are deployed using an **\*.sppkg** file installed in the app catalog on a SharePoint tenant. An **\*.sppkg** file is similar to a SharePoint add-in package and follows the same versioning conventions. The current version of the **\*.sppkg** package is defined using a four-part (MAJOR.MINOR.REVISION.BUILD) number stored in the **config/package-solution.json** file. For clarity, developers should keep this number in sync with the version number in the **package.json** file as both number refer to the version of the project as a whole.
+Set the four-part version (`MAJOR.MINOR.REVISION.BUILD`) of the `.sppkg` in **config/package-solution.json**. Track it alongside the project's semantic version in **package.json**. For example, project version `2.3.0` can correspond to solution version `2.3.0.0`.
 
 > [!NOTE]
 > Increasing the version number in the **package-solution.json** file between releases is required in order for the new version of the package to be correctly deployed in SharePoint.
 
 ### Update dependencies
 
-One of the reasons for an update of a SharePoint Framework project might be a change to one of the underlying dependencies, for example a new release of Angular with bug fixes and performance improvements. If your team follows the recommended approach of using npm shrinkwrap for locking dependency versions, then you would use the **npm install {package}@{version} --save** command to update your dependency to the specific version and test your project to verify that it works as expected with the latest updates. Depending on how the changes to the underlying dependencies impact the project, the overall project update might vary from a patch to a full major release.
+To update a dependency, install the intended version, review the lockfile changes, and test the solution in each target host.
 
 > [!IMPORTANT]
 > Keep the dependency manifest and lockfile synchronized. `npm install` reconciles deliberate dependency changes; `npm ci` requires a consistent lockfile and fails when it doesn't match the manifest. Review and commit both files. Don't delete the lockfile as a routine upgrade step.

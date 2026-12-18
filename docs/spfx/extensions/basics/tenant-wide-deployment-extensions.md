@@ -1,7 +1,7 @@
 ---
 title: Tenant Wide Deployment of SharePoint Framework Extensions
 description: Activating SharePoint Framework extensions across tenant from centralized location.
-ms.date: 11/18/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 # Tenant-wide Deployment of SharePoint Framework Extensions
@@ -20,7 +20,7 @@ SharePoint Framework solution will need to be configured to use [Tenant-scoped s
 
 ## Controlling tenant wide deployment from App Catalog site collection
 
-App catalog site collection is used to deploy SharePoint add-ins and SharePoint Framework components to the tenant. This site collection is created by tenant administrator and it is used to manage what customizations are available for end users in actual content site collections.
+Use the tenant app catalog to deploy SharePoint Framework solutions and manage which components are available across sites. See [Tenant-scoped solution deployment](../../tenant-scoped-deployment.md).
 
 App catalog site collection contains a **Tenant Wide Extensions** list, which can be used to manage SharePoint Framework Extension activations in the tenant. This list can be accessed from the **site contents** page of the app catalog site.
 

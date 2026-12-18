@@ -5,7 +5,7 @@ ms.date: 04/04/2023
 ---
 # Focus feature in Adaptive Card Extension
 
-Microsoft added support for the focus feature, unique to Viva Connections, in the [SharePoint Framework (SPFx) v1.17](../../../release-1.17.0.md) release.
+[SharePoint Framework (SPFx) v1.17](../../../release-1.17.0.md) introduced the focus feature for Adaptive Card Extensions on the SharePoint dashboard.
 
 > [!NOTE]
 > This tutorial also assumes that you've already built an SPFx Adaptive Card Extension.
@@ -95,6 +95,6 @@ You can take a look at [this tutorial](./FocusFeatureTutorial.md), which goes ov
 > [!NOTE]
 > Currently this feature is not supported in teams mobile.
 
-   Action     | Viva Connection Desktop | Viva Connections Mobile |  Browser
+   Action     | SharePoint app in Teams (desktop) | SharePoint app in Teams (mobile) |  Browser
 ------------- | ----------------------- | ----------------------- | ---------
 Focus Feature | Supported               | Not Supported           | Supported

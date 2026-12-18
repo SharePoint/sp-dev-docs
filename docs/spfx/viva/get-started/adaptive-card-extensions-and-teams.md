@@ -1,16 +1,16 @@
 ---
 title: Adaptive Card Extensions and Teams Apps
-description: "This tutorial builds off the tutorial 'Advanced Quick View Functionality'."
-ms.date: 02/16/2026
+description: Learn how to link an Adaptive Card Extension on the SharePoint dashboard to a personal tab in Microsoft Teams.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
 # Adaptive Card Extensions and Teams Apps
 
 This tutorial builds off the following tutorial: [Advanced Quick View Functionality](advanced-quick-view-functionality.md).
 
-Adaptive Card Extensions can be used as supplemental pieces to a larger Teams App story. An ACE on the Viva Connections Dashboard can link directly to a Teams Personal Tab or Bot.
+An Adaptive Card Extension (ACE) on the SharePoint dashboard can link directly to a personal tab or bot in Microsoft Teams.
 
-In this tutorial, you'll use an ACE within a Microsoft Teams app.
+In this tutorial, you'll create a personal tab and open it from an ACE in the [SharePoint app in Teams](/sharepoint/homesites/sharepoint-app-in-teams-overview).
 
 ## Scaffold a SPFx Teams Personal App
 
@@ -137,23 +137,23 @@ public get onCardSelection(): IQuickViewCardAction | IExternalLinkCardAction | u
 
 Repeat the steps in the section [Package and deploy the solution](#package-and-deploy-the-solution) above to rebuild, package, and deploy the updated solution.
 
-## Viva Connections Dashboard
+<a id="viva-connections-dashboard"></a>
 
-The Viva Connections Dashboard is available on the Home Site of the tenant.
+## SharePoint dashboard
 
-:::image type="content" source="../../../images/viva-extensibility/lab4-new.png" alt-text="SharePoint home site New menu":::
+Open the SharePoint app in Teams. You need permission to [edit the dashboard](/sharepoint/homesites/create-dashboard) to add your ACEs.
 
 ### Add cards to the dashboard
 
-From the **New** menu, select the **Dashboard** item to create a new dashboard. Add the ACE to the dashboard by selecting **Add Card**:
+In the dashboard section, select **Edit**, then **+ Add a card**.
 
 :::image type="content" source="../../../images/viva-extensibility/lab4-add.png" alt-text="Add ACE to dashboard":::
 
-Add your HelloWorld and TeamsHelloWorld ACEs to the Dashboard. When finished, publish the Dashboard.
+Add the **HelloWorld** and **TeamsHelloWorld** ACEs. Select **Publish** or **Republish**. To display the same cards on your SharePoint home site, [add the Dashboard web part](/sharepoint/homesites/use-dashboard-web-part-on-home-site).
 
 ### Deep link
 
-Select the **TeamsHelloWorld** ACE. The Microsoft Teams desktop client will automatically open to the Personal App you previously created.
+In Teams on desktop, select the **TeamsHelloWorld** ACE on the dashboard. Verify that the personal tab you created opens in Teams.
 
 ## Conclusion
 
@@ -165,4 +165,4 @@ After this lab you should be familiar with:
 
 ## See Also
 
-- [Microsoft Learning: Create Adaptive Card Extensions (ACE) for Microsoft Viva Connections](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
+- [Microsoft Learn: Create Adaptive Card Extensions for the SharePoint dashboard](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
