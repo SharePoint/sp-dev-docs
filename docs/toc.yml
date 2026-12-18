@@ -832,40 +832,6 @@
       href: spfx/web-parts/get-started/using-web-part-as-ms-teams-tab.md
     - name: Build meeting apps for Microsoft Teams with SPFx
       href: spfx/build-for-teams-meeting-app.md
-- name: Business Apps & Process Automation
-  items:
-  - name: Overview
-    href: business-apps/introduction-to-sharepoint-business-process-integration.md
-  - name: Get started
-    items:
-    - name: Set up your SharePoint site
-      href: business-apps/get-started/set-up-sharepoint-site-lists-libraries.md
-    - name: Create your first flow
-      href: business-apps/power-automate/get-started/create-your-first-flow.md
-    - name: Connect your flow to other services
-      href: business-apps/power-automate/get-started/connect-to-other-services-in-your-flow.md
-    - name: Customize a form for a list
-      href: business-apps/power-apps/get-started/create-your-first-custom-form.md
-  - name: Power Automate
-    items:
-    - name: Overview
-      href: business-apps/power-automate/sharepoint-connector-actions-triggers.md
-    - name: Concepts & scenarios
-      items:
-      - name: Working with Get items and Get actions
-        href: business-apps/power-automate/guidance/working-with-get-items-and-get-files.md
-      - name: Manage list item and file permissions
-        href: business-apps/power-automate/guidance/manage-list-item-file-permissions.md
-      - name: Working with the SharePoint Send HTTP Request action
-        href: business-apps/power-automate/guidance/working-with-send-sp-http-request.md
-      - name: Customize SharePoint page approvals
-        href: business-apps/power-automate/guidance/customize-page-approvals.md
-      - name: Require approval of documents in SharePoint using Power Automate
-        href: business-apps/power-automate/guidance/require-doc-approval.md
-      - name: Manage owners and users in your SharePoint lists flows
-        href: business-apps/power-automate/guidance/manage-list-flows.md
-      - name: Migrate from Classic workflows to Power Automate flows
-        href: business-apps/power-automate/guidance/migrate-from-classic-workflows-to-power-automate-flows.md
 - name: Modernizing classic SharePoint pages
   href: transform/assess-sharepoint-modernization.md
   items:
@@ -927,6 +893,40 @@
   items:
   - name: Overview
     href: general-development/sharepoint-development-overview.md
+  - name: Business Apps & Process Automation
+    items:
+    - name: Overview
+      href: business-apps/introduction-to-sharepoint-business-process-integration.md
+    - name: Get started
+      items:
+      - name: Set up your SharePoint site
+        href: business-apps/get-started/set-up-sharepoint-site-lists-libraries.md
+      - name: Create your first flow
+        href: business-apps/power-automate/get-started/create-your-first-flow.md
+      - name: Connect your flow to other services
+        href: business-apps/power-automate/get-started/connect-to-other-services-in-your-flow.md
+      - name: Customize a form for a list
+        href: business-apps/power-apps/get-started/create-your-first-custom-form.md
+    - name: Power Automate
+      items:
+      - name: Overview
+        href: business-apps/power-automate/sharepoint-connector-actions-triggers.md
+      - name: Concepts & scenarios
+        items:
+        - name: Working with Get items and Get actions
+          href: business-apps/power-automate/guidance/working-with-get-items-and-get-files.md
+        - name: Manage list item and file permissions
+          href: business-apps/power-automate/guidance/manage-list-item-file-permissions.md
+        - name: Working with the SharePoint Send HTTP Request action
+          href: business-apps/power-automate/guidance/working-with-send-sp-http-request.md
+        - name: Customize SharePoint page approvals
+          href: business-apps/power-automate/guidance/customize-page-approvals.md
+        - name: Require approval of documents in SharePoint using Power Automate
+          href: business-apps/power-automate/guidance/require-doc-approval.md
+        - name: Manage owners and users in your SharePoint lists flows
+          href: business-apps/power-automate/guidance/manage-list-flows.md
+        - name: Migrate from Classic workflows to Power Automate flows
+          href: business-apps/power-automate/guidance/migrate-from-classic-workflows-to-power-automate-flows.md
   - name: SharePoint Modernization scanner
     items:
     - name: Where should I start?
@@ -957,6 +957,8 @@
     href: general-development/sharepoint-2019-development-platform.md
   - name: Programming models
     items:
+    - name: Overview
+      href: general-development/programming-models-in-sharepoint.md
     - name: Build farm solutions
       href: general-development/build-farm-solutions-in-sharepoint.md
       items:
@@ -968,8 +970,11 @@
         href: general-development/virtual-directories-in-sharepoint-solutions.md
     - name: Access SharePoint from mobile and native device apps
       href: general-development/access-sharepoint-from-mobile-and-native-device-apps.md
-    - name: Windows Phone apps
+    - name: Build Windows Phone apps that access SharePoint
+      href: general-development/build-windows-phone-apps-that-access-sharepoint.md
       items:
+      - name: Set up an environment for developing mobile apps
+        href: general-development/how-to-set-up-an-environment-for-developing-mobile-apps-for-sharepoint.md
       - name: Application templates in Visual Studio
         href: general-development/overview-of-windows-phone-sharepoint-application-templates-in-visual-studio.md
       - name: List Application template
@@ -992,6 +997,8 @@
         href: general-development/how-to-configure-and-use-push-notifications-in-sharepoint-apps-for-windows.md
       - name: Create a mobile app that contains data from an external data source
         href: general-development/how-to-create-a-mobile-app-in-sharepoint-that-contains-data-from-an-externa.md
+      - name: Integrate maps with Windows Phone apps and lists
+        href: general-development/how-to-integrate-maps-with-windows-phone-apps-and-sharepoint-lists.md
       - name: Build search-driven mobile apps with the Navigation and Event Logging REST interfaces
         href: general-development/how-to-build-search-driven-mobile-apps-with-the-navigation-and-event-logging-res.md
       - name: SharePoint mobile object model
@@ -1191,7 +1198,8 @@
       items:
       - name: What's new for developers
         href: general-development/what-s-new-for-developers-in-social-and-collaboration-features-in-sharepoint-201.md
-      - name: Develop with social features
+      - name: Get started developing with social features
+        href: general-development/get-started-developing-with-social-features-in-sharepoint.md
         items:
         - name: Read and write to the social feed by using the .NET client object model
           href: general-development/how-to-learn-to-read-and-write-to-the-social-feed-by-using-the-net-client-object.md
@@ -1577,10 +1585,18 @@
       href: general-development/upgrade-web-templates-for-sharepoint.md
     - name: Use Feature upgrade to apply new master pages
       href: general-development/use-feature-upgrade-to-apply-new-sharepoint-master-pages-when-upgrading-fro.md
+  - name: Set up a development environment for SharePoint
+    href: general-development/set-up-a-general-development-environment-for-sharepoint.md
+  - name: How-tos for SharePoint
+    href: general-development/how-tos-for-sharepoint.md
   - name: Code samples for SharePoint
     href: general-development/code-samples-for-sharepoint.md
+  - name: Choose the right API set
+    href: general-development/choose-the-right-api-set-in-sharepoint.md
   - name: SharePoint Workflow Manager
     href: general-development/set-up-and-configure-sharepoint-workflow-manager.md
+  - name: SharePoint Application Lifecycle Management
+    href: general-development/sharepoint-server-application-lifecycle-management.md
   - name: Accessibility
     href: general-development/accessibility-in-sharepoint.md
   - name: Detect the installed SKU
@@ -1601,190 +1617,230 @@
       href: general-development/how-to-back-up-and-restore-sharepoint-using-a-vss-requestor.md
     - name: Back up and restore a search service application
       href: general-development/how-to-back-up-and-restore-a-search-service-application-in-sharepoint-using.md
-- name: Scenario guidance
-  items:
-  - name: Modernizing your classic SharePoint sites
+  - name: Scenario guidance
     items:
-    - name: Overview
-      href: transform/modernize-classic-sites.md
-    - name: Modernize the user interface
+    - name: Modernizing your classic SharePoint sites
       items:
       - name: Overview
-        href: transform/modernize-userinterface.md
-      - name: Maximize use of modern lists and libraries
-        href: transform/modernize-userinterface-lists-and-libraries.md
+        href: transform/modernize-classic-sites.md
+      - name: Modernize the user interface
         items:
+        - name: Overview
+          href: transform/modernize-userinterface.md
+        - name: Maximize use of modern lists and libraries
+          href: transform/modernize-userinterface-lists-and-libraries.md
+          items:
+          - name: Analyze legacy scanner data
+            href: transform/modernize-userinterface-lists-and-libraries-scanner.md
+          - name: Rollout approaches
+            href: transform/modernize-userinterface-lists-and-libraries-rollout.md
+          - name: Opting out from modern
+            href: transform/modernize-userinterface-lists-and-libraries-optout.md
+      - name: SharePoint modernization guidance
+        items:
+        - name: Overview
+          href: transform/modernize-guidance.md
+        - name: Legacy assessment delivery guidance
+          href: transform/modernize-guidance-assessment.md
+        - name: Strategy
+          href: transform/modernize-guidance-strategy.md
+        - name: Execution
+          href: transform/modernize-guidance-execution.md
+        - name: Support
+          href: transform/modernize-guidance-support.md
+        - name: Partner modernization guidance
+          href: transform/modernize-partner-guidance.md
+      - name: Modernization scripts
+        href: transform/modernize-sample-scripts.md
+      - name: Modernize customizations
+        href: transform/modernize-customizations.md
+      - name: Modernize site branding
+        href: transform/modernize-branding.md
+      - name: Modernize SharePoint 2013 workflow
+        href: transform/modernize-workflows.md
+      - name: Connect to a Microsoft 365 group
+        items:
+        - name: Overview
+          href: transform/modernize-connect-to-office365-group.md
         - name: Analyze legacy scanner data
-          href: transform/modernize-userinterface-lists-and-libraries-scanner.md
-        - name: Rollout approaches
-          href: transform/modernize-userinterface-lists-and-libraries-rollout.md
-        - name: Opting out from modern
-          href: transform/modernize-userinterface-lists-and-libraries-optout.md
-    - name: SharePoint modernization guidance
+          href: transform/modernize-connect-to-office365-group-scanner.md
+        - name: Subsites versus Microsoft 365 group connection
+          href: transform/modernize-connect-to-office365-group-subsites.md
+        - name: Site permissions after Microsoft 365 group connection
+          href: transform/modernize-connect-to-office365-group-permissions.md
+        - name: External sharing after Microsoft 365 group connection
+          href: transform/modernize-connect-to-office365-group-externalsharing.md
+      - name: Modernize publishing portals
+        items:
+        - name: Overview
+          href: transform/modernize-publishing-portal.md
+        - name: Analyze legacy scanner data
+          href: transform/modernize-publishing-portal-scanner.md
+      - name: Modernize classic blogs
+        href: transform/modernize-blogs.md
+    - name: Branding and site provisioning solutions
+      items:
+      - name: Page model
+        href: solution-guidance/SharePoint-pages-and-the-page-model.md
+      - name: Site branding
+        items:
+        - name: Use composed looks to brand sites
+          href: solution-guidance/Use-composed-looks-to-brand-SharePoint-sites.md
+        - name: Update the branding of existing sites and regions
+          href: solution-guidance/update-the-branding-of-existing-sharepoint-sites-and-page-regions.md
+      - name: Site provisioning
+        items:
+        - name: Create content types by using CSOM
+          href: solution-guidance/create-sharepoint-content-types-by-using-csom.md
+    - name: Customizing the "modern" experiences in SharePoint Online
       items:
       - name: Overview
-        href: transform/modernize-guidance.md
-      - name: Legacy assessment delivery guidance
-        href: transform/modernize-guidance-assessment.md
-      - name: Strategy
-        href: transform/modernize-guidance-strategy.md
-      - name: Execution
-        href: transform/modernize-guidance-execution.md
-      - name: Support
-        href: transform/modernize-guidance-support.md
-      - name: Partner modernization guidance
-        href: transform/modernize-partner-guidance.md
-    - name: Modernization scripts
-      href: transform/modernize-sample-scripts.md
-    - name: Modernize customizations
-      href: transform/modernize-customizations.md
-    - name: Modernize site branding
-      href: transform/modernize-branding.md
-    - name: Modernize SharePoint 2013 workflow
-      href: transform/modernize-workflows.md
-    - name: Connect to a Microsoft 365 group
+        href: solution-guidance/modern-experience-customizations.md
+      - name: Provision "modern" team sites programmatically
+        href: solution-guidance/modern-experience-customizations-provisioning-sites.md
+      - name: Customize "modern" team sites
+        href: solution-guidance/modern-experience-customizations-customize-sites.md
+      - name: Customize "modern" lists and libraries
+        href: solution-guidance/modern-experience-customizations-customize-lists-and-libraries.md
+      - name: Customize "modern" site pages
+        href: solution-guidance/modern-experience-customizations-customize-pages.md
+      - name: SharePoint "modern" sites classification
+        href: solution-guidance/modern-experience-site-classification.md
+    - name: OneDrive and SharePoint Online Multi-Geo
       items:
       - name: Overview
-        href: transform/modernize-connect-to-office365-group.md
-      - name: Analyze legacy scanner data
-        href: transform/modernize-connect-to-office365-group-scanner.md
-      - name: Subsites versus Microsoft 365 group connection
-        href: transform/modernize-connect-to-office365-group-subsites.md
-      - name: Site permissions after Microsoft 365 group connection
-        href: transform/modernize-connect-to-office365-group-permissions.md
-      - name: External sharing after Microsoft 365 group connection
-        href: transform/modernize-connect-to-office365-group-externalsharing.md
-    - name: Modernize publishing portals
+        href: solution-guidance/multigeo-introduction.md
+      - name: Permissions model
+        href: solution-guidance/multigeo-permissions.md
+      - name: Discover your tenant configuration
+        href: solution-guidance/multigeo-discovery.md
+      - name: Access OneDrive for Business
+        href: solution-guidance/multigeo-onedrive.md
+      - name: Work with sites
+        href: solution-guidance/multigeo-sites.md
+      - name: Provision classic team sites
+        href: solution-guidance/multigeo-sites-provisioning.md
+      - name: Manage SharePoint Framework solutions
+        href: solution-guidance/multigeo-apps.md
+      - name: Work with user profiles
+        href: solution-guidance/multigeo-userprofileexperience.md
+      - name: Search in a tenant
+        href: solution-guidance/multigeo-search.md
+      - name: Manage metadata
+        href: solution-guidance/multigeo-managedmetadata.md
+      - name: Define and publish content types
+        href: solution-guidance/multigeo-contenttypehub.md
+      - name: Connect to external data using BCS and Secure Store Service
+        href: solution-guidance/multigeo-bcsandsecurestore.md
+    - name: Building classic publishing portals for SharePoint Online
       items:
       - name: Overview
-        href: transform/modernize-publishing-portal.md
-      - name: Analyze legacy scanner data
-        href: transform/modernize-publishing-portal-scanner.md
-    - name: Modernize classic blogs
-      href: transform/modernize-blogs.md
-  - name: Branding and site provisioning solutions
-    items:
-    - name: Page model
-      href: solution-guidance/SharePoint-pages-and-the-page-model.md
-    - name: Site branding
+        href: solution-guidance/portal-overview.md
+      - name: Performance
+        href: solution-guidance/portal-performance.md
+      - name: Information architecture
+        href: solution-guidance/portal-information-architecture.md
+      - name: Navigation
+        href: solution-guidance/portal-navigation.md
+      - name: Content aggregation
+        href: solution-guidance/portal-data-aggregation.md
+      - name: Branding
+        href: solution-guidance/portal-branding.md
+      - name: Deployment
+        href: solution-guidance/portal-rollout.md
+    - name: ECM solutions
       items:
-      - name: Use composed looks to brand sites
-        href: solution-guidance/Use-composed-looks-to-brand-SharePoint-sites.md
-      - name: Update the branding of existing sites and regions
-        href: solution-guidance/update-the-branding-of-existing-sharepoint-sites-and-page-regions.md
-    - name: Site provisioning
+      - name: 'Support % and # in files and folders with ResourcePath API'
+        href: solution-guidance/supporting-and-in-file-and-folder-with-the-resourcepath-api.md
+      - name: SharePoint change log
+        href: solution-guidance/query-sharepoint-change-log-with-changequery-and-changeToken.md
+    - name: Security and performance
       items:
-      - name: Create content types by using CSOM
-        href: solution-guidance/create-sharepoint-content-types-by-using-csom.md
-  - name: Customizing the "modern" experiences in SharePoint Online
-    items:
-    - name: Overview
-      href: solution-guidance/modern-experience-customizations.md
-    - name: Provision "modern" team sites programmatically
-      href: solution-guidance/modern-experience-customizations-provisioning-sites.md
-    - name: Customize "modern" team sites
-      href: solution-guidance/modern-experience-customizations-customize-sites.md
-    - name: Customize "modern" lists and libraries
-      href: solution-guidance/modern-experience-customizations-customize-lists-and-libraries.md
-    - name: Customize "modern" site pages
-      href: solution-guidance/modern-experience-customizations-customize-pages.md
-    - name: SharePoint "modern" sites classification
-      href: solution-guidance/modern-experience-site-classification.md
-  - name: OneDrive and SharePoint Online Multi-Geo
-    items:
-    - name: Overview
-      href: solution-guidance/multigeo-introduction.md
-    - name: Permissions model
-      href: solution-guidance/multigeo-permissions.md
-    - name: Discover your tenant configuration
-      href: solution-guidance/multigeo-discovery.md
-    - name: Access OneDrive for Business
-      href: solution-guidance/multigeo-onedrive.md
-    - name: Work with sites
-      href: solution-guidance/multigeo-sites.md
-    - name: Provision classic team sites
-      href: solution-guidance/multigeo-sites-provisioning.md
-    - name: Work with user profiles
-      href: solution-guidance/multigeo-userprofileexperience.md
-    - name: Search in a tenant
-      href: solution-guidance/multigeo-search.md
-    - name: Manage metadata
-      href: solution-guidance/multigeo-managedmetadata.md
-    - name: Define and publish content types
-      href: solution-guidance/multigeo-contenttypehub.md
-    - name: Connect to external data using BCS and Secure Store Service
-      href: solution-guidance/multigeo-bcsandsecurestore.md
-  - name: Building classic publishing portals for SharePoint Online
-    items:
-    - name: Overview
-      href: solution-guidance/portal-overview.md
-    - name: Performance
-      href: solution-guidance/portal-performance.md
-    - name: Information architecture
-      href: solution-guidance/portal-information-architecture.md
-    - name: Navigation
-      href: solution-guidance/portal-navigation.md
-    - name: Content aggregation
-      href: solution-guidance/portal-data-aggregation.md
-    - name: Branding
-      href: solution-guidance/portal-branding.md
-    - name: Deployment
-      href: solution-guidance/portal-rollout.md
-  - name: ECM solutions
-    items:
-    - name: 'Support % and # in files and folders with ResourcePath API'
-      href: solution-guidance/supporting-and-in-file-and-folder-with-the-resourcepath-api.md
-  - name: Security and performance
-    items:
-    - name: Avoid getting throttled or blocked in SharePoint Online
-      href: general-development/how-to-avoid-getting-throttled-or-blocked-in-sharepoint-online.md
-    - name: Set up app-only access to SharePoint
-      href: solution-guidance/security-apponly.md
+      - name: Avoid getting throttled or blocked in SharePoint Online
+        href: general-development/how-to-avoid-getting-throttled-or-blocked-in-sharepoint-online.md
+      - name: Set up app-only access to SharePoint
+        href: solution-guidance/security-apponly.md
+        items:
+        - name: Grant access using Microsoft Entra ID app-only
+          href: solution-guidance/security-apponly-azuread.md
+      - name: Implement a web app policy alternative
+        href: solution-guidance/security-webapppolicies.md
+      - name: Migrate from permissive to strict tenant setting
+        href: solution-guidance/security-permissivesetting.md
+      - name: Set external sharing in Office 365
+        href: solution-guidance/Set-external-sharing-on-site-collections-in-Office-365.md
+    - name: PnP remote provisioning
       items:
-      - name: Grant access using Microsoft Entra ID app-only
-        href: solution-guidance/security-apponly-azuread.md
-    - name: Implement a web app policy alternative
-      href: solution-guidance/security-webapppolicies.md
-    - name: Migrate from permissive to strict tenant setting
-      href: solution-guidance/security-permissivesetting.md
-  - name: PnP remote provisioning
-    items:
-    - name: Overview
-      href: solution-guidance/pnp-remote-provisioning.md
-    - name: PnP provisioning engine
-      href: solution-guidance/introducing-the-pnp-provisioning-engine.md
-    - name: Configuring the PnP Provisioning Engine
-      href: solution-guidance/configuring-the-pnp-provisioning-engine.md
-    - name: PnP provisioning framework
-      href: solution-guidance/pnp-provisioning-framework.md
-    - name: PnP provisioning engine and the Core library
-      href: solution-guidance/pnp-provisioning-engine-and-the-core-library.md
-    - name: Provisioning Tenant Templates
-      href: solution-guidance/pnp-provisioning-tenant-templates.md
-    - name: Applying PnP Templates to SharePoint Sites
-      href: solution-guidance/applying-pnp-templates.md
-    - name: PnP Open XML File format
-      href: solution-guidance/the-pnp-office-open-xml-file-format.md
-    - name: PnP provisioning schema
-      href: solution-guidance/pnp-provisioning-schema.md
-    - name: Provisioning console application sample
-      href: solution-guidance/provisioning-console-application-sample.md
-  - name: PnP remote timer job framework
-    items:
-    - name: Overview
-      href: solution-guidance/pnp-remote-timer-job-framework.md
-    - name: PnP timer job framework
-      href: solution-guidance/timerjob-framework.md
-  - name: PnP CLI for Microsoft 365
-    href: https://sharepoint.github.io/office365-cli/?utm_source=msft_docs&utm_medium=page&utm_campaign=Application+Lifecycle+Management+ALM+APIs
-  - name: PnP PowerShell reference
-    href: https://pnp.github.io/powershell
+      - name: Overview
+        href: solution-guidance/pnp-remote-provisioning.md
+      - name: PnP provisioning engine
+        href: solution-guidance/introducing-the-pnp-provisioning-engine.md
+      - name: Configuring the PnP Provisioning Engine
+        href: solution-guidance/configuring-the-pnp-provisioning-engine.md
+      - name: PnP provisioning framework
+        href: solution-guidance/pnp-provisioning-framework.md
+      - name: PnP provisioning engine and the Core library
+        href: solution-guidance/pnp-provisioning-engine-and-the-core-library.md
+      - name: Provisioning Tenant Templates
+        href: solution-guidance/pnp-provisioning-tenant-templates.md
+      - name: Applying PnP Templates to SharePoint Sites
+        href: solution-guidance/applying-pnp-templates.md
+      - name: PnP Open XML File format
+        href: solution-guidance/the-pnp-office-open-xml-file-format.md
+      - name: PnP provisioning schema
+        href: solution-guidance/pnp-provisioning-schema.md
+      - name: Provisioning console application sample
+        href: solution-guidance/provisioning-console-application-sample.md
+    - name: PnP remote timer job framework
+      items:
+      - name: Overview
+        href: solution-guidance/pnp-remote-timer-job-framework.md
+      - name: PnP timer job framework
+        href: solution-guidance/timerjob-framework.md
+    - name: PnP CLI for Microsoft 365
+      href: https://sharepoint.github.io/office365-cli/?utm_source=msft_docs&utm_medium=page&utm_campaign=Application+Lifecycle+Management+ALM+APIs
+    - name: PnP PowerShell reference
+      href: https://pnp.github.io/powershell
 - name: SharePoint APIs
   items:
+  - name: Overview
+    href: sp-add-ins/sharepoint-net-server-csom-jsom-and-rest-api-index.md
+  - name: Admin APIs authentication and authorization
+    href: sp-add-ins/sharepoint-admin-apis-authentication-and-authorization.md
   - name: SharePoint CSOM API
     items:
+    - name: Complete basic operations
+      href: sp-add-ins/complete-basic-operations-using-sharepoint-client-library-code.md
+    - name: Using CSOM for .NET Standard
+      href: sp-add-ins/using-csom-for-dotnet-standard.md
     - name: MediaServiceMetadata discontinued
       href: apis/csom/mediaServiceMetadata-field-value-is-no-longer-available.md
+  - name: "Complete basic operations: JSOM"
+    href: sp-add-ins/complete-basic-operations-using-javascript-library-code-in-sharepoint.md
+  - name: SharePoint REST API v1
+    items:
+    - name: Overview
+      href: sp-add-ins/get-to-know-the-sharepoint-rest-service.md
+    - name: Complete basic operations
+      href: sp-add-ins/complete-basic-operations-using-sharepoint-rest-endpoints.md
+    - name: Work with lists and list items
+      href: sp-add-ins/working-with-lists-and-list-items-with-rest.md
+    - name: Work with folders and files
+      href: sp-add-ins/working-with-folders-and-files-with-rest.md
+    - name: Retrieve the URL of the tenant app catalog
+      href: sp-add-ins/retrieve-tenant-app-catalog-url-rest.md
+    - name: Determine endpoint URIs
+      href: sp-add-ins/determine-sharepoint-rest-service-endpoint-uris.md
+    - name: Use OData query operations
+      href: sp-add-ins/use-odata-query-operations-in-sharepoint-rest-requests.md
+    - name: Navigate data structure
+      href: sp-add-ins/navigate-the-sharepoint-data-structure-represented-in-the-rest-service.md
+    - name: Synchronize items
+      href: sp-add-ins/synchronize-sharepoint-items-using-the-rest-service.md
+    - name: Upload a file
+      href: sp-add-ins/upload-a-file-by-using-the-rest-api-and-jquery.md
+    - name: Make batch requests
+      href: sp-add-ins/make-batch-requests-with-the-rest-apis.md
   - name: SharePoint REST API v2
     href: apis/sharepoint-rest-graph.md
   - name: Application Lifecycle Management (ALM) APIs
