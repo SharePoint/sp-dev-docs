@@ -1,7 +1,7 @@
 ---
 title: Provision SharePoint assets from your SharePoint client-side web part
 description: SharePoint assets can be provisioned as part of the SharePoint Framework solution, and deployed to SharePoint sites when the solution is installed on it.
-ms.date: 01/05/2025
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ms.custom: scenarios:getting-started
 ---
@@ -302,7 +302,7 @@ SharePoint Framework solutions do support the following Feature Framework upgrad
 - ApplyElementManifest
 - AddContentTypeField
 
-For more information on the Feature Framework upgrade action definitions, see: [SharePoint Add-ins update process](../../../sp-add-ins/sharepoint-add-ins-update-process.md).
+For details, see [Upgrade actions file](../../toolchain/provision-sharepoint-assets.md#upgrade-actions-file).
 
 ### Add a new element.xml file for the new version
 
@@ -432,14 +432,11 @@ With the package been updated in the app catalog, we can move to the SharePoint 
 
     ![App status updated to updating in the site contents page (classic)](../../../images/tutorial-feature-solution-updating-app-classic.png)
 
-    > [!NOTE]
-    > Because the SharePoint Framework uses the same app infrastructure as SharePoint Add-ins, the status for the upgrade indicates that the update can happen for an add-in or an app.
-
     The update can take a while, but when the solution status changes to normal again, refresh the site contents page to confirm that a new list called **New List** has been successfully provisioned as part of the update process.
 
     ![Site contents page with additional New List being created](../../../images/tutorial-feature-solution-new-list.png)
 
-    Now we've successfully upgraded this instance to the latest version. This Feature Framework option for SharePoint asset provisioning similar to the SharePoint Add-in model. The key difference is that the assets are being provisioned directly to a normal SharePoint site, because there's no concept called app or add-in web with SharePoint Framework solutions.
+    The upgrade provisions the new list directly on the SharePoint site where you installed the solution.
 
 ## See also
 

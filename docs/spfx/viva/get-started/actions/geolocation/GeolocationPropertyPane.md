@@ -1,11 +1,14 @@
 ---
-title: Explore Geolocation capability via property pane of card-desinger card in Adaptive Card Extension
-description: Geolocation is a new action that the SharePoint Adaptive Card Extension framework supports, and in this tutorial we see how we can explore this capability via the property pane of the card-designer card.
-ms.date: 09/12/2023
+title: Geolocation settings in Card Designer (retired)
+description: Identify retired geolocation actions in existing SharePoint Framework Adaptive Card Extensions.
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
-# Explore Geolocation capability via property pane of card-desinger card in Adaptive Card Extension
+# Geolocation settings in Card Designer (retired)
+
+> [!WARNING]
+> Geolocation actions in Adaptive Card Extensions [retired in SharePoint Online on December 1, 2026](../../../../release-1.23.0.md#deprecations). These examples are for identifying existing uses only. For new development, see [Build your first SharePoint Adaptive Card Extension](../../build-first-sharepoint-adaptive-card-extension.md).
 
 In this tutorial we will see how we can use the card-designer card's property pane to explore geolocation actions.
 
@@ -71,4 +74,4 @@ You can now check out the three geolocation actions that you introduced via the 
 
 ## See Also
 
-- [Microsoft Learning: Create Adaptive Card Extensions (ACE) for Microsoft Viva Connections](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
+- [Microsoft Learn: Create Adaptive Card Extensions for the SharePoint dashboard](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)

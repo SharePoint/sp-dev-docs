@@ -1,12 +1,12 @@
 ---
 title: Build your first SharePoint Adaptive Card Extension
-description: Adaptive Card Extensions (ACEs) are a new SharePoint Framework component type, which enable developers to build rich, native extensions to Viva Connections' Dashboards and SharePoint Pages. In this tutorial, you'll build and explore your first ACE.
-ms.date: 02/13/2026
+description: Build your first Adaptive Card Extension (ACE) with the SharePoint Framework for the SharePoint dashboard and SharePoint pages.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
 # Build your first SharePoint Adaptive Card Extension
 
-Adaptive Card Extensions (ACEs) are a new SharePoint Framework component type, which enables developers to build rich, native extensions to Viva Connections' Dashboards and SharePoint Pages. Since Adaptive Card Extensions use Microsoft's Adaptive Card Framework to generate UI with its declarative JSON schema, you only need to focus on your component's business logic and let the SharePoint Framework (SPFx) handle making your component look good and work across all platforms.
+Adaptive Card Extensions (ACEs) are SharePoint Framework (SPFx) components that add custom cards to the [SharePoint dashboard](../overview-viva-connections.md) and SharePoint pages. Users can access the dashboard in the SharePoint app in Teams and on a SharePoint home site through the Dashboard web part. In this tutorial, you define the user interface with Adaptive Cards JSON and let SPFx render the card across platforms.
 
 > [!IMPORTANT]
 > The code and screenshots in this walkthrough originated with [SPFx 1.18](../../release-1.18.0.md). Preserve that version's dependencies when reproducing the historical sample. Heft commands shown below apply only to SPFx 1.22 and later; older projects use the [Gulp toolchain](../../toolchain/sharepoint-framework-toolchain.md). For a new project, use the [current development environment](../../set-up-your-development-environment.md) and compare its generated files rather than copying older configuration wholesale.
@@ -513,4 +513,4 @@ After this tutorial you should be familiar with:
 
 ## See Also
 
-- [Microsoft Learning: Create Adaptive Card Extensions (ACE) for Microsoft Viva Connections](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
+- [Microsoft Learn: Create Adaptive Card Extensions for the SharePoint dashboard](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)

@@ -1,7 +1,7 @@
 ---
 title: Supported extensibility platforms - overview
 description: Learn what platforms support customizations and rely on the SharePoint Framework for their extensibility opportunities available to developers.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -38,17 +38,19 @@ Microsoft Teams offers developers multiple options to create custom apps and ext
 
 Learn more about using SPFx for Microsoft Teams: [SPFx support for Microsoft Teams](build-for-teams-overview.md).
 
-## Microsoft Viva Connections
+<a id="microsoft-viva-connections"></a>
 
-Microsoft Viva Connections, your gateway to modern engagement experiences is designed to keep everyone in your organization engaged and informed. Viva Connections entirely relies on SharePoint for its customization and extensibility story. This includes both the Viva Connections desktop and mobile experiences. Both of these experiences rely on the SPFx for all customizations.
+## SharePoint app in Teams
 
-Learn more about using SPFx on Viva Connections: [SPFx support for Viva Connections](viva/overview-viva-connections.md).
+The [SharePoint app in Teams](/sharepoint/homesites/sharepoint-app-in-teams-overview) brings your organization's SharePoint home site into Teams. Use SPFx to build Adaptive Card Extensions (ACEs) for the SharePoint dashboard on desktop, tablet, and mobile.
+
+Learn how to [extend the SharePoint dashboard](viva/overview-viva-connections.md).
 
 ## Microsoft 365 Copilot
 
 Microsoft 365 Copilot can be extended with **Copilot UX components**, generally available with SPFx 1.24 on **October 28, 2026**. These solutions pair SPFx Copilot UX components, which render interactive UI inside a Copilot conversation, with a declarative agent definition that makes them discoverable and callable. They're built with the familiar SPFx toolchain, packaged as a solution package (`.sppkg`), and deployed through the SharePoint app catalog.
 
-Copilot UX components require the Microsoft 365 Copilot add-on USL (user-specific license) on top of a normal E3, E5, or E7 license. Supported clients are Copilot in browser/desktop and Copilot in Teams in browser/desktop; iOS and Android aren't supported at GA. See [Availability](copilot/overview-copilot-apps.md#availability) and [GA limitations](copilot/overview-copilot-apps.md#ga-limitations).
+Copilot UX components require the Microsoft 365 Copilot add-on USL (user-specific license) on top of a normal E3, E5, or E7 license. Copilot and Copilot in Teams support browser and desktop clients. Verify mobile availability in your tenant during the phased rollout. See [Availability](copilot/overview-copilot-apps.md#availability) and [GA limitations](copilot/overview-copilot-apps.md#ga-limitations).
 
 Learn more about using SPFx for Microsoft 365 Copilot: [Overview of Copilot UX components](copilot/overview-copilot-apps.md).
 

@@ -1,7 +1,7 @@
 ---
 title: Overview of Copilot UX components
 description: Use Copilot UX components to build Microsoft 365 Copilot declarative agents with custom interactive UI, hosted automatically in your tenant, using familiar SharePoint Framework tools.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -230,7 +230,9 @@ Copilot UX components are supported in:
 - Microsoft 365 Copilot in browser and desktop clients.
 - Copilot in Microsoft Teams in browser and desktop clients.
 
-iOS and Android clients, including Teams mobile, aren't supported at GA. See [GA limitations](#ga-limitations).
+Support for iOS and Android, including Teams mobile, is [rolling out in phases](../roadmap.md#rolling-out-copilot-ux-components-on-mobile). Check availability in the target tenant and client before relying on mobile support.
+
+For Copilot Cowork and standard Copilot chat, [manually package the component as a plug-in](package-copilot-ux-component-as-plugin.md). Verify plug-in availability and policies separately from agent deployment.
 
 ### SharePoint Store distribution
 
@@ -241,10 +243,7 @@ You can also deploy solutions privately through your tenant's SharePoint App Cat
 ## GA limitations
 
 - **Combined Copilot/Teams solutions:** Combining Copilot UX components and SPFx Teams functionality in the same solution causes a mismatch in automatic **Sync to Teams** at GA. Manually creating the Teams package for the solution works as a workaround. See [Deploy SPFx solutions to Microsoft Teams](../deployment-spfx-teams-solutions.md) for developer-provided package guidance. This is an automatic packaging/sync limitation, not a prohibition on sharing UI code across hosts.
-- **Mobile clients:** Copilot UX components aren't supported on iOS or Android, including Teams mobile, at GA. Responsive UI and mobile-related SDK types don't establish mobile support.
-- **Additional Copilot surfaces:** Standard-chat Copilot plug-in packaging, Cowork, and other additional surfaces aren't GA capabilities of this release.
-
-A fix for combined-solution automatic sync and support for mobile clients are planned as fast follows after GA. No delivery dates are committed.
+- **Mobile clients:** Mobile support wasn't part of the initial release. See [Supported clients](#supported-clients) for the current rollout.
 
 ## Next steps
 

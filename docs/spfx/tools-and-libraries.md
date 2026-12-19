@@ -1,7 +1,7 @@
 ---
 title: SharePoint Framework development tools and libraries
 description: Use client-side JavaScript libraries to build your solutions and develop client-side web parts.
-ms.date: 10/29/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 # SharePoint Framework development tools and libraries
@@ -96,9 +96,7 @@ The SPFx documentation uses Visual Studio Code in the docs and examples. Visual 
 
 The SPFx provides key integrations with SharePoint experiences and targets web development. The SharePoint REST APIs enable you to interact with  SharePoint and other workloads that shape your web part functionality.
 
-We recommend that you become familiar with the following set of REST APIs:
-
-- [SharePoint List REST APIs](../sp-add-ins/working-with-lists-and-list-items-with-rest.md)
+See [Connect to SharePoint APIs](connect-to-sharepoint.md) for examples of working with list data using `SPHttpClient`.
 
 > [!TIP]
 > In addition to the SharePoint REST APIs, the [SharePoint PnP JavaScript Core library (PnPjs)](https://github.com/pnp/pnpjs) is a popular community-driven effort targeted for providing easy access on SharePoint and Microsoft Graph REST APIs.

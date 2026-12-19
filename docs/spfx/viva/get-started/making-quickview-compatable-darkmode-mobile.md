@@ -1,13 +1,13 @@
 ---
 title: Making Quick View compatible with dark mode in mobile devices
 description: Making Adaptive Card Extension Quick View compatible for both dark and light mode by using different resources for both scenarios.
-ms.date: 08/28/2024
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
 # Making Quick View compatible with dark mode in mobile devices
 
 > [!IMPORTANT]
-> The following tutorial is targeted specifically for Quick View in Mobile for Viva Connections iOS and Android.
+> This tutorial covers Quick Views in the SharePoint app in Teams on iOS and Android.
 
 An API ([`context.sdks.microsoftTeams.teamsJs.app.getContext()`](/javascript/api/sp-adaptive-card-extension-base/ipartialsdks)) is available staring with the SPFx 1.18.1 version, to get the information about the theme of the mobile app. This helps with using associated assets like images compliant to the theme. If you want to use two different sets of data while keeping the existing view style, follow these steps:
 
@@ -153,4 +153,4 @@ public get data(): IQuickViewData {
 Similarly, we can customize our icons, images, and other elements of Quick View to support both light and dark theme.
 
 > [!NOTE]
-> Please note that the value for ‘this.context.sdks.microsoftTeams.teamsJs.app.getContext()’ is undefined for web and Teams app as they do not support dark theme and is only available for Viva Connections Mobile iOS and Android.
+> This example uses the Teams SDK in the SharePoint app in Teams on iOS and Android. Check that `this.context.sdks.microsoftTeams` is available before calling `teamsJs.app.getContext()`. Don't assume the same context is available in a browser or on desktop.

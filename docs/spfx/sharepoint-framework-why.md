@@ -1,45 +1,37 @@
 ---
 title: Why the SharePoint Framework?
-description: Learn why Microsoft introduced and now recommends the SharePoint Framework for customer SharePoint extensibility and customizations.
-ms.date: 10/28/2026
+description: Learn when to use SPFx to build Microsoft 365 experiences with built-in hosting, single sign-on, and reusable components.
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
 # Why the SharePoint Framework?
 
-SharePoint was initially launched as an on-premises product in 2001. Over time, a large developer community has extended and shaped it in many ways. The developer community followed the same patterns and practices that the SharePoint product development team used, including web parts, SharePoint feature XML, and more. Many features were written as server-side customizations using C#, compiled to DLLs, and deployed to on-premises server farms.
+Use the SharePoint Framework (SPFx) when you want people to work with business data directly in SharePoint, Microsoft 365 Copilot, Microsoft Teams, or Outlook. You can use familiar web tools, share code across apps, and distribute a versioned solution through the SharePoint app catalog.
 
-That architecture worked well in environments with only one enterprise, but it didn’t scale to the cloud, where multiple tenants run side by side on the same servers. As a result, we introduced two alternative models: client-side JavaScript injection, and SharePoint Add-ins. Both of these solutions have pros and cons.
+## Choose where users complete the task
 
-## JavaScript injection
+For example, consider a service desk that lets employees submit requests and track their status. You can reuse the request form, validation rules, and API client across several experiences:
 
-One of the most popular web parts in SharePoint Online is the **Script Editor**. You can add JavaScript to the Script Editor web part and have that JavaScript execute when the page renders. It’s simple & effective. It runs in the same browser context as the page, and is in the same DOM, so it can interact with other controls on the page. It's also relatively performant, and simple to use.
+- Show open requests in a [SharePoint web part](web-parts/overview-client-side-web-parts.md) or add a list command with an [extension](extensions/overview-extensions.md).
+- Display a request count and a quick action on the [SharePoint dashboard](viva/overview-viva-connections.md) with an Adaptive Card Extension.
+- Let employees submit a request in a conversation with a [Copilot UX component](copilot/overview-copilot-apps.md).
+- Provide a [Teams personal app](build-for-teams-overview.md) that can also [run in Outlook](office/overview.md).
 
-There are a few downsides to this approach:
+Use the component type, manifest, and deployment steps for each host. Reusing the form doesn't mean the same component manifest works in every app.
 
-- While you can package your solution so that end users can drop the control onto the page, you can't easily provide configuration options.
-- The end user can edit the page and modify the script, which can break the web part.
-- The Script Editor web part isn't marked as **Safe For Scripting**. Most self-service site collections (my-sites, team sites, group sites) have a feature known as **"NoScript"** enabled. Technically, it is the removal of the Add/Customize Pages (ACP) permission in SharePoint. This means that the Script Editor web part will be blocked from executing on these sites.
+## What SharePoint handles for you
 
-## SharePoint Add-in model
+- **Hosting:** Include your client-side assets in the `.sppkg` so SharePoint Online hosts them automatically in the tenant. You don't need a separate web server for the form.
+- **Single sign-on:** Use SPFx clients to call [SharePoint REST](connect-to-sharepoint.md), [Microsoft Graph](use-msgraph.md), or [APIs secured with Microsoft Entra ID](use-aadhttpclient.md) as the signed-in user. The user's permissions and tenant consent still apply.
+- **Distribution:** Deploy the same package to multiple tenants. Each organization controls approval, configuration, API grants, and who can use the solution.
 
-[!INCLUDE [sp-add-in-deprecation](../../includes/snippets/sp-add-in-deprecation.md)]
+## When you also need a backend
 
-Historically, an option for solutions that ran in NoScript sites was the add-in/app-part model introduced in SharePoint Server 2013. This implementation creates an **iFrame** where the actual experience resides and executes. The following comparison explains the historical design, not a recommendation to build SharePoint Online Add-ins.
+SPFx components run on the client. Keep secrets, privileged operations, and background jobs in a secured service. For example, the form can submit a request, but the service must verify who can approve it and enforce that rule independently of the user interface.
 
-There are some downsides to this approach as well
+## See also
 
-- They run in an **iFrame**. iFrames are slower than the Script Editor web part, because it requires a new request to another page. The page has to go through the complete authentication and authorization, make its own calls to get SharePoint data, load various JavaScript libraries, and more. A Script Editor web part might typically take, for example, 100 milliseconds to load and render, while an app part might take 2 seconds or more.
-- The **iFrame** boundary makes it more difficult to create responsive designs and inherit CSS and theming information. iFrames do have stronger security, which can be useful for you (your page is inaccessible by other controls on the page) and for the end user (the control has no access to their connection to Microsoft 365).
-
-## SharePoint Framework
-
-Historically, developers created web parts as full trust C# assemblies that were installed on the cloud servers.
-
-However, current development models usually involve JavaScript running in a browser making REST API calls to the SharePoint and Microsoft 365 back-end workloads. C# assemblies don’t work in this world. Developers needed a new development model.
-
-The SharePoint Framework is the next evolution in SharePoint development.
-
-## See Also
-
-- [Why did Microsoft create the SharePoint Framework (SPFx)?](https://www.andrewconnell.com/articles/sharepoint-framework-5w1h-why-did-microsoft-create-spfx/)
+- [Overview of the SharePoint Framework](sharepoint-framework-overview.md)
+- [SharePoint Framework enterprise guidance](enterprise-guidance.md)
+- [Set up your development environment](set-up-your-development-environment.md)

@@ -1,7 +1,7 @@
 ---
 title: Troubleshoot Copilot UX components
 description: Find and fix common problems when you build, deploy, and update a Copilot UX component and its agent in Microsoft 365 Copilot.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -9,7 +9,7 @@ ms.localizationpriority: high
 
 A Copilot UX component runs in several places: your code in the Copilot Workbench, the solution in the SharePoint app catalog, the agent in the tenant agent catalog, and the tool call in Microsoft 365 Copilot. A problem in any one of them can look the same to the user: the agent answers in text, or the component doesn't render. This article helps you find which part failed and fix it.
 
-Before troubleshooting, check the [license and supported-client requirements](overview-copilot-apps.md#availability). At GA, iOS and Android aren't supported. A solution combining Copilot UX components and SPFx Teams functionality also has an automatic-sync limitation; use the [manual Teams package workaround](overview-copilot-apps.md#ga-limitations).
+Before troubleshooting, check the [license and supported-client requirements](overview-copilot-apps.md#availability). For mobile issues, verify rollout status in the target tenant and client. A solution combining Copilot UX components and SPFx Teams functionality also has an automatic-sync limitation; use the [manual Teams package workaround](overview-copilot-apps.md#ga-limitations).
 
 | Symptom | Go to |
 | --- | --- |

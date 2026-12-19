@@ -143,7 +143,7 @@ All templates target **SPFx 1.22.2** by default. Use `--spfx-version` to target 
 
 ### Adaptive Card Extensions
 
-[Adaptive Card Extensions (ACEs)](../viva/overview-viva-connections.md) are the SPFx component model for building cards that surface on the Viva Connections dashboard and elsewhere in Microsoft 365. Each template corresponds to one of the built-in ACE card designs — pick the one whose layout most closely matches the experience you want to build, then customize from there. Use `ace-generic-card` for the broadest starting point, or the more specialized templates (`ace-data-visualization`, `ace-search-card`, and the image/primary text variants) when their layout fits your scenario.
+[Adaptive Card Extensions (ACEs)](../viva/overview-viva-connections.md) are the SPFx component model for building cards that surface on the SharePoint dashboard and elsewhere in Microsoft 365. Each template corresponds to one of the built-in ACE card designs — pick the one whose layout most closely matches the experience you want to build, then customize from there. Use `ace-generic-card` for the broadest starting point, or the more specialized templates (`ace-data-visualization`, `ace-search-card`, and the image/primary text variants) when their layout fits your scenario.
 
 |            Template            |        Description        |
 | ------------------------------ | ------------------------- |

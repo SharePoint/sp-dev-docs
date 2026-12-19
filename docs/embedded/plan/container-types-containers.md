@@ -87,7 +87,7 @@ For trial container types:
 - Each developer can have only one trial container type in their tenant at a time.
 - The trial is valid for up to 30 days.
 - Up to five containers of the container type can be created, including active containers and containers in the recycle bin.
-- Each container has up to 1 GB of storage.
+- Each container has up to 200 MiB. 5 containers would have a max of 1 GB of storage.
 - The container type is restricted to the developer tenant.
 
 A trial container type can't be converted to production.
@@ -100,7 +100,7 @@ Container types are created with the Microsoft Graph `POST /v1.0/storage/fileSto
 
 A standard container type is used for non-trial scenarios.
 
-By default, each tenant can have 25 container types at a time; one can be a free trial container type, and the rest are standard container types. You can request an increase through Microsoft support or your SharePoint Embedded onboarding contact.
+Each tenant can have 100 container types at a time; one can be a free trial container type, and the rest are standard container types.
 
 Standard container types are billable and must use a billing model.
 
@@ -176,6 +176,8 @@ Use the Microsoft Graph [Update fileStorageContainerType](/graph/api/filestorage
 ## Registration
 
 To create and interact with containers in a consuming tenant, the container type must be registered in that tenant.
+
+A consuming tenant can have up to 100 container types registered at a time. For all limits, see [Understand limits and calling patterns](limits-calling-patterns.md#size-limits).
 
 The owning application invokes the registration API to define application permissions for the container type.
 

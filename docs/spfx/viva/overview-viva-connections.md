@@ -1,44 +1,50 @@
 ---
-title: Overview of Viva Connections Extensibility
-description: Build engaging experiences for Microsoft Viva Connections with the SharePoint Framework.
-ms.date: 08/28/2024
+title: Extend the SharePoint dashboard with Adaptive Card Extensions
+description: Build custom cards with the SharePoint Framework for the SharePoint app in Teams and your SharePoint home site.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
-# Overview of Viva Connections Extensibility
+# Extend the SharePoint dashboard with Adaptive Card Extensions
 
-[Microsoft Viva Connections](https://www.microsoft.com/microsoft-viva) is available as a desktop via the installable Microsoft Teams client, tablet and as mobile app in Microsoft Teams. All of these experiences, desktop & mobile, use the **SharePoint Framework (SPFx) for all customizations and extensibility opportunities**.
+The [SharePoint app in Teams](/sharepoint/homesites/sharepoint-app-in-teams-overview) brings your organization's SharePoint home site into Microsoft Teams. Its **SharePoint dashboard** gives people quick access to tools and information. For example, an employee can clock in for a shift or check a training schedule without leaving the dashboard.
 
-Viva Connections has a set of out of the box cards that are exposed through the dashboard feature. This dashboard **can be adjusted and configured based on the company requirements**. You can introduce new cards and experiences based on your business requirements.
+Use the **SharePoint Framework (SPFx)** to build custom dashboard cards called **Adaptive Card Extensions (ACEs)**. The Card View shows information and actions on the dashboard. An optional Quick View lets users see more details or complete a task.
 
-Viva Connections dashboard is available in the desktop, tablet and mobile experiences. It enables end users to easily access the most relevant information and applications directly for their role in the dashboard. You can personalize or introduce separate dashboards based on audiences, which can be created using your company requirements.
+Dashboard editors can [add cards and target them to specific audiences](/sharepoint/homesites/create-dashboard). After publishing the dashboard, editors can [add the Dashboard web part to a SharePoint home site](/sharepoint/homesites/use-dashboard-web-part-on-home-site) so people can use the same cards in a browser.
 
 > [!TIP]
-> See the [Extend Microsoft Viva Connections learning path](https://aka.ms/m365/dev/learn/connections) for a structured way to learn how you can extend Viva Connections, what tools you need, and how to get started.
+> Follow the [Microsoft Learn path for extending the SharePoint dashboard](/training/paths/m365-extend-viva-connections) for hands-on exercises. Some training materials and screenshots still use the former name, Viva Connections.
 
 ## Extensibility opportunities
 
-Viva Connections personalization and extensibility model is based on the **Adaptive Card Extensions (ACEs)** which can be created using the widely adopted SharePoint Framework (SPFx) as client-side extensibility.
+Use [dashboard card design guidance](design/design-intro.md) to decide which actions to show in the Card View and which to move to a Quick View.
 
 To learn more about customizing modern pages in SharePoint with SPFx, see [Overview of SPFx client-side web parts](../web-parts/overview-client-side-web-parts.md) & [Overview of SPFx Extensions](../extensions/overview-extensions.md).
 
-### Viva Connections desktop experience
+<a id="viva-connections-desktop-experience"></a>
 
-The Viva Connections desktop experience can be extended and customized using Adaptive Card Extensions (ACEs). Developers can use SPFx  to introduce new Viva Connections Adaptive Card extensions to customize the dashboard based on the business requirements.
+### SharePoint app in Teams on desktop
 
-![Example Viva Connections desktop layout as available in 2024](./images/viva-connections-desktop.png)
+On desktop, the dashboard appears alongside news and resources. Design the Card View so users can find the most important information at a glance.
 
-### Viva Connections mobile & tablet experience
+![Example of the dashboard alongside news and resources on desktop in 2024.](./images/viva-connections-desktop.png)
 
-The Viva Connections mobile experience is aligned with the desktop experience and is exposing by default the same ACEs as configured for the desktop area, optimized for the mobile experiences.
+<a id="viva-connections-mobile--tablet-experience"></a>
 
-![Example Viva Connections mobile layout as available in 2024](./images/viva-connections-mobile-and-tablet.png)
+### SharePoint app in Teams on mobile and tablet
 
-## Start building for Microsoft Viva Connections
+On phones and tablets, users select the **Dashboard** tab to access the same cards. Preview your ACE on smaller screens to check that the text is readable and the actions are easy to select.
 
-Here are the resources to get started on creating your first Adaptive Card Extension (ACE) depending on your chosen path:
+![Example of the dashboard on a phone and tablet in 2024.](./images/viva-connections-mobile-and-tablet.png)
+
+<a id="start-building-for-microsoft-viva-connections"></a>
+
+## Start building for the SharePoint dashboard
+
+Use these tutorials to build an ACE and connect it to a Teams app:
 
 - [Build your first SharePoint Adaptive Card Extension with SPFx](get-started/build-first-sharepoint-adaptive-card-extension.md)
 - [Advanced Card View Functionality](get-started/advanced-card-view-functionality.md)
 - [Advanced Quick View Functionality](get-started/advanced-quick-view-functionality.md)
 - [Adaptive Card Extensions and Teams Apps](get-started/adaptive-card-extensions-and-teams.md)
-- [Microsoft Learning: Create Adaptive Card Extensions (ACE) for Microsoft Viva Connections](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
+- [Microsoft Learn: Create Adaptive Card Extensions for the SharePoint dashboard](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)

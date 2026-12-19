@@ -1,13 +1,13 @@
 ---
 title: Migrate Adaptive Card Extensions to SharePoint Framework v1.18
-description: SharePoint Framework v1.18 introduces new base classes and modified approach for building Adaptive Card Extensions (ACEs) for Microsoft Viva Connections. This article explains how to migrate your existing ACEs to the new approach.
+description: SharePoint Framework v1.18 introduces new base classes and modified approach for building Adaptive Card Extensions (ACEs) for the SharePoint dashboard. This article explains how to migrate your existing ACEs to the new approach.
 ms.date: 09/12/2023
 ms.localizationpriority: high
 ---
 
 # Migrate Adaptive Card Extensions to SharePoint Framework v1.18
 
-SharePoint Framework (SPFx) v1.18 introduces new base classes and a modified approach for building Adaptive Card Extensions (ACEs) for Microsoft Viva Connections.
+SharePoint Framework (SPFx) v1.18 introduces new base classes and a modified approach for building Adaptive Card Extensions (ACEs) for the SharePoint dashboard.
 
 The changes allow us to switch from "templates"-based to more granular "components"-based Card Views. It enables more flexibility for developers and increases the number of supported Card Views variants, or [permutations](../design/designing-card.md).
 

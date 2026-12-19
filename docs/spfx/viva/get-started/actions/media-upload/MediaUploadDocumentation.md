@@ -6,7 +6,7 @@ ms.localizationpriority: high
 ---
 # Media upload in Adaptive Card Extension
 
-Microsoft added support for an action to upload media, unique to Viva Connections, in the [SharePoint Framework (SPFx) v1.15.2](../../../../release-1.15.2.md) release.
+[SharePoint Framework (SPFx) v1.15.2](../../../../release-1.15.2.md) introduced a media upload action for Adaptive Card Extensions on the SharePoint dashboard.
 
 > [!NOTE]
 > This tutorial also assumes that you've already built an SPFx Adaptive Card Extension.
@@ -152,10 +152,10 @@ If you don't want to write up a new ACE but still want to see the media upload i
 
 ## Availability of media upload action
 
-   Action    | Viva Connection Desktop | Viva Connections Mobile |  Browser
+   Action    | SharePoint app in Teams (desktop) | SharePoint app in Teams (mobile) |  Browser
 ------------ | ----------------------- | ----------------------- | ---------
 Select Media | Supported               | Supported               | Supported
 
 ## See Also
 
-- [Microsoft Learning: Create Adaptive Card Extensions (ACE) for Microsoft Viva Connections](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
+- [Microsoft Learn: Create Adaptive Card Extensions for the SharePoint dashboard](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)

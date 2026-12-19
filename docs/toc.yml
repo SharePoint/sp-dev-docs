@@ -153,7 +153,7 @@
       href: spfx/set-up-your-developer-tenant.md
     - name: Set up development environment
       href: spfx/set-up-your-development-environment.md
-    - name: Set up development environment (Gulp)
+    - name: Set up development environment (legacy Gulp toolchain)
       href: spfx/set-up-your-development-environment-gulp-toolchain.md
   - name: Web parts
     items:
@@ -193,7 +193,7 @@
         href: spfx/web-parts/basics/configure-web-part-icon.md
       - name: Hide from the toolbox
         href: spfx/web-parts/basics/hide-web-part-from-toolbox.md
-      - name: Use Office UI Fabric React components
+      - name: Use Office UI Fabric React components (legacy)
         href: spfx/web-parts/get-started/use-fabric-react-components.md
       - name: Use full-width column
         href: spfx/web-parts/basics/use-web-parts-full-width-column.md
@@ -253,6 +253,70 @@
         href: spfx/extensions/basics/tenant-wide-deployment-extensions.md
       - name: Pre-allocated placeholders
         href: spfx/extensions/basics/preallocated-space-placeholders.md
+  - name: Adaptive Card Extensions
+    items:
+    - name: SharePoint dashboard overview
+      href: spfx/viva/overview-viva-connections.md
+    - name: Build your first SharePoint Adaptive Card Extension
+      href: spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension.md
+    - name: Design guidance
+      items:
+      - name: Introduction
+        href: spfx/viva/design/design-intro.md
+      - name: Card View design
+        href: spfx/viva/design/designing-card.md
+      - name: Quick View design
+        href: spfx/viva/design/designing-quick-view.md
+      - name: Quick View samples
+        href: spfx/viva/design/quick-view-samples.md
+      - name: Fluent UI icon limitations
+        href: spfx/viva/get-started/fluent-icons-limitations.md
+    - name: Features
+      items:
+      - name: Media upload
+        href: spfx/viva/get-started/actions/media-upload/MediaUploadDocumentation.md
+      - name: Focus feature
+        href: spfx/viva/features/focus-feature/FocusFeatureDocumentation.md
+      - name: Advanced API features in Card Designer
+        href: spfx/viva/features/card-designer/card-designer-api-support.md
+    - name: Tutorials
+      items:
+      - name: Advanced Card View functionality
+        href: spfx/viva/get-started/advanced-card-view-functionality.md
+      - name: Advanced Quick View functionality
+        href: spfx/viva/get-started/advanced-quick-view-functionality.md
+      - name: Build an HTML Quick View
+        href: spfx/viva/get-started/build-html-quickview-adaptive-card-extension.md
+      - name: Make a Quick View compatible with dark mode
+        href: spfx/viva/get-started/making-quickview-compatable-darkmode-mobile.md
+      - name: Adaptive Card Extensions and Teams apps
+        href: spfx/viva/get-started/adaptive-card-extensions-and-teams.md
+      - name: Create an Adaptive Card Extension with the select media action
+        href: spfx/viva/get-started/actions/media-upload/MediaUploadTutorial.md
+      - name: Configure media upload in the property pane
+        href: spfx/viva/get-started/actions/media-upload/MediaUploadPropertyPane.md
+      - name: Use the focus feature
+        href: spfx/viva/features/focus-feature/FocusFeatureTutorial.md
+      - name: Create a People Search Adaptive Card Extension
+        href: spfx/viva/get-started/build-people-search-adaptive-card-extension.md
+      - name: Create a Data Visualization Adaptive Card Extension
+        href: spfx/viva/get-started/build-data-visualization-adaptive-card-extension.md
+    - name: Migrate existing ACEs to SharePoint Framework v1.18.0
+      href: spfx/viva/get-started/migrate-to-spfx-1-18.md
+    - name: Known issues
+      href: spfx/viva/known-issues-adaptive-cards.md
+    - name: Extend the SharePoint dashboard (learning path)
+      href: /training/paths/m365-extend-viva-connections
+    - name: Create Adaptive Card Extensions (learning module)
+      href: /training/modules/sharepoint-spfx-adaptive-card-extension-card-types
+    - name: Retired geolocation actions
+      items:
+      - name: Geolocation action reference
+        href: spfx/viva/get-started/actions/geolocation/GeolocationDocumentation.md
+      - name: Identify geolocation actions in an ACE
+        href: spfx/viva/get-started/actions/geolocation/GeolocationTutorial.md
+      - name: Geolocation settings in Card Designer
+        href: spfx/viva/get-started/actions/geolocation/GeolocationPropertyPane.md
   - name: Copilot UX components
     items:
     - name: Overview
@@ -522,7 +586,7 @@
       href: /sharepoint/dev/spfx/build-for-teams-overview
     - name: Extend Outlook and Office
       href: /sharepoint/dev/spfx/office/overview
-    - name: Microsoft Viva Connections
+    - name: SharePoint app in Teams
       href: /sharepoint/dev/spfx/viva/overview-viva-connections
     - name: SharePoint 2019 & SE support
       href: spfx/sharepoint-2019-and-subscription-edition-support.md
@@ -768,102 +832,6 @@
       href: spfx/web-parts/get-started/using-web-part-as-ms-teams-tab.md
     - name: Build meeting apps for Microsoft Teams with SPFx
       href: spfx/build-for-teams-meeting-app.md
-- name: Microsoft Viva Connections
-  items:
-  - name: Overview
-    href: spfx/viva/overview-viva-connections.md
-  - name: Adaptive Card Extension Features
-    items:
-    - name: Location capabilities in Adaptive Card Extension
-      href: spfx/viva/get-started/actions/geolocation/GeolocationDocumentation.md
-    - name: Media upload in Adaptive Card Extension
-      href: spfx/viva/get-started/actions/media-upload/MediaUploadDocumentation.md
-    - name: Focus feature in Adaptive Card Extension
-      href: spfx/viva/features/focus-feature/FocusFeatureDocumentation.md
-    - name: Card Designer advance API features
-      href: spfx/viva/features/card-designer/card-designer-api-support.md
-  - name: Adaptive Card Extension Design Guidance
-    items:
-    - name: Introduction
-      href: spfx/viva/design/design-intro.md
-    - name: Card View Design
-      href: spfx/viva/design/designing-card.md
-    - name: Quick View Design
-      href: spfx/viva/design/designing-quick-view.md
-    - name: Quick View Samples
-      href: spfx/viva/design/quick-view-samples.md
-    - name: Adaptive Card Extensions Iconography Limitations
-      href: spfx/viva/get-started/fluent-icons-limitations.md
-  - name: Tutorials
-    items:
-    - name: Build your first SharePoint Adaptive Card Extension
-      href: spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension.md
-    - name: Advanced Card View Functionality
-      href: spfx/viva/get-started/advanced-card-view-functionality.md
-    - name: Advanced Quick View Functionality
-      href: spfx/viva/get-started/advanced-quick-view-functionality.md
-    - name: Adaptive Card Extensions and Teams Apps
-      href: spfx/viva/get-started/adaptive-card-extensions-and-teams.md
-    - name: Create an Adaptive Card Extension with geolocation action
-      href: spfx/viva/get-started/actions/geolocation/GeolocationTutorial.md
-    - name: Geolocation capabilities with the property pane of an ACE
-      href: spfx/viva/get-started/actions/geolocation/GeolocationPropertyPane.md
-    - name: Create an Adpative Card Extension with the select media action
-      href: spfx/viva/get-started/actions/media-upload/MediaUploadTutorial.md
-    - name: Media Upload capability via property pane of an ACE
-      href: spfx/viva/get-started/actions/media-upload/MediaUploadPropertyPane.md
-    - name: Create a People Search Adaptive Card Extension
-      href: spfx/viva/get-started/build-people-search-adaptive-card-extension.md
-    - name: Create a Data Visualization Adaptive Card Extension
-      href: spfx/viva/get-started/build-data-visualization-adaptive-card-extension.md
-    - name: Build an HTML Quick View SharePoint Framework Adaptive Card Extension
-      href: spfx/viva/get-started/build-html-quickview-adaptive-card-extension.md
-    - name: Using focus feature in an ACE
-      href: spfx/viva/features/focus-feature/FocusFeatureTutorial.md
-    - name: Making Quick View compatible with dark mode
-      href: spfx/viva/get-started/making-quickview-compatable-darkmode-mobile.md
-    - name: Migrate existing ACEs to SharePoint Framework v1.18.0
-      href: spfx/viva/get-started/migrate-to-spfx-1-18.md
-  - name: Known issues
-    href: spfx/viva/known-issues-adaptive-cards.md
-  - name: Extend Viva Connections Learning Path
-    href: /training/paths/m365-extend-viva-connections
-  - name: Create ACE's for Viva Connections Learning Module
-    href: /training/modules/sharepoint-spfx-adaptive-card-extension-card-types
-- name: Business Apps & Process Automation
-  items:
-  - name: Overview
-    href: business-apps/introduction-to-sharepoint-business-process-integration.md
-  - name: Get started
-    items:
-    - name: Set up your SharePoint site
-      href: business-apps/get-started/set-up-sharepoint-site-lists-libraries.md
-    - name: Create your first flow
-      href: business-apps/power-automate/get-started/create-your-first-flow.md
-    - name: Connect your flow to other services
-      href: business-apps/power-automate/get-started/connect-to-other-services-in-your-flow.md
-    - name: Customize a form for a list
-      href: business-apps/power-apps/get-started/create-your-first-custom-form.md
-  - name: Power Automate
-    items:
-    - name: Overview
-      href: business-apps/power-automate/sharepoint-connector-actions-triggers.md
-    - name: Concepts & scenarios
-      items:
-      - name: Working with Get items and Get actions
-        href: business-apps/power-automate/guidance/working-with-get-items-and-get-files.md
-      - name: Manage list item and file permissions
-        href: business-apps/power-automate/guidance/manage-list-item-file-permissions.md
-      - name: Working with the SharePoint Send HTTP Request action
-        href: business-apps/power-automate/guidance/working-with-send-sp-http-request.md
-      - name: Customize SharePoint page approvals
-        href: business-apps/power-automate/guidance/customize-page-approvals.md
-      - name: Require approval of documents in SharePoint using Power Automate
-        href: business-apps/power-automate/guidance/require-doc-approval.md
-      - name: Manage owners and users in your SharePoint lists flows
-        href: business-apps/power-automate/guidance/manage-list-flows.md
-      - name: Migrate from Classic workflows to Power Automate flows
-        href: business-apps/power-automate/guidance/migrate-from-classic-workflows-to-power-automate-flows.md
 - name: Modernizing classic SharePoint pages
   href: transform/assess-sharepoint-modernization.md
   items:
@@ -925,6 +893,40 @@
   items:
   - name: Overview
     href: general-development/sharepoint-development-overview.md
+  - name: Business Apps & Process Automation
+    items:
+    - name: Overview
+      href: business-apps/introduction-to-sharepoint-business-process-integration.md
+    - name: Get started
+      items:
+      - name: Set up your SharePoint site
+        href: business-apps/get-started/set-up-sharepoint-site-lists-libraries.md
+      - name: Create your first flow
+        href: business-apps/power-automate/get-started/create-your-first-flow.md
+      - name: Connect your flow to other services
+        href: business-apps/power-automate/get-started/connect-to-other-services-in-your-flow.md
+      - name: Customize a form for a list
+        href: business-apps/power-apps/get-started/create-your-first-custom-form.md
+    - name: Power Automate
+      items:
+      - name: Overview
+        href: business-apps/power-automate/sharepoint-connector-actions-triggers.md
+      - name: Concepts & scenarios
+        items:
+        - name: Working with Get items and Get actions
+          href: business-apps/power-automate/guidance/working-with-get-items-and-get-files.md
+        - name: Manage list item and file permissions
+          href: business-apps/power-automate/guidance/manage-list-item-file-permissions.md
+        - name: Working with the SharePoint Send HTTP Request action
+          href: business-apps/power-automate/guidance/working-with-send-sp-http-request.md
+        - name: Customize SharePoint page approvals
+          href: business-apps/power-automate/guidance/customize-page-approvals.md
+        - name: Require approval of documents in SharePoint using Power Automate
+          href: business-apps/power-automate/guidance/require-doc-approval.md
+        - name: Manage owners and users in your SharePoint lists flows
+          href: business-apps/power-automate/guidance/manage-list-flows.md
+        - name: Migrate from Classic workflows to Power Automate flows
+          href: business-apps/power-automate/guidance/migrate-from-classic-workflows-to-power-automate-flows.md
   - name: SharePoint Modernization scanner
     items:
     - name: Where should I start?
@@ -1615,190 +1617,190 @@
       href: general-development/how-to-back-up-and-restore-sharepoint-using-a-vss-requestor.md
     - name: Back up and restore a search service application
       href: general-development/how-to-back-up-and-restore-a-search-service-application-in-sharepoint-using.md
-- name: Scenario guidance
-  items:
-  - name: Modernizing your classic SharePoint sites
+  - name: Scenario guidance
     items:
-    - name: Overview
-      href: transform/modernize-classic-sites.md
-    - name: Modernize the user interface
+    - name: Modernizing your classic SharePoint sites
       items:
       - name: Overview
-        href: transform/modernize-userinterface.md
-      - name: Maximize use of modern lists and libraries
-        href: transform/modernize-userinterface-lists-and-libraries.md
+        href: transform/modernize-classic-sites.md
+      - name: Modernize the user interface
         items:
+        - name: Overview
+          href: transform/modernize-userinterface.md
+        - name: Maximize use of modern lists and libraries
+          href: transform/modernize-userinterface-lists-and-libraries.md
+          items:
+          - name: Analyze legacy scanner data
+            href: transform/modernize-userinterface-lists-and-libraries-scanner.md
+          - name: Rollout approaches
+            href: transform/modernize-userinterface-lists-and-libraries-rollout.md
+          - name: Opting out from modern
+            href: transform/modernize-userinterface-lists-and-libraries-optout.md
+      - name: SharePoint modernization guidance
+        items:
+        - name: Overview
+          href: transform/modernize-guidance.md
+        - name: Legacy assessment delivery guidance
+          href: transform/modernize-guidance-assessment.md
+        - name: Strategy
+          href: transform/modernize-guidance-strategy.md
+        - name: Execution
+          href: transform/modernize-guidance-execution.md
+        - name: Support
+          href: transform/modernize-guidance-support.md
+        - name: Partner modernization guidance
+          href: transform/modernize-partner-guidance.md
+      - name: Modernization scripts
+        href: transform/modernize-sample-scripts.md
+      - name: Modernize customizations
+        href: transform/modernize-customizations.md
+      - name: Modernize site branding
+        href: transform/modernize-branding.md
+      - name: Modernize SharePoint 2013 workflow
+        href: transform/modernize-workflows.md
+      - name: Connect to a Microsoft 365 group
+        items:
+        - name: Overview
+          href: transform/modernize-connect-to-office365-group.md
         - name: Analyze legacy scanner data
-          href: transform/modernize-userinterface-lists-and-libraries-scanner.md
-        - name: Rollout approaches
-          href: transform/modernize-userinterface-lists-and-libraries-rollout.md
-        - name: Opting out from modern
-          href: transform/modernize-userinterface-lists-and-libraries-optout.md
-    - name: SharePoint modernization guidance
+          href: transform/modernize-connect-to-office365-group-scanner.md
+        - name: Subsites versus Microsoft 365 group connection
+          href: transform/modernize-connect-to-office365-group-subsites.md
+        - name: Site permissions after Microsoft 365 group connection
+          href: transform/modernize-connect-to-office365-group-permissions.md
+        - name: External sharing after Microsoft 365 group connection
+          href: transform/modernize-connect-to-office365-group-externalsharing.md
+      - name: Modernize publishing portals
+        items:
+        - name: Overview
+          href: transform/modernize-publishing-portal.md
+        - name: Analyze legacy scanner data
+          href: transform/modernize-publishing-portal-scanner.md
+      - name: Modernize classic blogs
+        href: transform/modernize-blogs.md
+    - name: Branding and site provisioning solutions
+      items:
+      - name: Page model
+        href: solution-guidance/SharePoint-pages-and-the-page-model.md
+      - name: Site branding
+        items:
+        - name: Use composed looks to brand sites
+          href: solution-guidance/Use-composed-looks-to-brand-SharePoint-sites.md
+        - name: Update the branding of existing sites and regions
+          href: solution-guidance/update-the-branding-of-existing-sharepoint-sites-and-page-regions.md
+      - name: Site provisioning
+        items:
+        - name: Create content types by using CSOM
+          href: solution-guidance/create-sharepoint-content-types-by-using-csom.md
+    - name: Customizing the "modern" experiences in SharePoint Online
       items:
       - name: Overview
-        href: transform/modernize-guidance.md
-      - name: Legacy assessment delivery guidance
-        href: transform/modernize-guidance-assessment.md
-      - name: Strategy
-        href: transform/modernize-guidance-strategy.md
-      - name: Execution
-        href: transform/modernize-guidance-execution.md
-      - name: Support
-        href: transform/modernize-guidance-support.md
-      - name: Partner modernization guidance
-        href: transform/modernize-partner-guidance.md
-    - name: Modernization scripts
-      href: transform/modernize-sample-scripts.md
-    - name: Modernize customizations
-      href: transform/modernize-customizations.md
-    - name: Modernize site branding
-      href: transform/modernize-branding.md
-    - name: Modernize SharePoint 2013 workflow
-      href: transform/modernize-workflows.md
-    - name: Connect to a Microsoft 365 group
+        href: solution-guidance/modern-experience-customizations.md
+      - name: Provision "modern" team sites programmatically
+        href: solution-guidance/modern-experience-customizations-provisioning-sites.md
+      - name: Customize "modern" team sites
+        href: solution-guidance/modern-experience-customizations-customize-sites.md
+      - name: Customize "modern" lists and libraries
+        href: solution-guidance/modern-experience-customizations-customize-lists-and-libraries.md
+      - name: Customize "modern" site pages
+        href: solution-guidance/modern-experience-customizations-customize-pages.md
+      - name: SharePoint "modern" sites classification
+        href: solution-guidance/modern-experience-site-classification.md
+    - name: OneDrive and SharePoint Online Multi-Geo
       items:
       - name: Overview
-        href: transform/modernize-connect-to-office365-group.md
-      - name: Analyze legacy scanner data
-        href: transform/modernize-connect-to-office365-group-scanner.md
-      - name: Subsites versus Microsoft 365 group connection
-        href: transform/modernize-connect-to-office365-group-subsites.md
-      - name: Site permissions after Microsoft 365 group connection
-        href: transform/modernize-connect-to-office365-group-permissions.md
-      - name: External sharing after Microsoft 365 group connection
-        href: transform/modernize-connect-to-office365-group-externalsharing.md
-    - name: Modernize publishing portals
+        href: solution-guidance/multigeo-introduction.md
+      - name: Permissions model
+        href: solution-guidance/multigeo-permissions.md
+      - name: Discover your tenant configuration
+        href: solution-guidance/multigeo-discovery.md
+      - name: Access OneDrive for Business
+        href: solution-guidance/multigeo-onedrive.md
+      - name: Work with sites
+        href: solution-guidance/multigeo-sites.md
+      - name: Provision classic team sites
+        href: solution-guidance/multigeo-sites-provisioning.md
+      - name: Manage SharePoint Framework solutions
+        href: solution-guidance/multigeo-apps.md
+      - name: Work with user profiles
+        href: solution-guidance/multigeo-userprofileexperience.md
+      - name: Search in a tenant
+        href: solution-guidance/multigeo-search.md
+      - name: Manage metadata
+        href: solution-guidance/multigeo-managedmetadata.md
+      - name: Define and publish content types
+        href: solution-guidance/multigeo-contenttypehub.md
+      - name: Connect to external data using BCS and Secure Store Service
+        href: solution-guidance/multigeo-bcsandsecurestore.md
+    - name: Building classic publishing portals for SharePoint Online
       items:
       - name: Overview
-        href: transform/modernize-publishing-portal.md
-      - name: Analyze legacy scanner data
-        href: transform/modernize-publishing-portal-scanner.md
-    - name: Modernize classic blogs
-      href: transform/modernize-blogs.md
-  - name: Branding and site provisioning solutions
-    items:
-    - name: Page model
-      href: solution-guidance/SharePoint-pages-and-the-page-model.md
-    - name: Site branding
+        href: solution-guidance/portal-overview.md
+      - name: Performance
+        href: solution-guidance/portal-performance.md
+      - name: Information architecture
+        href: solution-guidance/portal-information-architecture.md
+      - name: Navigation
+        href: solution-guidance/portal-navigation.md
+      - name: Content aggregation
+        href: solution-guidance/portal-data-aggregation.md
+      - name: Branding
+        href: solution-guidance/portal-branding.md
+      - name: Deployment
+        href: solution-guidance/portal-rollout.md
+    - name: ECM solutions
       items:
-      - name: Use composed looks to brand sites
-        href: solution-guidance/Use-composed-looks-to-brand-SharePoint-sites.md
-      - name: Update the branding of existing sites and regions
-        href: solution-guidance/update-the-branding-of-existing-sharepoint-sites-and-page-regions.md
-    - name: Site provisioning
+      - name: 'Support % and # in files and folders with ResourcePath API'
+        href: solution-guidance/supporting-and-in-file-and-folder-with-the-resourcepath-api.md
+      - name: SharePoint change log
+        href: solution-guidance/query-sharepoint-change-log-with-changequery-and-changeToken.md
+    - name: Security and performance
       items:
-      - name: Create content types by using CSOM
-        href: solution-guidance/create-sharepoint-content-types-by-using-csom.md
-  - name: Customizing the "modern" experiences in SharePoint Online
-    items:
-    - name: Overview
-      href: solution-guidance/modern-experience-customizations.md
-    - name: Provision "modern" team sites programmatically
-      href: solution-guidance/modern-experience-customizations-provisioning-sites.md
-    - name: Customize "modern" team sites
-      href: solution-guidance/modern-experience-customizations-customize-sites.md
-    - name: Customize "modern" lists and libraries
-      href: solution-guidance/modern-experience-customizations-customize-lists-and-libraries.md
-    - name: Customize "modern" site pages
-      href: solution-guidance/modern-experience-customizations-customize-pages.md
-    - name: SharePoint "modern" sites classification
-      href: solution-guidance/modern-experience-site-classification.md
-  - name: OneDrive and SharePoint Online Multi-Geo
-    items:
-    - name: Overview
-      href: solution-guidance/multigeo-introduction.md
-    - name: Permissions model
-      href: solution-guidance/multigeo-permissions.md
-    - name: Discover your tenant configuration
-      href: solution-guidance/multigeo-discovery.md
-    - name: Access OneDrive for Business
-      href: solution-guidance/multigeo-onedrive.md
-    - name: Work with sites
-      href: solution-guidance/multigeo-sites.md
-    - name: Provision classic team sites
-      href: solution-guidance/multigeo-sites-provisioning.md
-    - name: Manage SharePoint Framework solutions
-      href: solution-guidance/multigeo-apps.md
-    - name: Work with user profiles
-      href: solution-guidance/multigeo-userprofileexperience.md
-    - name: Search in a tenant
-      href: solution-guidance/multigeo-search.md
-    - name: Manage metadata
-      href: solution-guidance/multigeo-managedmetadata.md
-    - name: Define and publish content types
-      href: solution-guidance/multigeo-contenttypehub.md
-    - name: Connect to external data using BCS and Secure Store Service
-      href: solution-guidance/multigeo-bcsandsecurestore.md
-  - name: Building classic publishing portals for SharePoint Online
-    items:
-    - name: Overview
-      href: solution-guidance/portal-overview.md
-    - name: Performance
-      href: solution-guidance/portal-performance.md
-    - name: Information architecture
-      href: solution-guidance/portal-information-architecture.md
-    - name: Navigation
-      href: solution-guidance/portal-navigation.md
-    - name: Content aggregation
-      href: solution-guidance/portal-data-aggregation.md
-    - name: Branding
-      href: solution-guidance/portal-branding.md
-    - name: Deployment
-      href: solution-guidance/portal-rollout.md
-  - name: ECM solutions
-    items:
-    - name: 'Support % and # in files and folders with ResourcePath API'
-      href: solution-guidance/supporting-and-in-file-and-folder-with-the-resourcepath-api.md
-    - name: SharePoint change log
-      href: solution-guidance/query-sharepoint-change-log-with-changequery-and-changeToken.md
-  - name: Security and performance
-    items:
-    - name: Avoid getting throttled or blocked in SharePoint Online
-      href: general-development/how-to-avoid-getting-throttled-or-blocked-in-sharepoint-online.md
-    - name: Set up app-only access to SharePoint
-      href: solution-guidance/security-apponly.md
+      - name: Avoid getting throttled or blocked in SharePoint Online
+        href: general-development/how-to-avoid-getting-throttled-or-blocked-in-sharepoint-online.md
+      - name: Set up app-only access to SharePoint
+        href: solution-guidance/security-apponly.md
+        items:
+        - name: Grant access using Microsoft Entra ID app-only
+          href: solution-guidance/security-apponly-azuread.md
+      - name: Implement a web app policy alternative
+        href: solution-guidance/security-webapppolicies.md
+      - name: Migrate from permissive to strict tenant setting
+        href: solution-guidance/security-permissivesetting.md
+      - name: Set external sharing in Office 365
+        href: solution-guidance/Set-external-sharing-on-site-collections-in-Office-365.md
+    - name: PnP remote provisioning
       items:
-      - name: Grant access using Microsoft Entra ID app-only
-        href: solution-guidance/security-apponly-azuread.md
-    - name: Implement a web app policy alternative
-      href: solution-guidance/security-webapppolicies.md
-    - name: Migrate from permissive to strict tenant setting
-      href: solution-guidance/security-permissivesetting.md
-    - name: Set external sharing in Office 365
-      href: solution-guidance/Set-external-sharing-on-site-collections-in-Office-365.md
-  - name: PnP remote provisioning
-    items:
-    - name: Overview
-      href: solution-guidance/pnp-remote-provisioning.md
-    - name: PnP provisioning engine
-      href: solution-guidance/introducing-the-pnp-provisioning-engine.md
-    - name: Configuring the PnP Provisioning Engine
-      href: solution-guidance/configuring-the-pnp-provisioning-engine.md
-    - name: PnP provisioning framework
-      href: solution-guidance/pnp-provisioning-framework.md
-    - name: PnP provisioning engine and the Core library
-      href: solution-guidance/pnp-provisioning-engine-and-the-core-library.md
-    - name: Provisioning Tenant Templates
-      href: solution-guidance/pnp-provisioning-tenant-templates.md
-    - name: Applying PnP Templates to SharePoint Sites
-      href: solution-guidance/applying-pnp-templates.md
-    - name: PnP Open XML File format
-      href: solution-guidance/the-pnp-office-open-xml-file-format.md
-    - name: PnP provisioning schema
-      href: solution-guidance/pnp-provisioning-schema.md
-    - name: Provisioning console application sample
-      href: solution-guidance/provisioning-console-application-sample.md
-  - name: PnP remote timer job framework
-    items:
-    - name: Overview
-      href: solution-guidance/pnp-remote-timer-job-framework.md
-    - name: PnP timer job framework
-      href: solution-guidance/timerjob-framework.md
-  - name: PnP CLI for Microsoft 365
-    href: https://sharepoint.github.io/office365-cli/?utm_source=msft_docs&utm_medium=page&utm_campaign=Application+Lifecycle+Management+ALM+APIs
-  - name: PnP PowerShell reference
-    href: https://pnp.github.io/powershell
+      - name: Overview
+        href: solution-guidance/pnp-remote-provisioning.md
+      - name: PnP provisioning engine
+        href: solution-guidance/introducing-the-pnp-provisioning-engine.md
+      - name: Configuring the PnP Provisioning Engine
+        href: solution-guidance/configuring-the-pnp-provisioning-engine.md
+      - name: PnP provisioning framework
+        href: solution-guidance/pnp-provisioning-framework.md
+      - name: PnP provisioning engine and the Core library
+        href: solution-guidance/pnp-provisioning-engine-and-the-core-library.md
+      - name: Provisioning Tenant Templates
+        href: solution-guidance/pnp-provisioning-tenant-templates.md
+      - name: Applying PnP Templates to SharePoint Sites
+        href: solution-guidance/applying-pnp-templates.md
+      - name: PnP Open XML File format
+        href: solution-guidance/the-pnp-office-open-xml-file-format.md
+      - name: PnP provisioning schema
+        href: solution-guidance/pnp-provisioning-schema.md
+      - name: Provisioning console application sample
+        href: solution-guidance/provisioning-console-application-sample.md
+    - name: PnP remote timer job framework
+      items:
+      - name: Overview
+        href: solution-guidance/pnp-remote-timer-job-framework.md
+      - name: PnP timer job framework
+        href: solution-guidance/timerjob-framework.md
+    - name: PnP CLI for Microsoft 365
+      href: https://sharepoint.github.io/office365-cli/?utm_source=msft_docs&utm_medium=page&utm_campaign=Application+Lifecycle+Management+ALM+APIs
+    - name: PnP PowerShell reference
+      href: https://pnp.github.io/powershell
 - name: SharePoint APIs
   items:
   - name: Overview

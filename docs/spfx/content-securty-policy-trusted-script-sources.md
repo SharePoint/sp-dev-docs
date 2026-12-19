@@ -1,7 +1,7 @@
 ---
 title: Support for Content Security Policy (CSP) in SharePoint Online
 description: Learn how SharePoint Online implements Content Security Policy to protect against various attack vectors, and how you can ensure your SharePoint Framework components are valid.
-ms.date: 05/08/2026
+ms.date: 12/18/2026
 author: andrewconnell-msft2
 ms.author: bjansen
 ---
@@ -16,18 +16,7 @@ Learn more about CSP on MDN: [Content Security Policy (CSP)](https://developer.m
 In this article, you'll learn how CSP works with custom SharePoint Framework (SPFx) solutions, how to identify and find CSP violations, and how to configure trusted sources in SharePoint Online.
 
 > [!IMPORTANT]
-> Content Security Policy (CSP) is currently rolled out in SharePoint Online in reporting mode and thus not impacting solutions; the **enforcement of Content Security Policy (CSP) will start from March 1, 2026**.
-
-If the enforcement on March 1, 2026, is too soon because you need more time to review and update your existing SPFx solutions, you can delay the enforcement by 90 days, until June 1, 2026, using SPO Management Shell:
-
-```powershell
-Set-SPOTenant -DelayContentSecurityPolicyEnforcement $true
-# IMPORTANT: List the applied setting again as mandatory step to correctly persist the setting (will be fixed)
-(Get-SPOTenant).DelayContentSecurityPolicyEnforcement
-```
-
-> [!NOTE]
-> The `DelayContentSecurityPolicyEnforcement` option can be set as of February 9, 2026. If you do this before, the setting is not persisted.
+> Test SPFx solutions with Content Security Policy (CSP) enforced on modern SharePoint pages. The temporary deferral period ended on June 1, 2026. Check the script sources your solution uses before deployment.
 
 ## How Content Security Policy Works in SharePoint Online
 
@@ -246,7 +235,7 @@ Selecting a search result opens the side panel with the audit details. Take note
 
 ## Testing with CSP Enforced
 
-The enforcement of Content Security Policy (CSP) for SharePoint Online will start from March 1, 2026, but you can already now verify your application's behavior by adding the `csp=enforce` URL parameter to the page containing the SPFx solution you want to test. To enforce CSP in reporting mode, use `csp=report`.
+Test the deployed solution on a modern SharePoint page with the tenant policy in effect. Exercise every feature that loads a script, and [review reported violations](#viewing-content-security-policy-violations).
 
 ## Frequently Asked Questions
 
@@ -289,16 +278,6 @@ Set-SPOTenant -ResyncContentSecurityPolicyConfigurationEntries $true
 > - Trusted sources for solutions in the **tenant app catalog** will be automatically removed and added again by the sync job, taking in account previously added trusted source to avoid too many entries
 > - Trusted sources which were automatically added via **site collection app catalogs** will never be deleted by the sync job, but also not re-added if they were removed from trusted sources
 > - Manually added trusted sources will never be deleted by the sync job
-
-### I want to already enforce CSP today, is this possible?
-
-This is possible via using the [ContentSecurityPolicyEnforcement option](https://learn.microsoft.com/powershell/module/microsoft.online.sharepoint.powershell/set-spotenant?view=sharepoint-ps#-contentsecuritypolicyenforcement) in SPO Management Shell: 
-
-```powershell
-Set-SPOTenant -ContentSecurityPolicyEnforcement $true
-# IMPORTANT: List the applied setting again as mandatory step to correctly persist the setting (will be fixed)
-(Get-SPOTenant).ContentSecurityPolicyEnforcement
-```
 
 ### I'm getting inline script violations while there's no SPFx solution active on the impacted page
 
@@ -350,10 +329,6 @@ No, the `nonce` value is not available for use. Recommendation is to move the in
 ### Does CSP apply to SPFx components hosted on 'classic' pages?
 
 No, when an SPFx web part is hosted on a classic page, CSP will not be enforced
-
-### Does CSP apply to the retired SharePoint Add-Ins?
-
-No, CSP does not apply to Add-Ins. Add-Ins will stop working from April 2, 2026.
 
 ### Is auto-populating trusted script sources working when a solution is uploaded to the classic tenant app catalog?
 

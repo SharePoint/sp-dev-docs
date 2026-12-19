@@ -1,10 +1,10 @@
 ---
 title: Quick View design guidance
-description: Design guidance for the Viva Connections Quick Views
-ms.date: 06/13/2022
+description: Design Quick Views for Adaptive Card Extensions on the SharePoint dashboard.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
-# Designing Viva Connections Quick Views
+# Design Quick Views for the SharePoint dashboard
 
 ## Principles
 
@@ -89,11 +89,7 @@ Quick Views will follow SharePoint default and custom company-created themes.
 
 ### Mobile
 
-Currently dark themes are not supported for Quick Views on iOS and Android mobile.
-
-:::image type="content" source="../../../images/viva-design/img_quickview_ios_theme.jpg" alt-text="Screenshot that shows how a Card Viewed on mobile appears in light mode and dark mode.":::
-
-We plan to introduce dark theme support in Quick View in Viva Connections Mobile for both iOS and Android in early Q4 of CY23. ([`context.sdks.microsoftTeams.teamsJs.app.getContext()`](/javascript/api/sp-adaptive-card-extension-base/ipartialsdks)) to get the theme in which Quick View is rendered of the Quick View will be available in SPFx 1.18.1 package.
+In the SharePoint app in Teams on iOS and Android, design Quick Views for both light and dark modes. Starting with SPFx 1.18.1, you can use [`context.sdks.microsoftTeams.teamsJs.app.getContext()`](/javascript/api/sp-adaptive-card-extension-base/ipartialsdks) to detect the mobile app's theme.
 
 :::image type="content" source="../../../images/viva-design/img_quickview_new_ios_theme.png" alt-text="Screenshot that shows how a card quickview viewed on mobile will appear in light mode and dark mode.":::
 
@@ -102,4 +98,4 @@ We plan to introduce dark theme support in Quick View in Viva Connections Mobile
 
 ### Behavior for links and Single sign-on
 
-For some cards, you will use links to URLs. Depending on the location of the content, links to URLs may display content in Microsoft Teams or elsewhere and Single sign-on (SSO) behavior can differ. Get more information about how links to URLs and SSO behave depending on the location of the content you are linking to. [Learn more](/viva/connections/create-dashboard#how-urls-and-single-sign-on-works)
+Links in dashboard cards can open in Teams or a browser. The destination and the Teams client determine whether users need to sign in again. See [How URLs and single sign-on work](/sharepoint/homesites/create-dashboard#how-urls-and-single-sign-on-works).

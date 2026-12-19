@@ -1,7 +1,7 @@
 ---
 title: Set up your SharePoint Framework development environment
 description: Learn how set up your development environment for the SharePoint Framework Heft-based toolchain.
-ms.date: 11/02/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ms.custom: scenarios:getting-started
 ---
@@ -144,7 +144,7 @@ The SPFx build toolchain will replace this value on the fly with a value defined
 
 Developers can use the `SPFX_SERVE_TENANT_DOMAIN` OS environment variable to specify the tenant domain (or site URL) for serve configurations across different SPFx solutions. If a URL in the serve configuration (for example, `pageUrl` for Field Customizer) contains the `{tenantDomain}` placeholder, it will be automatically replaced with the variable's value.
 
-Create a modern page in your development site and replace `/sites/dev/SitePages/Test.aspx` with its path. This is an ordinary SharePoint page, not the deprecated Online workbench. If the generated `initialPage` points to `/_layouts/workbench.aspx`, replace it.
+Create a modern page in your development site and replace `/sites/dev/SitePages/Test.aspx` with its path. This is an ordinary SharePoint page, not the retired Online workbench. If the generated `initialPage` points to `/_layouts/workbench.aspx`, replace it.
 
 For example, set the variable in the shell where you run the development server:
 

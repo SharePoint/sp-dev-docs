@@ -1,7 +1,7 @@
 ---
 title: Yeoman generator for the SharePoint Framework
 description: On this page, learn how to use the Yeoman generator for the SharePoint Framework to create SPFx projects.
-ms.date: 11/02/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 # Yeoman generator for the SharePoint Framework
