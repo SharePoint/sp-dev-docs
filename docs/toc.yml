@@ -891,228 +891,6 @@
         href: transform/modernize-userinterface-site-pages-videos.md
 - name: Archive
   items:
-  - name: Overview
-    href: general-development/sharepoint-development-overview.md
-  - name: Business Apps & Process Automation
-    items:
-    - name: Overview
-      href: business-apps/introduction-to-sharepoint-business-process-integration.md
-    - name: Get started
-      items:
-      - name: Set up your SharePoint site
-        href: business-apps/get-started/set-up-sharepoint-site-lists-libraries.md
-      - name: Create your first flow
-        href: business-apps/power-automate/get-started/create-your-first-flow.md
-      - name: Connect your flow to other services
-        href: business-apps/power-automate/get-started/connect-to-other-services-in-your-flow.md
-      - name: Customize a form for a list
-        href: business-apps/power-apps/get-started/create-your-first-custom-form.md
-    - name: Power Automate
-      items:
-      - name: Overview
-        href: business-apps/power-automate/sharepoint-connector-actions-triggers.md
-      - name: Concepts & scenarios
-        items:
-        - name: Working with Get items and Get actions
-          href: business-apps/power-automate/guidance/working-with-get-items-and-get-files.md
-        - name: Manage list item and file permissions
-          href: business-apps/power-automate/guidance/manage-list-item-file-permissions.md
-        - name: Working with the SharePoint Send HTTP Request action
-          href: business-apps/power-automate/guidance/working-with-send-sp-http-request.md
-        - name: Customize SharePoint page approvals
-          href: business-apps/power-automate/guidance/customize-page-approvals.md
-        - name: Require approval of documents in SharePoint using Power Automate
-          href: business-apps/power-automate/guidance/require-doc-approval.md
-        - name: Manage owners and users in your SharePoint lists flows
-          href: business-apps/power-automate/guidance/manage-list-flows.md
-        - name: Migrate from Classic workflows to Power Automate flows
-          href: business-apps/power-automate/guidance/migrate-from-classic-workflows-to-power-automate-flows.md
-  - name: SharePoint Modernization scanner
-    items:
-    - name: Where should I start?
-      href: transform/modernize-scanner.md
-    - name: Understand the legacy scanner reports
-      items:
-      - name: Overview
-        href: transform/modernize-scanner-reports.md
-      - name: Microsoft 365 group connect report
-        href: transform/modernize-scanner-reports-groupconnect.md
-      - name: Modern list and libraries report
-        href: transform/modernize-scanner-reports-lists.md
-      - name: Page modernization report
-        href: transform/modernize-scanner-reports-pages.md
-      - name: Publishing portal modernization report
-        href: transform/modernize-scanner-reports-publishingportals.md
-      - name: Workflow usage report
-        href: transform/modernize-scanner-reports-workflow.md
-      - name: InfoPath usage report
-        href: transform/modernize-scanner-reports-infopath.md
-      - name: Blog usage report
-        href: transform/modernize-scanner-reports-blogs.md
-      - name: SharePoint Designer customized forms report
-        href: transform/modernize-scanner-reports-customizedforms.md
-    - name: Legacy scanner FAQ
-      href: transform/modernize-scanner-faq.yml
-  - name: What's new in SharePoint Server 2019
-    href: general-development/sharepoint-2019-development-platform.md
-  - name: Programming models
-    items:
-    - name: Overview
-      href: general-development/programming-models-in-sharepoint.md
-    - name: Build farm solutions
-      href: general-development/build-farm-solutions-in-sharepoint.md
-      items:
-      - name: Customize a field type using client-side rendering
-        href: general-development/how-to-customize-a-field-type-using-client-side-rendering.md
-      - name: URLs and tokens
-        href: general-development/urls-and-tokens-in-sharepoint.md
-      - name: Virtual directories in solutions
-        href: general-development/virtual-directories-in-sharepoint-solutions.md
-    - name: Access SharePoint from mobile and native device apps
-      href: general-development/access-sharepoint-from-mobile-and-native-device-apps.md
-    - name: Build Windows Phone apps that access SharePoint
-      href: general-development/build-windows-phone-apps-that-access-sharepoint.md
-      items:
-      - name: Set up an environment for developing mobile apps
-        href: general-development/how-to-set-up-an-environment-for-developing-mobile-apps-for-sharepoint.md
-      - name: Application templates in Visual Studio
-        href: general-development/overview-of-windows-phone-sharepoint-application-templates-in-visual-studio.md
-      - name: List Application template
-        href: general-development/architecture-of-the-windows-phone-sharepoint-list-application-template.md
-      - name: Create a list app
-        href: general-development/how-to-create-a-windows-phone-sharepoint-list-app.md
-      - name: Store and retrieve list items
-        href: general-development/how-to-store-and-retrieve-sharepoint-list-items-on-a-windows-phone.md
-      - name: Implement business logic and data validation
-        href: general-development/how-to-implement-business-logic-and-data-validation-in-a-windows-phone-app-for-s.md
-      - name: Support and convert field types
-        href: general-development/how-to-support-and-convert-sharepoint-field-types-for-windows-phone-apps.md
-      - name: Customize list item queries and filter data
-        href: general-development/how-to-customize-list-item-queries-and-filter-data-for-windows-phone-apps.md
-      - name: Customize the user interface of a list app
-        href: general-development/how-to-customize-the-user-interface-of-a-sharepoint-list-app-for-windows-ph.md
-      - name: Use multiple lists
-        href: general-development/how-to-use-multiple-sharepoint-lists-in-a-windows-phone-app.md
-      - name: Configure and use push notifications
-        href: general-development/how-to-configure-and-use-push-notifications-in-sharepoint-apps-for-windows.md
-      - name: Create a mobile app that contains data from an external data source
-        href: general-development/how-to-create-a-mobile-app-in-sharepoint-that-contains-data-from-an-externa.md
-      - name: Integrate maps with Windows Phone apps and lists
-        href: general-development/how-to-integrate-maps-with-windows-phone-apps-and-sharepoint-lists.md
-      - name: Build search-driven mobile apps with the Navigation and Event Logging REST interfaces
-        href: general-development/how-to-build-search-driven-mobile-apps-with-the-navigation-and-event-logging-res.md
-      - name: SharePoint mobile object model
-        href: general-development/overview-of-the-sharepoint-mobile-object-model.md
-      - name: SharePoint mobile client authentication object model
-        href: general-development/overview-of-the-sharepoint-mobile-client-authentication-object-model.md
-      - name: Export the Name field in a Document Library list to a mobile app
-        href: general-development/how-to-export-the-name-field-in-a-document-library-list-to-a-mobile-app.md
-      - name: Build localized applications based on SharePoint templates
-        href: general-development/build-localized-applications-for-windows-phone-based-on-the-sharepoint-templates.md
-      - name: Language support
-        href: general-development/language-support-for-windows-phone-in-sharepoint.md
-      - name: Build mobile apps for other platforms
-        href: general-development/build-mobile-apps-for-other-platforms-using-sharepoint.md
-    - name: Build reusable components
-      href: general-development/build-reusable-components-for-sharepoint.md
-    - name: Build sites for SharePoint
-      href: general-development/build-sites-for-sharepoint.md
-      items:
-      - name: What's new with site development
-        href: general-development/what-s-new-with-sharepoint-site-development.md
-      - name: Develop the site design
-        href: general-development/develop-the-site-design-in-sharepoint.md
-        items:
-        - name: Design Manager
-          href: general-development/overview-of-design-manager-in-sharepoint.md
-        - name: SharePoint page model
-          href: general-development/overview-of-the-sharepoint-page-model.md
-        - name: Master pages, the Master Page Gallery, and page layouts
-          href: general-development/master-pages-the-master-page-gallery-and-page-layouts-in-sharepoint.md
-          items:
-          - name: Map a network drive to the Master Page Gallery
-            href: general-development/how-to-map-a-network-drive-to-the-sharepoint-master-page-gallery.md
-          - name: Apply a master page to a site
-            href: general-development/how-to-apply-a-master-page-to-a-site-in-sharepoint.md
-          - name: Create a page layout
-            href: general-development/how-to-create-a-page-layout-in-sharepoint.md
-          - name: Customize page layouts for a catalog-based site
-            href: general-development/how-to-customize-page-layouts-for-a-catalog-based-site-in-sharepoint.md
-          - name: Apply styles to page fields
-            href: general-development/how-to-apply-styles-to-page-fields-in-sharepoint.md
-          - name: Resolve errors and warnings when previewing a page
-            href: general-development/how-to-resolve-errors-and-warnings-when-previewing-a-page-in-sharepoint.md
-          - name: Convert an HTML file into a master page
-            href: general-development/how-to-convert-an-html-file-into-a-master-page-in-sharepoint.md
-          - name: Create a minimal master page
-            href: general-development/how-to-create-a-minimal-master-page-in-sharepoint.md
-          - name: Change the preview page in Design Manager
-            href: general-development/how-to-change-the-preview-page-in-sharepoint-design-manager.md
-          - name: SharePoint Online Suite Navigation control
-            href: general-development/sharepoint-online-suite-navigation-control.md
-        - name: Retrieve the URL of a Pages library
-          href: general-development/how-to-retrieve-the-url-of-a-pages-library.md
-        - name: Branding and design capabilities
-          href: general-development/sharepoint-design-manager-branding-and-design-capabilities.md
-          items:
-          - name: Design packages
-            href: general-development/sharepoint-design-manager-design-packages.md
-          - name: Device channels
-            href: general-development/sharepoint-design-manager-device-channels.md
-          - name: Display templates
-            href: general-development/sharepoint-design-manager-display-templates.md
-          - name: Image renditions
-            href: general-development/sharepoint-design-manager-image-renditions.md
-          - name: Snippets
-            href: general-development/sharepoint-design-manager-snippets.md
-            items:
-            - name: Device Channel Panel snippet
-              href: general-development/how-to-add-a-device-channel-panel-snippet-in-sharepoint.md
-            - name: Edit Mode Panel snippet
-              href: general-development/how-to-add-an-edit-mode-panel-snippet-in-sharepoint.md
-            - name: Web part zone snippet
-              href: general-development/how-to-add-a-web-part-zone-snippet-in-sharepoint.md
-            - name: Security Trim snippet
-              href: general-development/how-to-add-a-security-trim-snippet-in-sharepoint.md
-            - name: Branding snippets by using CSS
-              href: general-development/how-to-brand-snippets-by-using-css-in-sharepoint.md
-          - name: Themes
-            href: general-development/themes-overview-for-sharepoint.md
-            items:
-            - name: Create a master page preview file
-              href: general-development/how-to-create-a-master-page-preview-file-in-sharepoint.md
-            - name: Deploy a custom theme
-              href: general-development/how-to-deploy-a-custom-theme-in-sharepoint.md
-            - name: Make custom CSS files themable
-              href: general-development/how-to-make-custom-css-files-themable-in-sharepoint.md
-            - name: Upgrade custom themes and CSS
-              href: general-development/upgrade-custom-themes-and-css-to-sharepoint.md
-            - name: Color palettes and fonts
-              href: general-development/color-palettes-and-fonts-in-sharepoint.md
-      - name: Managed metadata and navigation in SharePoint
-        href: general-development/managed-metadata-and-navigation-in-sharepoint.md
-        items:
-        - name: Managed navigation
-          href: general-development/managed-navigation-in-sharepoint.md
-        - name: Content Search web part
-          href: general-development/content-search-web-part-in-sharepoint.md
-        - name: Use code to pin terms to navigation term sets
-          href: general-development/how-to-use-code-to-pin-terms-to-navigation-term-sets-in-sharepoint.md
-      - name: Publish SharePoint sites
-        href: general-development/publish-sharepoint-sites.md
-        items:
-        - name: Cross-site publishing in SharePoint
-          href: general-development/cross-site-publishing-in-sharepoint.md
-      - name: User segmentation in SharePoint
-        href: general-development/user-segmentation-in-sharepoint.md
-      - name: Minimal Download Strategy overview
-        href: general-development/minimal-download-strategy-overview.md
-      - name: Modify SharePoint components for MDS
-        href: general-development/modify-sharepoint-components-for-mds.md
-      - name: Optimize page performance
-        href: general-development/optimize-page-performance-in-sharepoint.md
-      - name: Optimize site accessibility
-        href: general-development/optimize-sharepoint-site-accessibility.md
   - name: Add SharePoint capabilities
     items:
     - name: Overview
@@ -1569,6 +1347,40 @@
       href: general-development/content-management-interoperability-services-cmis-in-sharepoint.md
     - name: XLIFF interchange file format
       href: general-development/the-xliff-interchange-file-format-in-sharepoint.md
+  - name: Business Apps & Process Automation
+    items:
+    - name: Overview
+      href: business-apps/introduction-to-sharepoint-business-process-integration.md
+    - name: Get started
+      items:
+      - name: Set up your SharePoint site
+        href: business-apps/get-started/set-up-sharepoint-site-lists-libraries.md
+      - name: Create your first flow
+        href: business-apps/power-automate/get-started/create-your-first-flow.md
+      - name: Connect your flow to other services
+        href: business-apps/power-automate/get-started/connect-to-other-services-in-your-flow.md
+      - name: Customize a form for a list
+        href: business-apps/power-apps/get-started/create-your-first-custom-form.md
+    - name: Power Automate
+      items:
+      - name: Overview
+        href: business-apps/power-automate/sharepoint-connector-actions-triggers.md
+      - name: Concepts & scenarios
+        items:
+        - name: Working with Get items and Get actions
+          href: business-apps/power-automate/guidance/working-with-get-items-and-get-files.md
+        - name: Manage list item and file permissions
+          href: business-apps/power-automate/guidance/manage-list-item-file-permissions.md
+        - name: Working with the SharePoint Send HTTP Request action
+          href: business-apps/power-automate/guidance/working-with-send-sp-http-request.md
+        - name: Customize SharePoint page approvals
+          href: business-apps/power-automate/guidance/customize-page-approvals.md
+        - name: Require approval of documents in SharePoint using Power Automate
+          href: business-apps/power-automate/guidance/require-doc-approval.md
+        - name: Manage owners and users in your SharePoint lists flows
+          href: business-apps/power-automate/guidance/manage-list-flows.md
+        - name: Migrate from Classic workflows to Power Automate flows
+          href: business-apps/power-automate/guidance/migrate-from-classic-workflows-to-power-automate-flows.md
   - name: Create no-code solutions
     items:
     - name: Overview
@@ -1577,46 +1389,164 @@
       href: general-development/sharepoint-composites-handbook.md
     - name: Save a site as a template
       href: general-development/save-download-and-upload-a-sharepoint-site-as-a-template.md
-  - name: Upgrade site customizations
+  - name: Programming models
     items:
     - name: Overview
-      href: general-development/upgrade-site-customizations-for-sharepoint.md
-    - name: Upgrade web templates
-      href: general-development/upgrade-web-templates-for-sharepoint.md
-    - name: Use Feature upgrade to apply new master pages
-      href: general-development/use-feature-upgrade-to-apply-new-sharepoint-master-pages-when-upgrading-fro.md
-  - name: Set up a development environment for SharePoint
-    href: general-development/set-up-a-general-development-environment-for-sharepoint.md
-  - name: How-tos for SharePoint
-    href: general-development/how-tos-for-sharepoint.md
-  - name: Code samples for SharePoint
-    href: general-development/code-samples-for-sharepoint.md
-  - name: Choose the right API set
-    href: general-development/choose-the-right-api-set-in-sharepoint.md
-  - name: SharePoint Workflow Manager
-    href: general-development/set-up-and-configure-sharepoint-workflow-manager.md
-  - name: SharePoint Application Lifecycle Management
-    href: general-development/sharepoint-server-application-lifecycle-management.md
-  - name: Accessibility
-    href: general-development/accessibility-in-sharepoint.md
-  - name: Detect the installed SKU
-    href: general-development/how-to-detect-the-installed-sku-of-sharepoint.md
-  - name: Protocol handler error in SharePoint 2016
-    href: general-development/protocol-handler-error-due-to-deprecated-interface-in-sharepoint-2016.md
-  - name: Volume Shadow Copy Service (VSS)
-    items:
-    - name: Overview
-      href: general-development/overview-of-sharepoint-and-the-volume-shadow-copy-service.md
-    - name: VSS Writer
-      href: general-development/sharepoint-vss-writer.md
-    - name: VSS requestors
-      href: general-development/vss-requestors-and-sharepoint.md
-    - name: Create a VSS requestor
-      href: general-development/how-to-create-a-vss-requestor-for-use-with-sharepoint.md
-    - name: Back up and restore SharePoint
-      href: general-development/how-to-back-up-and-restore-sharepoint-using-a-vss-requestor.md
-    - name: Back up and restore a search service application
-      href: general-development/how-to-back-up-and-restore-a-search-service-application-in-sharepoint-using.md
+      href: general-development/programming-models-in-sharepoint.md
+    - name: Build farm solutions
+      href: general-development/build-farm-solutions-in-sharepoint.md
+      items:
+      - name: Customize a field type using client-side rendering
+        href: general-development/how-to-customize-a-field-type-using-client-side-rendering.md
+      - name: URLs and tokens
+        href: general-development/urls-and-tokens-in-sharepoint.md
+      - name: Virtual directories in solutions
+        href: general-development/virtual-directories-in-sharepoint-solutions.md
+    - name: Access SharePoint from mobile and native device apps
+      href: general-development/access-sharepoint-from-mobile-and-native-device-apps.md
+    - name: Build Windows Phone apps that access SharePoint
+      href: general-development/build-windows-phone-apps-that-access-sharepoint.md
+      items:
+      - name: Set up an environment for developing mobile apps
+        href: general-development/how-to-set-up-an-environment-for-developing-mobile-apps-for-sharepoint.md
+      - name: Application templates in Visual Studio
+        href: general-development/overview-of-windows-phone-sharepoint-application-templates-in-visual-studio.md
+      - name: List Application template
+        href: general-development/architecture-of-the-windows-phone-sharepoint-list-application-template.md
+      - name: Create a list app
+        href: general-development/how-to-create-a-windows-phone-sharepoint-list-app.md
+      - name: Store and retrieve list items
+        href: general-development/how-to-store-and-retrieve-sharepoint-list-items-on-a-windows-phone.md
+      - name: Implement business logic and data validation
+        href: general-development/how-to-implement-business-logic-and-data-validation-in-a-windows-phone-app-for-s.md
+      - name: Support and convert field types
+        href: general-development/how-to-support-and-convert-sharepoint-field-types-for-windows-phone-apps.md
+      - name: Customize list item queries and filter data
+        href: general-development/how-to-customize-list-item-queries-and-filter-data-for-windows-phone-apps.md
+      - name: Customize the user interface of a list app
+        href: general-development/how-to-customize-the-user-interface-of-a-sharepoint-list-app-for-windows-ph.md
+      - name: Use multiple lists
+        href: general-development/how-to-use-multiple-sharepoint-lists-in-a-windows-phone-app.md
+      - name: Configure and use push notifications
+        href: general-development/how-to-configure-and-use-push-notifications-in-sharepoint-apps-for-windows.md
+      - name: Create a mobile app that contains data from an external data source
+        href: general-development/how-to-create-a-mobile-app-in-sharepoint-that-contains-data-from-an-externa.md
+      - name: Integrate maps with Windows Phone apps and lists
+        href: general-development/how-to-integrate-maps-with-windows-phone-apps-and-sharepoint-lists.md
+      - name: Build search-driven mobile apps with the Navigation and Event Logging REST interfaces
+        href: general-development/how-to-build-search-driven-mobile-apps-with-the-navigation-and-event-logging-res.md
+      - name: SharePoint mobile object model
+        href: general-development/overview-of-the-sharepoint-mobile-object-model.md
+      - name: SharePoint mobile client authentication object model
+        href: general-development/overview-of-the-sharepoint-mobile-client-authentication-object-model.md
+      - name: Export the Name field in a Document Library list to a mobile app
+        href: general-development/how-to-export-the-name-field-in-a-document-library-list-to-a-mobile-app.md
+      - name: Build localized applications based on SharePoint templates
+        href: general-development/build-localized-applications-for-windows-phone-based-on-the-sharepoint-templates.md
+      - name: Language support
+        href: general-development/language-support-for-windows-phone-in-sharepoint.md
+      - name: Build mobile apps for other platforms
+        href: general-development/build-mobile-apps-for-other-platforms-using-sharepoint.md
+    - name: Build reusable components
+      href: general-development/build-reusable-components-for-sharepoint.md
+    - name: Build sites for SharePoint
+      href: general-development/build-sites-for-sharepoint.md
+      items:
+      - name: What's new with site development
+        href: general-development/what-s-new-with-sharepoint-site-development.md
+      - name: Develop the site design
+        href: general-development/develop-the-site-design-in-sharepoint.md
+        items:
+        - name: Design Manager
+          href: general-development/overview-of-design-manager-in-sharepoint.md
+        - name: SharePoint page model
+          href: general-development/overview-of-the-sharepoint-page-model.md
+        - name: Master pages, the Master Page Gallery, and page layouts
+          href: general-development/master-pages-the-master-page-gallery-and-page-layouts-in-sharepoint.md
+          items:
+          - name: Map a network drive to the Master Page Gallery
+            href: general-development/how-to-map-a-network-drive-to-the-sharepoint-master-page-gallery.md
+          - name: Apply a master page to a site
+            href: general-development/how-to-apply-a-master-page-to-a-site-in-sharepoint.md
+          - name: Create a page layout
+            href: general-development/how-to-create-a-page-layout-in-sharepoint.md
+          - name: Customize page layouts for a catalog-based site
+            href: general-development/how-to-customize-page-layouts-for-a-catalog-based-site-in-sharepoint.md
+          - name: Apply styles to page fields
+            href: general-development/how-to-apply-styles-to-page-fields-in-sharepoint.md
+          - name: Resolve errors and warnings when previewing a page
+            href: general-development/how-to-resolve-errors-and-warnings-when-previewing-a-page-in-sharepoint.md
+          - name: Convert an HTML file into a master page
+            href: general-development/how-to-convert-an-html-file-into-a-master-page-in-sharepoint.md
+          - name: Create a minimal master page
+            href: general-development/how-to-create-a-minimal-master-page-in-sharepoint.md
+          - name: Change the preview page in Design Manager
+            href: general-development/how-to-change-the-preview-page-in-sharepoint-design-manager.md
+          - name: SharePoint Online Suite Navigation control
+            href: general-development/sharepoint-online-suite-navigation-control.md
+        - name: Retrieve the URL of a Pages library
+          href: general-development/how-to-retrieve-the-url-of-a-pages-library.md
+        - name: Branding and design capabilities
+          href: general-development/sharepoint-design-manager-branding-and-design-capabilities.md
+          items:
+          - name: Design packages
+            href: general-development/sharepoint-design-manager-design-packages.md
+          - name: Device channels
+            href: general-development/sharepoint-design-manager-device-channels.md
+          - name: Display templates
+            href: general-development/sharepoint-design-manager-display-templates.md
+          - name: Image renditions
+            href: general-development/sharepoint-design-manager-image-renditions.md
+          - name: Snippets
+            href: general-development/sharepoint-design-manager-snippets.md
+            items:
+            - name: Device Channel Panel snippet
+              href: general-development/how-to-add-a-device-channel-panel-snippet-in-sharepoint.md
+            - name: Edit Mode Panel snippet
+              href: general-development/how-to-add-an-edit-mode-panel-snippet-in-sharepoint.md
+            - name: Web part zone snippet
+              href: general-development/how-to-add-a-web-part-zone-snippet-in-sharepoint.md
+            - name: Security Trim snippet
+              href: general-development/how-to-add-a-security-trim-snippet-in-sharepoint.md
+            - name: Branding snippets by using CSS
+              href: general-development/how-to-brand-snippets-by-using-css-in-sharepoint.md
+          - name: Themes
+            href: general-development/themes-overview-for-sharepoint.md
+            items:
+            - name: Create a master page preview file
+              href: general-development/how-to-create-a-master-page-preview-file-in-sharepoint.md
+            - name: Deploy a custom theme
+              href: general-development/how-to-deploy-a-custom-theme-in-sharepoint.md
+            - name: Make custom CSS files themable
+              href: general-development/how-to-make-custom-css-files-themable-in-sharepoint.md
+            - name: Upgrade custom themes and CSS
+              href: general-development/upgrade-custom-themes-and-css-to-sharepoint.md
+            - name: Color palettes and fonts
+              href: general-development/color-palettes-and-fonts-in-sharepoint.md
+      - name: Managed metadata and navigation in SharePoint
+        href: general-development/managed-metadata-and-navigation-in-sharepoint.md
+        items:
+        - name: Managed navigation
+          href: general-development/managed-navigation-in-sharepoint.md
+        - name: Content Search web part
+          href: general-development/content-search-web-part-in-sharepoint.md
+        - name: Use code to pin terms to navigation term sets
+          href: general-development/how-to-use-code-to-pin-terms-to-navigation-term-sets-in-sharepoint.md
+      - name: Publish SharePoint sites
+        href: general-development/publish-sharepoint-sites.md
+        items:
+        - name: Cross-site publishing in SharePoint
+          href: general-development/cross-site-publishing-in-sharepoint.md
+      - name: User segmentation in SharePoint
+        href: general-development/user-segmentation-in-sharepoint.md
+      - name: Minimal Download Strategy overview
+        href: general-development/minimal-download-strategy-overview.md
+      - name: Modify SharePoint components for MDS
+        href: general-development/modify-sharepoint-components-for-mds.md
+      - name: Optimize page performance
+        href: general-development/optimize-page-performance-in-sharepoint.md
+      - name: Optimize site accessibility
+        href: general-development/optimize-sharepoint-site-accessibility.md
   - name: Scenario guidance
     items:
     - name: Modernizing your classic SharePoint sites
@@ -1801,6 +1731,76 @@
       href: https://sharepoint.github.io/office365-cli/?utm_source=msft_docs&utm_medium=page&utm_campaign=Application+Lifecycle+Management+ALM+APIs
     - name: PnP PowerShell reference
       href: https://pnp.github.io/powershell
+  - name: SharePoint Modernization scanner
+    items:
+    - name: Where should I start?
+      href: transform/modernize-scanner.md
+    - name: Understand the legacy scanner reports
+      items:
+      - name: Overview
+        href: transform/modernize-scanner-reports.md
+      - name: Microsoft 365 group connect report
+        href: transform/modernize-scanner-reports-groupconnect.md
+      - name: Modern list and libraries report
+        href: transform/modernize-scanner-reports-lists.md
+      - name: Page modernization report
+        href: transform/modernize-scanner-reports-pages.md
+      - name: Publishing portal modernization report
+        href: transform/modernize-scanner-reports-publishingportals.md
+      - name: Workflow usage report
+        href: transform/modernize-scanner-reports-workflow.md
+      - name: InfoPath usage report
+        href: transform/modernize-scanner-reports-infopath.md
+      - name: Blog usage report
+        href: transform/modernize-scanner-reports-blogs.md
+      - name: SharePoint Designer customized forms report
+        href: transform/modernize-scanner-reports-customizedforms.md
+    - name: Legacy scanner FAQ
+      href: transform/modernize-scanner-faq.yml
+  - name: Upgrade site customizations
+    items:
+    - name: Overview
+      href: general-development/upgrade-site-customizations-for-sharepoint.md
+    - name: Upgrade web templates
+      href: general-development/upgrade-web-templates-for-sharepoint.md
+    - name: Use Feature upgrade to apply new master pages
+      href: general-development/use-feature-upgrade-to-apply-new-sharepoint-master-pages-when-upgrading-fro.md
+  - name: Volume Shadow Copy Service (VSS)
+    items:
+    - name: Overview
+      href: general-development/overview-of-sharepoint-and-the-volume-shadow-copy-service.md
+    - name: VSS Writer
+      href: general-development/sharepoint-vss-writer.md
+    - name: VSS requestors
+      href: general-development/vss-requestors-and-sharepoint.md
+    - name: Create a VSS requestor
+      href: general-development/how-to-create-a-vss-requestor-for-use-with-sharepoint.md
+    - name: Back up and restore SharePoint
+      href: general-development/how-to-back-up-and-restore-sharepoint-using-a-vss-requestor.md
+    - name: Back up and restore a search service application
+      href: general-development/how-to-back-up-and-restore-a-search-service-application-in-sharepoint-using.md
+  - name: Accessibility
+    href: general-development/accessibility-in-sharepoint.md
+  - name: Choose the right API set
+    href: general-development/choose-the-right-api-set-in-sharepoint.md
+  - name: Code samples for SharePoint
+    href: general-development/code-samples-for-sharepoint.md
+  - name: Detect the installed SKU
+    href: general-development/how-to-detect-the-installed-sku-of-sharepoint.md
+  - name: How-tos for SharePoint
+    href: general-development/how-tos-for-sharepoint.md
+  - name: Overview
+    href: general-development/sharepoint-development-overview.md
+  - name: Protocol handler error in SharePoint 2016
+    href: general-development/protocol-handler-error-due-to-deprecated-interface-in-sharepoint-2016.md
+  - name: Set up a development environment for SharePoint
+    href: general-development/set-up-a-general-development-environment-for-sharepoint.md
+  - name: SharePoint Application Lifecycle Management
+    href: general-development/sharepoint-server-application-lifecycle-management.md
+  - name: SharePoint Workflow Manager
+    href: general-development/set-up-and-configure-sharepoint-workflow-manager.md
+  - name: What's new in SharePoint Server 2019
+    href: general-development/sharepoint-2019-development-platform.md
 - name: SharePoint APIs
   items:
   - name: Overview
