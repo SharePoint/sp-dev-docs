@@ -16,7 +16,7 @@ In this tutorial, you extend the Copilot UX component from [Build your first Cop
 ## Prerequisites
 
 - You completed [Build your first Copilot UX component](build-your-first-copilot-app.md), and the `my-copilot-app` solution is deployed to your tenant.
-- The project uses SharePoint Framework **1.24.2**.
+- The project uses SharePoint Framework **1.24+**.
 - You meet the [Copilot licensing and supported-client requirements](../overview-copilot-apps.md#availability).
 
 ## Define the tool parameters
@@ -122,7 +122,7 @@ The component calls the SharePoint REST API with `this.context.spHttpClient`. Th
 1. Install the SharePoint Framework HTTP package. The **No framework** template doesn't include it.
 
     ```console
-    npm install @microsoft/sp-http@1.24.2 --save-exact
+    npm install @microsoft/sp-http@latest --save-exact
     ```
 
 1. Create a file named **SharePointListsService.ts** in **./src/copilotComponents/myCopilotApp** with the following code.

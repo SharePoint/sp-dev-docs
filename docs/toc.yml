@@ -153,6 +153,8 @@
       href: spfx/set-up-your-developer-tenant.md
     - name: Set up development environment
       href: spfx/set-up-your-development-environment.md
+    - name: Get started with the SharePoint Framework CLI (preview)
+      href: spfx/toolchain/get-started-with-spfx-cli.md
     - name: Set up development environment (legacy Gulp toolchain)
       href: spfx/set-up-your-development-environment-gulp-toolchain.md
   - name: Web parts
@@ -253,6 +255,32 @@
         href: spfx/extensions/basics/tenant-wide-deployment-extensions.md
       - name: Pre-allocated placeholders
         href: spfx/extensions/basics/preallocated-space-placeholders.md
+  - name: Copilot UX components
+    items:
+    - name: Overview
+      href: spfx/copilot/overview-copilot-apps.md
+    - name: Getting started
+      items:
+      - name: Build your first Copilot UX component
+        href: spfx/copilot/get-started/build-your-first-copilot-app.md
+      - name: Connect Copilot UX components to SharePoint data
+        href: spfx/copilot/get-started/connect-to-sharepoint-data.md
+    - name: Development and deployment
+      href: spfx/copilot/development-and-deployment.md
+    - name: Manually package a Copilot UX component as a plug-in
+      href: spfx/copilot/package-copilot-ux-component-as-plugin.md
+    - name: Provide context to Copilot
+      href: spfx/copilot/provide-context-to-copilot.md
+    - name: Configure components and agents
+      href: spfx/copilot/component-and-agent-configuration.md
+    - name: Display modes
+      href: spfx/copilot/displayMode.md
+    - name: Theme and design
+      href: spfx/copilot/theme-and-design.md
+    - name: Access data from a Copilot UX component
+      href: spfx/copilot/access-data.md
+    - name: Troubleshoot Copilot UX components
+      href: spfx/copilot/troubleshooting-copilot-ux-components.md
   - name: Adaptive Card Extensions
     items:
     - name: SharePoint dashboard overview
@@ -317,32 +345,12 @@
         href: spfx/viva/get-started/actions/geolocation/GeolocationTutorial.md
       - name: Geolocation settings in Card Designer
         href: spfx/viva/get-started/actions/geolocation/GeolocationPropertyPane.md
-  - name: Copilot UX components
+  - name: Single-page applications (preview)
     items:
     - name: Overview
-      href: spfx/copilot/overview-copilot-apps.md
-    - name: Getting started
-      items:
-      - name: Build your first Copilot UX component
-        href: spfx/copilot/get-started/build-your-first-copilot-app.md
-      - name: Connect Copilot UX components to SharePoint data
-        href: spfx/copilot/get-started/connect-to-sharepoint-data.md
-    - name: Development and deployment
-      href: spfx/copilot/development-and-deployment.md
-    - name: Manually package a Copilot UX component as a plug-in
-      href: spfx/copilot/package-copilot-ux-component-as-plugin.md
-    - name: Provide context to Copilot
-      href: spfx/copilot/provide-context-to-copilot.md
-    - name: Configure components and agents
-      href: spfx/copilot/component-and-agent-configuration.md
-    - name: Display modes
-      href: spfx/copilot/displayMode.md
-    - name: Theme and design
-      href: spfx/copilot/theme-and-design.md
-    - name: Access data from a Copilot UX component
-      href: spfx/copilot/access-data.md
-    - name: Troubleshoot Copilot UX components
-      href: spfx/copilot/troubleshooting-copilot-ux-components.md
+      href: spfx/single-page-applications/overview.md
+    - name: Build and deploy your first single-page application
+      href: spfx/single-page-applications/build-your-first-spa.md
   - name: Library components
     items:
     - name: Overview

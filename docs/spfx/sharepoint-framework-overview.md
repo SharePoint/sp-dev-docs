@@ -1,7 +1,7 @@
 ---
 title: Overview of the SharePoint Framework (SPFx)
 description: Learn how to use the SharePoint Framework (SPFx) to extend SharePoint, Microsoft 365 Copilot, Microsoft Teams, and Outlook.
-ms.date: 12/18/2026
+ms.date: 12/22/2026
 ms.localizationpriority: high
 ---
 
@@ -88,5 +88,7 @@ You can also post issues, questions, or feedback about the docs at the following
 - [Overview of SharePoint client-side web parts](./web-parts/overview-client-side-web-parts.md)
 - [Overview of SharePoint Framework Extensions](./extensions/overview-extensions.md)
 - [Overview of Copilot UX components](./copilot/overview-copilot-apps.md)
+- [Get started with the SharePoint Framework CLI (preview)](toolchain/get-started-with-spfx-cli.md)
+- [Build single-page applications with SharePoint Framework (preview)](single-page-applications/overview.md)
 - [SharePoint development](/sharepoint/dev)
 - [SharePoint glossary](../general-development/sharepoint-glossary.md)

@@ -4,7 +4,7 @@ description: Explore the prerelease open-source spfx-cli and its independently v
 author: andrewconnell
 ms.topic: concept-article
 ms.service: sharepoint
-ms.date: 10/25/2026
+ms.date: 12/22/2026
 ms.localizationpriority: high
 ---
 
@@ -18,6 +18,8 @@ For the SPFx 1.24 baseline, use the supported [Yeoman generator](../yeoman-gener
 
 ## Why a new SPFx CLI?
 
+For installation steps and examples for each component type, see [Get started with the SharePoint Framework CLI](get-started-with-spfx-cli.md).
+
 The legacy Yeoman generator tightly coupled the scaffolding tool to a specific SPFx version — updating templates required publishing a new generator. The new SPFx CLI decouples these concerns:
 
 - **Templates are fetched at runtime** from the [SharePoint/spfx](https://github.com/SharePoint/spfx) GitHub repository, so template fixes and new component types ship without a CLI update.
@@ -27,7 +29,7 @@ The legacy Yeoman generator tightly coupled the scaffolding tool to a specific S
 
 ## Prerequisites
 
-- **Node.js** `>=22.14.0 <23.0.0` or `>=24.12.0 <25.0.0`
+- **Node.js** `>=22.14.0 <23.0.0`, `>=24.12.0 <25.0.0`, or `>=26.0.0 <27.0.0`
 - **npm**, **pnpm**, or **yarn** (optional — the CLI can skip dependency installation)
 - A **SharePoint Online** tenant for deploying and testing solutions
 
