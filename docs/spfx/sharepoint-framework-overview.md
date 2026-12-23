@@ -1,13 +1,13 @@
 ---
 title: Overview of the SharePoint Framework (SPFx)
-description: Learn how to use the SharePoint Framework (SPFx) to extend SharePoint, Microsoft 365 Copilot, Microsoft Teams, and Outlook.
-ms.date: 12/22/2026
+description: Learn how to use the SharePoint Framework (SPFx) to extend SharePoint, Microsoft Copilot, Microsoft Teams, and Outlook.
+ms.date: 12/23/2026
 ms.localizationpriority: high
 ---
 
 # Overview of the SharePoint Framework
 
-The SharePoint Framework (SPFx) is a client-side extensibility model for **Microsoft 365**. Use familiar web technologies and a common set of development tools to build apps and interactive experiences for SharePoint, Microsoft 365 Copilot, Microsoft Teams, and Outlook.
+The SharePoint Framework (SPFx) is a client-side extensibility model for **Microsoft 365**. Use familiar web technologies and a common set of development tools to build apps and interactive experiences for SharePoint, Microsoft Copilot, Microsoft Teams, and Outlook.
 
 ## Why use SPFx?
 
@@ -21,10 +21,10 @@ SPFx lets you focus on your application's features instead of setting up a web s
 
 You can reuse your user interface and business logic across apps. For example, the same expense approval form can appear in a Copilot conversation, on a SharePoint page, or in a Teams tab. Choose the component type and configuration for each app:
 
-- **SharePoint** – Customize pages and lists with [web parts](web-parts/overview-client-side-web-parts.md) and [extensions](extensions/overview-extensions.md), or add Adaptive Card Extensions to the [SharePoint dashboard](viva/overview-viva-connections.md).
-- **Microsoft 365 Copilot** – Give a declarative agent an interactive interface with [Copilot UX components](copilot/overview-copilot-apps.md) so users can complete tasks directly in a conversation.
+- **Microsoft Copilot** – Give a declarative agent an interactive interface with [Copilot UX components](copilot/overview-copilot-apps.md) so users can complete tasks directly in a conversation.
 - **Microsoft Teams** – Build [tabs and personal apps](build-for-teams-overview.md) with SPFx web parts.
 - **Outlook** – [Make a compatible Teams app available in Outlook](office/overview.md) so users can work with it alongside their email.
+- **SharePoint** – Customize pages and lists with [web parts](web-parts/overview-client-side-web-parts.md) and [extensions](extensions/overview-extensions.md), add Adaptive Card Extensions to the [SharePoint dashboard](viva/overview-viva-connections.md), or build a [single-page application (preview)](single-page-applications/overview.md) with its own layout and navigation.
 
 Start with the [SharePoint Framework development environment and generator](set-up-your-development-environment.md). Tooling extensions, such as the [SharePoint Framework Toolkit](https://pnp.github.io/vscode-viva/), can assist with supported scenarios; check their SPFx and component-type requirements.
 
@@ -32,15 +32,24 @@ The following [reference solution](https://github.com/pnp/spfx-reference-scenari
 
 ![Use SharePoint Framework solutions across multiple Microsoft 365 apps.](../images/overview/spfx-across-apps.png)
 
-Use SPFx to [extend the SharePoint dashboard](./viva/overview-viva-connections.md) with Adaptive Card Extensions. Users can access the dashboard in the [SharePoint app in Teams](/sharepoint/homesites/sharepoint-app-in-teams-overview) and through the Dashboard web part on a SharePoint home site.
+Use SPFx to extend Microsoft Copilot by building [Copilot UX components](./copilot/overview-copilot-apps.md), generally available with SPFx 1.24 on October 28, 2026. A solution packages interactive UI components that render inside a Copilot conversation together with a declarative agent definition, and deploys through the SharePoint app catalog. See the [licensing and supported-client requirements](./copilot/overview-copilot-apps.md#availability), including the Copilot add-on license and the phased mobile rollout.
 
-![Example of SharePoint Framework customizations for the SharePoint dashboard.](../images/overview/viva-spfx-extensibility.png)
-
-Use SPFx to extend Microsoft 365 Copilot by building [Copilot UX components](./copilot/overview-copilot-apps.md), generally available with SPFx 1.24 on October 28, 2026. A solution packages interactive UI components that render inside a Copilot conversation together with a declarative agent definition, and deploys through the SharePoint app catalog. See the [licensing and supported-client requirements](./copilot/overview-copilot-apps.md#availability), including the Copilot add-on license and the phased mobile rollout.
+![Examples of Copilot uX components.](../images/overview/copilot-ux-components-docs.png)
 
 Follow [Develop and deploy Copilot UX components](copilot/development-and-deployment.md) for initial agent sync and later runtime-discovered updates. Explore [SPFx web part samples](https://pnp.github.io/sp-dev-fx-webparts/) and [Copilot UX component samples](https://aka.ms/spfx/copilot/samples) for host-specific examples.
 
 Copilot UX components are supported in the SharePoint Store starting with SPFx 1.24 GA. See [Publish SharePoint Framework applications to the marketplace](publish-to-marketplace-overview.md) for submission, licensing, and supported-client guidance.
+
+Use SPFx to [extend the SharePoint dashboard](./viva/overview-viva-connections.md) with Adaptive Card Extensions. Users can access the dashboard in the [SharePoint app in Teams](/sharepoint/homesites/sharepoint-app-in-teams-overview) and through the Dashboard web part on a SharePoint home site.
+
+![Example of SharePoint Framework customizations for the SharePoint dashboard.](../images/overview/viva-spfx-extensibility.png)
+
+Build an [SPFx single-page application (SPA)](single-page-applications/overview.md) when you want to control the entire layout and navigation instead of adding a web part to a page. For example, employees can submit expenses, review receipts, and track approvals without reloading the app. SharePoint Online hosts the packaged UI in your Microsoft 365 tenant and uses each employee's existing sign-in and permissions.
+
+![Example of SPFx powered SPA solutions.](../images/overview/spfx-spas-docs.png)
+
+> [!IMPORTANT]
+> SPAs won't run until the server-side rollout planned for early 2027 is complete and the feature is enabled in your tenant. Installing SPFx 1.25 preview packages alone doesn't enable SPAs.
 
 In addition to Microsoft 365, the SPFx is supported and can be used to customize SharePoint on-premises deployments going back to SharePoint Server 2016.
 
@@ -60,8 +69,9 @@ The following are some of the key features included as part of the SPFx:
 - End users can use SPFx client-side solutions that are approved by the tenant administrators (or their delegates) on all sites, including self-service team, group, or personal sites.
 - SPFx web parts can be added to both classic and modern pages.
 - SPFx web parts can run as Teams tabs and personal apps. Compatible Teams apps can also run in Outlook.
+- SPFx Copilot UX components let users complete tasks in a Microsoft Copilot conversation.
 - SPFx Adaptive Card Extensions (ACEs) add custom cards to the SharePoint dashboard.
-- SPFx Copilot UX components can be used to extend Microsoft 365 Copilot.
+- SPFx single-page applications (preview) let you control the entire app layout and switch views without reloading the page.
 
 SPFx provides clients for authenticated requests: use `SPHttpClient` for SharePoint REST APIs, `MSGraphClientV3` for Microsoft Graph, and `AadHttpClient` for other APIs secured with Microsoft Entra ID.
 
@@ -77,11 +87,11 @@ If you're moving from C# to client-side development, TypeScript lets you use fam
 
 The SharePoint Framework components are licensed under this [Microsoft EULA](https://aka.ms/spfx/license).
 
-## Questions?
+## Questions, issues, and community
 
-If you have any questions, post them on [SharePoint StackExchange](https://sharepoint.stackexchange.com/). Tag your questions and comments with [#spfx](https://sharepoint.stackexchange.com/tags/spfx/), [#spfx-webparts](https://sharepoint.stackexchange.com/tags/spfx-webparts/), and [#spfx-tooling](https://sharepoint.stackexchange.com/tags/spfx-tooling/).
+To ask a question, report an SPFx issue, or share feedback about the documentation, search the [SharePoint/sp-dev-docs issues list on GitHub](https://github.com/SharePoint/sp-dev-docs/issues). If you don't find an existing discussion, open a new issue.
 
-You can also post issues, questions, or feedback about the docs at the following GitHub issue list [sharepoint/sp-dev-docs/issues](https://github.com/SharePoint/sp-dev-docs/issues).
+Join the [Microsoft 365 & Power Platform community](https://aka.ms/community/home) to attend community calls, share what you're building, and contribute to open-source projects.
 
 ## See also
 
