@@ -1,7 +1,7 @@
 ---
 title: SharePoint Framework v1.17.0 release notes
 description: Release notes for the SharePoint Framework v1.17.0 release
-ms.date: 05/09/2023
+ms.date: 12/25/2026
 ms.localizationpriority: high
 ---
 # SharePoint Framework v1.17.0 release notes
@@ -51,15 +51,15 @@ In the project's **package.json** file, identify all SPFx v1.16.1 packages. For 
 
 ## New features and capabilities
 
-- Updates and improvements on building Microsoft 365 wide experiences with **Microsoft Teams apps build with SharePoint Framework** – This model enables you to build auto-hosted apps in Microsoft 365, which are extended across Microsoft Teams, Outlook and Office 365 app (office.com). Any Microsoft Teams app build with SharePoint Framework is automatically now compliant with the requirements to get the app exposed across Microsoft 365.
-- Updates and improvements on the **Microsoft Viva extensibility build with SharePoint Framework**.
+- Updates and improvements on building Microsoft 365 wide experiences with **Microsoft Teams apps built with SharePoint Framework** – This model enables you to build auto-hosted apps in Microsoft 365, which are extended across Microsoft Teams, Outlook and Office 365 app (office.com). Any Microsoft Teams app built with SharePoint Framework is automatically now compliant with the requirements to get the app exposed across Microsoft 365.
+- Updates and improvements on the **Microsoft Viva extensibility built with SharePoint Framework**.
 - General availability of the **top actions for custom web parts in SharePoint**.
 - **Authentication improvements** with popup flow support for API authentication.
 - **Accessibility improvements** for the web part areas.
 - **Development time improvements** with central configuration of developer tenant details.
 - **Microsoft Teams JS SDK** version update to version **2.9.1** to support new APIs, such as Live Share SDK.
 - *“Sync to Teams”* functionality in SharePoint app catalog update to use **Teams Manifest v1.16** for the automatically created Microsoft Teams solution package – making all SPFx components exposed across the Microsoft 365 also with automatically generated packaging
-- Viva Connections **Adaptive Cards Extensions** update to support **Adaptive Cards schema v1.5.** - enabling tables and other new features for ACEs
+- Viva Connections **Adaptive Cards Extensions** update to support **Adaptive Cards schema v1.5** - enabling tables and other new features for ACEs
 
 ### Microsoft Teams JS SDK v2.9.1 support
 

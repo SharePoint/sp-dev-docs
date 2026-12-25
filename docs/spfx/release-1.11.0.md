@@ -1,7 +1,7 @@
 ---
 title: SharePoint Framework v1.11 release notes
 description: Release notes for the SharePoint Framework v1.11 release
-ms.date: 09/08/2021
+ms.date: 12/25/2026
 ms.localizationpriority: high
 ---
 # SharePoint Framework v1.11 release notes
@@ -61,7 +61,7 @@ In the project's **package.json** file, identify all SPFx v1.10 packages. For ea
   - [Docs: Set the single part app page preview image](web-parts/basics/configure-web-part-icon.md#set-the-single-part-app-page-preview-image)
 
 > [!NOTE]
-> Office add-ins build with SharePoint Framework is still in preview.
+> Office add-ins built with SharePoint Framework are still in preview.
 
 ## Changes and deprecations in this release
 
