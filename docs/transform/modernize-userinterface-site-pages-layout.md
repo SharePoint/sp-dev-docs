@@ -60,7 +60,7 @@ public class MyLayout : ILayoutTransformator
 
   public void Transform(PageLayout layout)
   {
-    // custom layout transformation...add sections to the target page based upon the recieved page layout
+    // custom layout transformation...add sections to the target page based upon the received page layout
     switch (layout)
     {
         case PageLayout.Wiki_OneColumn:

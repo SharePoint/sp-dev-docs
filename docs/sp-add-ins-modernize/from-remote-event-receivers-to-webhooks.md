@@ -422,7 +422,7 @@ In the above sample implementation, the code simply deserializes the array of ev
 
 #### Accessing the actual changes in SharePoint Online
 
-In order to process the event and get information about the target items/documents, you need to rely on the `GetChanges` functionality offered by SharePoint Online. In fact, the `GetChanges` method allows you to get all the changes that occured on a specific target resource, since the last request you made to the `GetChanges` method itself. 
+In order to process the event and get information about the target items/documents, you need to rely on the `GetChanges` functionality offered by SharePoint Online. In fact, the `GetChanges` method allows you to get all the changes that occurred on a specific target resource, since the last request you made to the `GetChanges` method itself.
 
 In order to being able to understand when you made the last request, the `GetChanges` method gives you back the changes and a *ChangeToken*, which you will have to provide within the next `GetChanges` method invocation.
 
