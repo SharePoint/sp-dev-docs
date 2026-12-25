@@ -1,7 +1,7 @@
 ---
 title: Deploy your client-side web part to a SharePoint page (Hello World part 3)
 description: Deploy your client-side web part to SharePoint and see it working on a modern SharePoint page.
-ms.date: 12/24/2025
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ms.custom: scenarios:getting-started
 ---
@@ -96,7 +96,7 @@ The package uses SharePoint Feature to package your web part. By default, the He
 
 You can view the raw package contents in the **./sharepoint/solution/debug** folder.
 
-The contents are then packaged into an **.sppkg** file. The package format is similar to a SharePoint add-ins package and uses Microsoft Open Packaging Conventions to package your solution.
+The build creates a SharePoint solution package (`.sppkg`) using Microsoft Open Packaging Conventions.
 
 With `includeClientSideAssets` set to `true`, the production JavaScript, CSS, and other assets are included in the package. This tutorial tests those deployed assets without depending on a local development server.
 

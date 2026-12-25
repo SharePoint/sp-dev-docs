@@ -1,7 +1,7 @@
 ---
 title: Develop and deploy Copilot UX components
 description: Understand local testing, initial agent deployment, runtime tool discovery, baseline agent updates, and deployment limitations for Copilot UX components.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -19,7 +19,7 @@ Development and testing, including Copilot Workbench, require the Microsoft 365 
 
 Workbench testing doesn't validate agent intent matching, runtime tool discovery, tenant permissions, or deployment to a user's Copilot session. Test those with a deployed agent in a development tenant.
 
-The SharePoint Online workbench used for web parts is a different experience and is deprecated. Debug web parts on actual SharePoint pages with the [developer toolbar](../debug-toolbar.md); don't apply that retirement to Copilot Workbench.
+The SharePoint Online workbench for web parts has retired. Debug web parts on actual SharePoint pages with the [developer toolbar](../debug-toolbar.md); don't apply that retirement to Copilot Workbench.
 
 ## Deploy the baseline agent once
 

@@ -1,7 +1,7 @@
 ---
 title: Set up your SharePoint Framework Gulp-Based development environment
 description: Learn how set up your development environment for the SharePoint Framework legacy gulp-based toolchain.
-ms.date: 08/18/2016
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ms.custom: scenarios:getting-started
 ---
@@ -15,7 +15,7 @@ ms.custom: scenarios:getting-started
 [!INCLUDE [spfx-gulp-toolchain-legacy](../../includes/snippets/spfx-gulp-toolchain-legacy.md)]
 
 > [!IMPORTANT]
-> For SharePoint Online, workbench URLs later in this version-scoped article are historical. Debug web parts on actual SharePoint pages with the [developer toolbar](debug-toolbar.md) instead. The Online workbench is deprecated and scheduled for retirement on December 1, 2026. This doesn't change SharePoint Server's version-specific development requirements or the fully supported Copilot Workbench.
+> For SharePoint Online, debug web parts on actual SharePoint pages with the [developer toolbar](debug-toolbar.md). The SharePoint Online workbench retired on December 1, 2026. This doesn't affect SharePoint Server's version-specific development requirements or the Copilot Workbench.
 
 You can use any text editor to build SharePoint Framework (SPFx) solutions. You can use a macOS, Windows, or Linux environment as well.
 
@@ -140,14 +140,14 @@ gulp trust-dev-cert
 
 ## Set the SPFX_SERVE_TENANT_DOMAIN environment variable (optional)
 
-Starting with [SPFx v1.17](release-1.17.1.md), Microsoft replaced the hosted workbench URL launched when you execute gulp serve with a dynamic value. This is defined in the project's **./config/serve.json** file in the `initialPage` property:
+Starting with SPFx 1.17, you can use `{tenantDomain}` in **config/serve.json**. For SharePoint Online, set `initialPage` to an existing development page. Replace the example path with your page's path:
 
 ```json
 {
   "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
   "port": 4321,
   "https": true,
-  "initialPage": "https://{tenantDomain}/_layouts/workbench.aspx"
+  "initialPage": "https://{tenantDomain}/sites/dev/SitePages/Test.aspx"
 }
 ```
 
@@ -155,7 +155,7 @@ The SPFx build toolchain will replace this value on the fly with a value defined
 
 Developers can use the `SPFX_SERVE_TENANT_DOMAIN` OS environment variable to specify the tenant domain (or site URL) for serve configurations across different SPFx solutions. If a URL in the serve configuration (for example, `pageUrl` for Field Customizer) contains the `{tenantDomain}` placeholder, it will be automatically replaced with the variable's value.
 
-For more information on how to set the environment variable on your developer environment, including Windows or macOS, see [Setting the SharePoint Framework Hosted Workbench Test Site](https://www.andrewconnell.com/articles/sharepoint-framework-set-spfx-hosted-workbench-test-site/).
+For more information, see [Debug SharePoint Framework solutions on modern SharePoint pages](debug-modern-pages.md).
 
 ## Optional tools
 

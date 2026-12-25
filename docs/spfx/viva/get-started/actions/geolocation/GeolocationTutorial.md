@@ -1,10 +1,13 @@
 ---
-title: Create an Adaptive Card Extension with geolocation action
-description: Step by step guide on creating Adaptive Card Extension for Geolocation action.
-ms.date: 02/16/2026
+title: Geolocation actions in existing Adaptive Card Extensions (retired)
+description: Identify retired geolocation actions in existing SharePoint Framework Adaptive Card Extensions.
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
-# Create an Adaptive Card Extension with geolocation action
+# Geolocation actions in existing Adaptive Card Extensions (retired)
+
+> [!WARNING]
+> Geolocation actions in Adaptive Card Extensions [retired in SharePoint Online on December 1, 2026](../../../../release-1.23.0.md#deprecations). These examples are for identifying existing uses only. For new development, see [Build your first SharePoint Adaptive Card Extension](../../build-first-sharepoint-adaptive-card-extension.md).
 
 > [!NOTE]
 > This tutorial assumes that you have installed SharePoint Framework (SPFx) v1.18 or later.
@@ -264,4 +267,4 @@ This is it! Congratulations on successfully creating your Adaptive Card Extensio
 
 ## See Also
 
-- [Microsoft Learning: Create Adaptive Card Extensions (ACE) for Microsoft Viva Connections](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)
+- [Microsoft Learn: Create Adaptive Card Extensions for the SharePoint dashboard](/training/modules/sharepoint-spfx-adaptive-card-extension-card-types)

@@ -13,7 +13,7 @@ Use the SharePoint Framework Debug Toolbar, also called the developer toolbar, t
 
 [!INCLUDE [spfx-online-workbench-deprecation](../../includes/snippets/spfx-online-workbench-deprecation.md)]
 
-For Adaptive Card Extensions, follow the [Viva Connections development guidance](viva/overview-viva-connections.md) for the appropriate host. An ordinary web-part page doesn't replace every host-specific test surface.
+For Adaptive Card Extensions, follow the [SharePoint dashboard development guidance](viva/overview-viva-connections.md) for the appropriate host. An ordinary web-part page doesn't replace every host-specific test surface.
 
 To test SPFx solutions on a SharePoint site page, developers can add parameters to the URL (aka: querystring) to instruct SharePoint Online and the SharePoint Framework to load a manifest and component from the user's local machine. This uses the same process that the workbench uses. To learn more about debugging SPFx solutions in site pages, see [Debug SharePoint Framework solutions on modern SharePoint pages](debug-modern-pages.md).
 

@@ -1,20 +1,20 @@
 ---
-title: Viva Connections Adaptive Card Extension Quick View samples
-description: Provides Viva Connections Adaptive Card extension Quick View samples and outlines various GitHub samples for Quick View templates.
-ms.date: 06/13/2022
+title: Quick View samples for Adaptive Card Extensions
+description: Explore Quick View templates for Adaptive Card Extensions on the SharePoint dashboard and reuse the samples from GitHub.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
 
-# Viva Connections Adaptive Card Extension Quick View samples
+# Quick View samples for Adaptive Card Extensions
 
-You can find 12 different Quick View samples for the Viva Connections Adaptive Card extensions provided by Microsoft. These samples can be used for inspiration on how the Quick Views could look like. Samples can be reused and copied to your own solutions.
+Use these 12 Quick View samples to design Adaptive Card Extensions for the SharePoint dashboard. You can copy the templates into your own solutions.
 
 > [!TIP]
 > Sample adaptive card designs for the Quick Views are available from [GitHub](https://github.com/pnp/AdaptiveCards-Templates)
 
 ## News and article listing
 
-Design for presenting news and company updates with numerous referenced articles or posts. This design is for showcasing Quick View design option with the Viva Connections dashboard.
+This Quick View presents news and company updates with links to related articles or posts.
 
 * Sample at [GitHub](https://github.com/pnp/AdaptiveCards-Templates/tree/main/samples/benefits)
 

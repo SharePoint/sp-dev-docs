@@ -1,12 +1,12 @@
 ---
-title: Known issues for Adaptive Cards in Viva Connections Mobile
-description: Known issues for Adaptive Cards in Viva Connections Mobile.
-ms.date: 10/29/2021
+title: Known issues for Adaptive Cards in the SharePoint app in Teams on mobile
+description: Review known issues with rendering Adaptive Cards in the SharePoint app in Teams on mobile devices.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
-# Known issues for Adaptive Cards in Viva Connections Mobile
+# Known issues for Adaptive Cards in the SharePoint app in Teams on mobile
 
-There are some known issues around the Adaptive Cards rendering on the Viva Connections Mobile experiences. These known issues are being actively worked on.
+The following issues affect how Adaptive Cards appear in the SharePoint app in Teams on mobile devices.
 
 1. When Image with Size value `small`, `medium` or `large` is used, it would render as square Image on mobile. A square image is recommended to be used so it maintains the aspect ratio on mobile, or other Size value “auto” might work.
 1. When Image with Style value `person` is used, it's recommended that image is a square so it maintains the aspect ratio on mobile.

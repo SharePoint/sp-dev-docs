@@ -1,7 +1,7 @@
 ---
 title: Publish SharePoint Framework applications to the marketplace
 description: Considerations for publishing SharePoint Framework applications to the marketplace.
-ms.date: 10/28/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -28,7 +28,7 @@ Publish SharePoint Framework solutions through [Microsoft AppSource](https://app
 
 State the required Microsoft 365 Copilot add-on USL (user-specific license) on top of E3, E5, or E7 in your listing and setup instructions. The same license is required for development and testing. The component capability isn't consumption-based; APIs/services called by your implementation can have separate charges. Describe those dependencies separately.
 
-Test in the supported Copilot and Copilot-in-Teams browser/desktop clients. iOS and Android, including Teams mobile, aren't supported at GA. Document tenant deployment, initial agent sync, permissions, and any additional configuration needed by reviewers and customers.
+Test in the supported Copilot and Copilot-in-Teams browser/desktop clients. Check mobile availability in your tenant during the phased rollout. Document tenant deployment, initial agent sync, permissions, and any additional configuration needed by reviewers and customers.
 
 > [!IMPORTANT]
 > At GA, automatic Sync to Teams has a mismatch for solutions combining Copilot UX components and SPFx Teams functionality. A manually created Teams package is the deployment workaround. This doesn't override the Store's rules for embedded custom Teams packages; confirm the submission path with the review team for that combination.

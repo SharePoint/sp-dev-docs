@@ -1,7 +1,7 @@
 ---
 title: SharePoint Framework roadmap
 description: Released SharePoint Framework capabilities and planned investments across SharePoint and Microsoft 365.
-ms.date: 11/24/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ai-usage: ai-assisted
 ---
@@ -13,8 +13,6 @@ SharePoint Framework (SPFx) supports client-side extensibility across SharePoint
 For monthly roadmap updates from the Microsoft engineering team, visit the [Microsoft 365 Developer Blog](https://devblogs.microsoft.com/microsoft365dev/).
 
 This page incorporates the [November 2026 roadmap update](https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-now-available-in-cowork-with-plugins-spfx-roadmap-update-for-november-2026/), published on November 24, 2026. It includes the SPFx 1.24.2 maintenance release, available Copilot Cowork support through plugins, the mobile rollout, and updated plans for SPFx 1.25 and 1.26.
-
-[!INCLUDE [sp-add-in-deprecation](../../includes/snippets/sp-add-in-spfx.md)]
 
 ## Released: SPFx 1.24.2 - November 20, 2026
 
@@ -98,7 +96,7 @@ Older release notes remain available in the table of contents.
 
 ## Feedback and community
 
-Use the feedback tools in the [SPFx developer toolbar](debug-toolbar.md), the [SPFx issue list](https://aka.ms/spfx/issues), and the [Microsoft 365 & Power Platform community calls](https://aka.ms/community/calls) to share requirements and report issues. SharePoint Online workbench debugging is deprecated; debug web parts on SharePoint pages with the developer toolbar. **Copilot Workbench remains fully supported** for Copilot UX components.
+Use the feedback tools in the [SPFx developer toolbar](debug-toolbar.md), the [SPFx issue list](https://aka.ms/spfx/issues), and the [Microsoft 365 & Power Platform community calls](https://aka.ms/community/calls) to share requirements and report issues. The SharePoint Online workbench has retired; debug web parts on SharePoint pages with the developer toolbar. **Copilot Workbench remains fully supported** for Copilot UX components.
 
 The [SPFx developer survey](https://aka.ms/spfx/feedback) is open until **December 2, 2026**. Share how SPFx is working for you and what you need next to help shape future investments.
 

@@ -71,6 +71,51 @@
       "redirect_document_id": false
     },
     {
+      "source_path": "docs/spfx/viva/bot-powered/AuthN-and-AuthZ-in-Bot-Powered-ACEs-Entra.md",
+      "redirect_url": "/sharepoint/dev/spfx/use-aadhttpclient",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/AuthN-and-AuthZ-in-Bot-Powered-ACEs-Magic-Code.md",
+      "redirect_url": "/sharepoint/dev/spfx/use-aadhttpclient",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/AuthN-and-AuthZ-in-Bot-Powered-ACEs.md",
+      "redirect_url": "/sharepoint/dev/spfx/use-aadhttpclient",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/Building-Your-First-Bot-Powered-ACE-TTK-TS.md",
+      "redirect_url": "/sharepoint/dev/spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/Building-Your-First-Bot-Powered-ACE.md",
+      "redirect_url": "/sharepoint/dev/spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/Extending-existing-Teams-Bot.md",
+      "redirect_url": "/sharepoint/dev/spfx/viva/get-started/adaptive-card-extensions-and-teams",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/Overview-Bot-Powered-ACEs.md",
+      "redirect_url": "/sharepoint/dev/spfx/viva/overview-viva-connections",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/Understanding-Bot-Powered-ACEs.md",
+      "redirect_url": "/sharepoint/dev/spfx/viva/overview-viva-connections",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/spfx/viva/bot-powered/publish-to-marketplace-overview.md",
+      "redirect_url": "/sharepoint/dev/spfx/publish-to-marketplace-overview",
+      "redirect_document_id": false
+    },
+    {
       "source_path": "docs/spfx/web-parts/guidance/creating-team-manifest-manually-for-webpart.md",
       "redirect_url": "/sharepoint/dev/spfx/deployment-spfx-teams-solutions",
       "redirect_document_id": false

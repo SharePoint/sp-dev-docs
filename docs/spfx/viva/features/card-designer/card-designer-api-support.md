@@ -1,15 +1,15 @@
 ---
-title: Overview of Viva Connections Card Designer advance API features
-description: Viva Connections Card Designer advance API feature enables Viva Connection dashboard editors to create API powered experiences without code.
-ms.date: 12/13/2023
+title: Advanced API features in Card Designer for the SharePoint dashboard
+description: Learn how to use Card Designer to display data from an API in a Quick View on the SharePoint dashboard without writing code.
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
-# Overview of Viva Connections Card Designer advance API features
+# Advanced API features in Card Designer for the SharePoint dashboard
 
-Advance API features for the Viva Connections Card Designer enable the dashboard editors to create API powered Quick View experiences without actual code. This new option is supported with all the different form factors or Viva Connections dashboard - mobile, tablet and desktop.
+In the SharePoint app in Teams, dashboard editors can use Card Designer to display data from an API in a Quick View without writing code. Users can open the Quick View on desktop, tablet, and mobile.
 
 > [!IMPORTANT]
-> The screenshots below show the original Card Designer API experience introduced in 2023. For current dashboard-authoring guidance, see [Design your own card with a Quick View](/viva/connections/create-dashboard#design-your-own-card-with-a-quick-view). Check your tenant's configuration rather than relying on the original rollout schedule.
+> The screenshots below show the original Card Designer API experience introduced in 2023. For current dashboard-authoring guidance, see [Design your own dashboard card with Card Designer](/sharepoint/homesites/use-card-designer). Check your tenant's configuration rather than relying on the original rollout schedule.
 
 ## Enabling feature in the tenant
 
@@ -53,8 +53,8 @@ Combining that API call with a custom adaptive card presentation, you could, for
 
 ## References
 
-- [YouTube - Introduction to new advance API features in Viva Connections Card Designer](https://www.youtube.com/watch?v=NjZj1F6D6jw)
-- [Viva Connections Card designer](/viva/connections/create-dashboard#design-your-own-card-with-a-quick-view)
+- [Video: Introduction to advanced API features in Card Designer](https://www.youtube.com/watch?v=NjZj1F6D6jw)
+- [Design your own dashboard card with Card Designer](/sharepoint/homesites/use-card-designer)
 - [Microsoft Graph Explorer](https://developer.microsoft.com/graph/graph-explorer)
 - [Adaptive Card Designer](https://www.adaptivecards.io/designer/)
 - [SharePoint Online Management Shell](/powershell/sharepoint/sharepoint-online/connect-sharepoint-online)

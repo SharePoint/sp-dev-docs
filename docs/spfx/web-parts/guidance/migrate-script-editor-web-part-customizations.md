@@ -1,7 +1,7 @@
 ---
 title: Migrate existing Script Editor web part customizations to the SharePoint Framework
 description: The benefits of migrating existing client-side customizations to the SharePoint Framework and things to consider when planning the migration.
-ms.date: 06/27/2020
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -53,7 +53,7 @@ While built on a new development model using a new toolchain, SharePoint Framewo
 
 Similar to customizations embedded in Script Editor web parts, SharePoint Framework solutions are part of the page. This gives these solutions access to the page's DOM and allows them to communicate with other components on the same page. Also, it allows developers to more easily make their solutions responsive to adapt to the different form factors on which a SharePoint page could be displayed, including the SharePoint mobile app.
 
-Unlike SharePoint Add-ins, SharePoint Framework client-side web parts aren't isolated in an iframe. As a consequence, whatever resources the particular client-side web part has access to, other elements on the page can access as well. This is important to keep in mind when building solutions that rely on OAuth implicit flow with bearer access tokens or use cookies or browser storage for storing sensitive information. Because client-side web parts run as a part of the page, other elements on that page can access all these resources as well.
+Standard SPFx web parts share a page with other scripts. Don't store credentials or access tokens in browser storage. Use [SPFx authentication clients](../../use-aadhttpclient.md) for supported API calls.
 
 ### Use any library to build your web part
 
@@ -61,19 +61,15 @@ When building customizations using the Script Editor web part, you might have us
 
 ### Run as the current user
 
-In customizations built using the Script Editor web part, whenever you needed to communicate with SharePoint, all you had to do was to call its API. The client-side solution was running in the browser in the context of the current user, and by automatically sending the authentication cookie along with the request, your solution could directly connect to SharePoint. No additional authentication, such as when using SharePoint Add-ins, was necessary to communicate with SharePoint. The same mechanism applies to customizations built on the SharePoint Framework that also run under the context of the currently authenticated user and also don't require any additional authentication steps to communicate with SharePoint.
+Use [SPHttpClient](../../connect-to-sharepoint.md) to call SharePoint REST APIs as the signed-in user. The user's SharePoint permissions still apply.
 
 ### Use only client-side code
 
-Both SharePoint Framework and Script Editor web part solutions run in the browser and can contain only client-side JavaScript code. Client-side solutions have a number of limitations, such as not elevating permissions in SharePoint or reach out to external APIs that don't support cross-origin communication (CORS) or authentication using OAuth implicit flow. In such cases, the client-side solution could leverage a remote server-side API to do the necessary operation and return the results to the client.
+Web parts run in the browser. Use a secured backend for operations that require secrets, elevated privileges, or APIs that don't support browser requests.
 
 ### Host solution in SharePoint
 
-One of the benefits of building SharePoint customizations using Script Editor web parts was the fact that their code could be hosted in a regular SharePoint document library. Compared to SharePoint Add-ins, it required less infrastructure and simplified hosting the solution. Additionally, organizations could use SharePoint permissions to control access to the solution files.
-
-While hosting SharePoint Framework solutions on a CDN offers a number of advantages, it isn't required, and you could choose to host their code in a regular SharePoint document library. SharePoint Framework packages (**\*.sppkg** files) deployed to the app catalog specify the URL at which SharePoint Framework can find the solution's code. There are no restrictions with regards to what that URL must be, as long as the user browsing the page with the web part on it can download the script from the specified location.
-
-[Office 365 offers the public CDN capability](https://developer.microsoft.com/office/blogs/office-365-public-cdn-developer-preview-release) that allows you to publish files from a specific SharePoint document library to a CDN. Office 365 public CDN strikes a nice balance between the benefits of using a CDN and the simplicity of hosting code files in a SharePoint document library. If your organization doesn't mind their code files being publicly available, using the Office 365 public CDN is an option worth considering.
+Include client-side assets in the solution package so SharePoint Online hosts them automatically. If you use an external CDN, review [hosting and data access](../../enterprise-guidance.md#review-code-hosting-and-data-access) and [Content Security Policy](../../content-securty-policy-trusted-script-sources.md).
 
 ## Differences between SharePoint Framework solutions and Script Editor web part customizations
 
@@ -81,9 +77,7 @@ SharePoint customizations built using the SharePoint Framework and Script Editor
 
 ### Run in no-script sites
 
-When building client-side customizations using the Script Editor web part, you had to take into account whether the site where the customization would be used was a no-script site or not. If the site was a no-script site, you either had to request the admin to disable the no-script setting or build your solution differently, for example, by using the add-in model.
-
-Because SharePoint Framework solutions are deployed through the app catalog with a prior approval, they aren't subject to the no-script restrictions and work on all sites.
+On sites that block custom scripts, replace embedded JavaScript with an approved SPFx web part that doesn't require custom script. See [Allow or prevent custom scripts in SharePoint sites](/sharepoint/allow-or-prevent-custom-script).
 
 ### Deployed and updated through IT
 

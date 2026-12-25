@@ -1,7 +1,7 @@
 ---
 title: "SharePoint Framework Legacy Toolchain: Gulp-Based"
 description: The toolchain is the set of build tools, framework packages, and other items that manage building and deploying your SharePoint Framework client-side projects. This article covers the legacy gulp-based toolchain.
-ms.date: 10/25/2026
+ms.date: 12/18/2026
 ms.localizationpriority: high
 ---
 
@@ -175,7 +175,7 @@ gulp serve
 > [!NOTE]
 > You cannot execute multiple tasks at the same time.
 
-The **serve** task builds the project, serves local assets, and opens its configured start page. Older configurations can point to a retired local workbench or the deprecated Online workbench. For SharePoint Online web parts, configure an actual SharePoint page and use the [Debug Toolbar](../debug-toolbar.md) as described in [Debug on modern SharePoint pages](../debug-modern-pages.md).
+The **serve** task builds the project, serves local assets, and opens its configured start page. Older configurations can point to a retired local workbench or the retired Online workbench. For SharePoint Online web parts, configure an actual SharePoint page and use the [Debug Toolbar](../debug-toolbar.md) as described in [Debug on modern SharePoint pages](../debug-modern-pages.md).
 
 ![gulp serve task](../../images/toolchain-gulp-serve-task.png)
 
