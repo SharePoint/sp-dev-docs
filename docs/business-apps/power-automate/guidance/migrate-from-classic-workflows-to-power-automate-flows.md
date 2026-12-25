@@ -24,7 +24,7 @@ This article specifically provides guidance about how to plan for transitioning 
 
 Classic workflows in SharePoint constitutes two workflow systems namely
 
-- SharePoint 2010 workflow ([deprecated in November 2020](https://support.microsoft.com/en-us/office/sharepoint-2010-workflow-retirement-1ca3fff8-9985-410a-85aa-8120f626965f))
+- SharePoint 2010 workflow ([retired in November 2020](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/workflows-in-sharepoint))
 - SharePoint 2013 workflow
 
 While both workflow systems allow users to build and publish workflows in SharePoint, see the following key differences:
