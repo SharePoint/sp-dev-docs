@@ -114,7 +114,7 @@ When you run this code sample,  **Main** in Program.cs performs the following ta
             }
             catch(Exception ex)
             {
-                Console.WriteLine("Oops, Mistakes can happen to anyone. An Error occured : {0}", ex.Message);
+                Console.WriteLine("Oops, Mistakes can happen to anyone. An Error occurred : {0}", ex.Message);
                
             }
 

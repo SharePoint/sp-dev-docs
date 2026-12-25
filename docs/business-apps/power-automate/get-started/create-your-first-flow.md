@@ -52,7 +52,7 @@ Before proceeding with these instructions, make sure your SharePoint site is set
 1. Using the dropdowns, verify the connection information (**SharePoint Site Address** and **SharePoint List Name**) is accurate to ensure it uses your credentials.
 
     > [!NOTE]
-    > A green checkmark icon indicates a connection to the service was succesfully made using your credentials.
+    > A green checkmark icon indicates a connection to the service was successfully made using your credentials.
 
     ![Flow template - send email when an item is added in a list](../../../images/gs01-create-a-flow-when-item-is-added-template.png)
 

@@ -86,7 +86,7 @@ Use this method to fire `onChange` event and initialize a reflow of the ListView
 ListViewAccessor.listViewStateChangedEvent: SPEvent<ListViewStateChangedEventArgs>
 ```
 
-This event gets raised every time the list view state changes. The arguments contain type of occured event (see `ListViewAccessorStateChanges`) and previous state of the list view (see `IListViewAccessorState`).
+This event gets raised every time the list view state changes. The arguments contain type of occurred event (see `ListViewAccessorStateChanges`) and previous state of the list view (see `IListViewAccessorState`).
 
 #### List Command Set Command Disabled Property
 
