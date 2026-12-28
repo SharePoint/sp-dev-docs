@@ -172,7 +172,7 @@ The following figure shows a webpage that displays the data on the add-in web.
             //      appweburl/_api/web/lists/getbytitle('listname')/items
             // The response formats the data in the JSON format.
             // The functions successHandler and errorHandler attend the
-            //      sucess and error events respectively.
+            //      success and error events respectively.
             executor.executeAsync(
                 {
                   url:

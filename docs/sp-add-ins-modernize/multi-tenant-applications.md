@@ -91,7 +91,7 @@ In the following screenshot, you can see what kind of UI a tenant admin will see
 
 ![The UI of Azure AD to consent permission to an application when the user is a tenant admin.](../images/add-in-transform/multi-tenant-applications/multi-tenant-applications-aad-permissions-grant-admin-tenant.png)
 
-From a target tenant point of view, once the grant of permissions is sucessfully completed, the multi-tenant application will show up in the list of *"Enterprise Applications"* in Azure Active Directory.
+From a target tenant point of view, once the grant of permissions is successfully completed, the multi-tenant application will show up in the list of *"Enterprise Applications"* in Azure Active Directory.
 
 ![The enterprise applications in Azure Active Directory.](../images/add-in-transform/multi-tenant-applications/multi-tenant-applications-aad-enterprise-application.png)
 
