@@ -1,7 +1,7 @@
 ---
 title: Extending Webpack in the Gulp-based toolchain
 description: Extend the Webpack configuration with custom loaders and plug-ins. Webpack is a JavaScript module bundler.
-ms.date: 11/18/2025
+ms.date: 12/25/2026
 ms.localizationpriority: high
 ---
 # Extending Webpack in the Gulp-based toolchain
@@ -107,7 +107,7 @@ build.configureWebpack.mergeConfig({
 
 Let's walk through what this code snippet is doing:
 
-- The `ConfigureWebpackTask` (instantiated as `build.configureWebpack`) configures Webpack for us. There're numerous special configuration that happens to build SPFx projects, so there's some nontrivial logic in this task.
+- The `ConfigureWebpackTask` (instantiated as `build.configureWebpack`) configures Webpack for us. There're numerous special configurations that happen to build SPFx projects, so there's some nontrivial logic in this task.
 - The `ConfigureWebpackTask` takes an optional `additionalConfiguration` property. We want to set this property to a function that takes the generated configuration, makes our modifications to it, and then returns the updated configuration. **This function must return a Webpack configuration to the toolchain, otherwise Webpack will not be configured correctly.**
 - Inside the body of the function that we set to `additionalConfiguration`, simply push a new rule onto the existing set of rules in the configuration. Notice that this new rule is similar to the example in the configuration snippet at the top of **Step 2**.
 
