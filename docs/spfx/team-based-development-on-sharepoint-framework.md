@@ -1,7 +1,7 @@
 ---
 title: Team-based development on the SharePoint Framework
 description: Prepare your dev environment, work with internal packages, ensure code consistency and quality, and upgrade projects.
-ms.date: 12/29/2026
+ms.date: 02/02/2017
 ms.localizationpriority: high
 ---
 # Team-based development on the SharePoint Framework
