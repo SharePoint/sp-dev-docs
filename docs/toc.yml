@@ -265,6 +265,8 @@
         href: spfx/copilot/get-started/build-your-first-copilot-app.md
       - name: Connect Copilot UX components to SharePoint data
         href: spfx/copilot/get-started/connect-to-sharepoint-data.md
+      - name: Build Copilot UX components (learning module)
+        href: /training/modules/sharepoint-spfx-copilot-ux-components
     - name: Development and deployment
       href: spfx/copilot/development-and-deployment.md
     - name: Manually package a Copilot UX component as a plug-in

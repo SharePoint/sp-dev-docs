@@ -231,3 +231,4 @@ For an example of these checks, see [Connect your Copilot UX component to ShareP
 - [Display modes in Copilot UX components](displayMode.md)
 - [Develop and deploy Copilot UX components](development-and-deployment.md)
 - [Provide context to Copilot](provide-context-to-copilot.md)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

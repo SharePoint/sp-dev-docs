@@ -107,3 +107,7 @@ if (expandButton) {
 2. **Only request `'fullscreen'`.** Collapsing is host-initiated.
 3. **Respect `availableDisplayModes`.** Do not offer a transition the host has not advertised.
 4. **Render your own trigger.** Use the [theme and design guidance](theme-and-design.md) for an accessible expand control.
+
+## See also
+
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

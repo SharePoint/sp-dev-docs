@@ -373,3 +373,4 @@ The `this.context.aadHttpClientFactory` and `this.context.httpClient` clients ar
 - [Connect to SharePoint APIs](../connect-to-sharepoint.md)
 - [Use the MSGraphClientV3 to connect to Microsoft Graph](../use-msgraph.md)
 - [Use AadHttpClient for external APIs](../use-aadhttpclient.md)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)
