@@ -80,7 +80,7 @@ protected void btnPersonalizedSearch_Click(object sender, EventArgs e)
         PersonProperties personProperties = peopleManager.GetMyProperties();
         clientContext.Load(personProperties);
         clientContext.ExecuteQuery();
-        // Check teh value for About Me to investigate current values
+        // Check the value for About Me to investigate current values
         string aboutMeValue = personProperties.UserProfileProperties["AboutMe"];
         string templateFilter = ResolveAdditionalFilter(aboutMeValue);
         // Let's build the query

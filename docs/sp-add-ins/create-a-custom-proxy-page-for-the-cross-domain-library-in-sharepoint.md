@@ -228,7 +228,7 @@ To read data from the remote service, you must do the following:
             // Issue the call against the remote endpoint.
             // The response formats the data in plain text.
             // The functions successHandler and errorHandler attend the
-            //      sucess and error events respectively.
+            //      success and error events respectively.
             executor.executeAsync(
                 {
                     url:

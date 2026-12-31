@@ -12,7 +12,7 @@ ms.localizationpriority: medium
 
 ## Summary
 
-Solutions Deployment and Maintenance are really important topics in the fields of developing for SharePoint, whenever you want to create sucessfull solutions. In this guidance article you can find references to articles, videos, and samples about how to manage deployment and maintenance of SharePoint Add-Ins, SharePoint Framework solutions, or Sandbox solutions on-premises.
+Solutions Deployment and Maintenance are really important topics in the fields of developing for SharePoint, whenever you want to create successful solutions. In this guidance article you can find references to articles, videos, and samples about how to manage deployment and maintenance of SharePoint Add-Ins, SharePoint Framework solutions, or Sandbox solutions on-premises.
 
 ## SharePoint Add-Ins
 

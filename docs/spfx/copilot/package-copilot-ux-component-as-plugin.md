@@ -349,3 +349,4 @@ The same `.sppkg` can serve multiple tenants, but this plug-in ZIP is **tenant-s
 - [Dynamic tool discovery](/plugins/plugin-dynamic-tool-discovery)
 - [Package your plug-in](/plugins/package-plugin)
 - [Test and validate your plug-in](/plugins/validate-plugin)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

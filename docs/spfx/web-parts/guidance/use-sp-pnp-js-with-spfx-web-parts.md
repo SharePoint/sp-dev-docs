@@ -285,7 +285,7 @@ export default class PnPjsExample extends React.Component<IPnPjsExampleProps, II
   private _readAllFilesSize = async (): Promise<void> => {
     try {
       // do PnP JS query, some notes:
-      //   - .expand() method will retrive Item.File item but only Length property
+      //   - .expand() method will retrieve Item.File item but only Length property
       //   - .get() always returns a promise
       //   - await resolves promises making your code act synchronous, ergo Promise<IResponseItem[]> becomes IResponse[]
 

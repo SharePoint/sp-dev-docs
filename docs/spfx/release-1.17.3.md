@@ -57,6 +57,6 @@ npm install @microsoft/generator-sharepoint@latest --global
 
 Here's a list of specific issues fixed around SharePoint Framework since the previous public release.
 
-- `@fluentui/react` package is referenced both as `dependecy` and `devDependency` in the generated `package.json` file for React Web Part
+- `@fluentui/react` package is referenced both as `dependency` and `devDependency` in the generated `package.json` file for React Web Part
 - [#8966](https://github.com/SharePoint/sp-dev-docs/issues/8966) - Web part missing,Vanishes 1.17/1.17.1/1.17.2
 - [#8953](https://github.com/SharePoint/sp-dev-docs/issues/8953) - Lint error occurred with "@typescript-eslint/no-extra-semi"
