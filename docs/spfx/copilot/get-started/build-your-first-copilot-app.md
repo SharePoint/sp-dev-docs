@@ -290,3 +290,4 @@ When you are satisfied with the experience in the Workbench, build the solution 
 - [Configure components and agents](../component-and-agent-configuration.md)
 - [Provide Copilot with context from your component](../provide-context-to-copilot.md): use `createCopilotTextContent` with the bridge to describe the visible UX. The GA text-context limit is 10 KB; larger text context blocks sending the message.
 - Review available samples in the [Copilot UX component sample gallery](https://aka.ms/spfx/copilot/samples). Check each sample's declared SPFx version before using it as a GA baseline.
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

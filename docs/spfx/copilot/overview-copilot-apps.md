@@ -23,6 +23,9 @@ Copilot UX components enable you to:
 - **Move solutions across tenants easily** - Because Copilot UX components are built with SPFx and packaged in a standard `.sppkg`, you can move them between tenants simply by deploying the same package to another tenant's SharePoint App Catalog.
 - **Share the same UX across surfaces** - Build a UX component once and reuse it across Microsoft 365 - in Microsoft 365 Copilot, in SharePoint, and in Microsoft Teams - for a consistent end-user experience wherever people work.
 
+> [!TIP]
+> For hands-on exercises, complete the Microsoft Learn module [Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components).
+
 ## Build once, reach every surface
 
 A key benefit of the SharePoint Framework model is that your UX components aren't tied to a single surface. The same interactive UI you render inside Microsoft 365 Copilot can also power an SPFx web part in SharePoint or a tab in Microsoft Teams, so users get the same experience regardless of which application they start from.
@@ -259,3 +262,4 @@ You can also deploy solutions privately through your tenant's SharePoint App Cat
 
 - [Get started building SharePoint Framework solutions](/sharepoint/dev/spfx/set-up-your-developer-tenant)
 - [Declarative agents for Microsoft 365 Copilot](/microsoft-365-copilot/extensibility/overview-declarative-agent)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

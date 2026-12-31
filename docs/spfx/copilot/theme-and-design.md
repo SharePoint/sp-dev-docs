@@ -326,3 +326,4 @@ Check each item in both display modes:
 - [Provide context about the visible UX](provide-context-to-copilot.md)
 - [Access data from a Copilot UX component](access-data.md)
 - Review the [tutorial-theme-and-design sample](https://github.com/pnp/spfx-copilot-components/tree/main/samples/tutorial-theme-and-design).
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

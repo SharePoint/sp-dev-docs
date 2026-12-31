@@ -91,3 +91,4 @@ For retirement, plan removal of the solution, agent/app availability, permission
 - [Configure Copilot UX components and agents](component-and-agent-configuration.md)
 - [Provide Copilot with context from your component](provide-context-to-copilot.md)
 - [Troubleshoot Copilot UX components](troubleshooting-copilot-ux-components.md)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

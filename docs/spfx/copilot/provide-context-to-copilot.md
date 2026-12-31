@@ -79,3 +79,4 @@ Copilot Workbench is useful for component development, but a local render isn't 
 - [Access data from a Copilot UX component](access-data.md)
 - [Troubleshoot Copilot UX components](troubleshooting-copilot-ux-components.md)
 - [Copilot UX component samples](https://aka.ms/spfx/copilot/samples)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

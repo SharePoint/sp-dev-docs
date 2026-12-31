@@ -742,3 +742,4 @@ For a parameter-only variation, change the tool schema or description without ed
 - [Display modes in Copilot UX components](../displayMode.md)
 - [Provide context to Copilot](../provide-context-to-copilot.md): describe the chosen list, visible columns/rows, and selection rather than sending every returned item.
 - Review the [tutorial-connect-to-sharepoint-data sample](https://github.com/pnp/spfx-copilot-components/tree/main/samples/tutorial-connect-to-sharepoint-data). Check its declared package versions before adopting it for GA.
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)

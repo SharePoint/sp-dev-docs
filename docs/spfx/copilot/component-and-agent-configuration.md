@@ -66,3 +66,4 @@ The numeric version in `copilot/manifest.json`, the SPFx solution version, and t
 - [Develop and deploy Copilot UX components](development-and-deployment.md)
 - [Provide Copilot with context from your component](provide-context-to-copilot.md)
 - [Copilot UX component samples](https://aka.ms/spfx/copilot/samples)
+- [Microsoft Learn: Build Copilot UX components with the SharePoint Framework](/training/modules/sharepoint-spfx-copilot-ux-components)
